@@ -1,0 +1,3350 @@
+{
+ "2053013553559896355": {
+  "category": "auto.tires",
+  "new": true,
+  "closest_existing": "auto.accessories.compressor",
+  "confidence": 0.65,
+  "reason": "Brand list (Nokian, Michelin, Pirelli, etc.) clearly indicates car tyres; the closest existing auto category is compressor, so add auto.tires for the actual product type.",
+  "products": 11110,
+  "events": 1888149
+ },
+ "2053013556168753601": {
+  "category": "construction.tools.hand_tools",
+  "new": true,
+  "closest_existing": "construction.tools.drill",
+  "confidence": 0.78,
+  "reason": "Brand mix (Stanley, Wera, Yato, Bosch) and mid-low price points indicate hand tools and tool sets rather than power tools, so the nearest existing is construction.tools.drill but the real category is hand_tools.",
+  "products": 658,
+  "events": 694488
+ },
+ "2053013563651392361": {
+  "category": "accessories.jewelry",
+  "new": true,
+  "closest_existing": "accessories.wallet",
+  "confidence": 0.18,
+  "reason": "Brand names (Sokolov, DiamondUnion, aquamarine, jade) and price range indicate jewellery items; no jewellery category exists so the nearest existing is accessories.wallet but a new accessories.jewelry is appropriate.",
+  "products": 3419,
+  "events": 787136
+ },
+ "2053013563693335403": {
+  "category": "accessories.jewelry",
+  "new": true,
+  "closest_existing": "accessories.bag",
+  "confidence": 0.62,
+  "reason": "Brands (Sokolov, Trollbeads, diamant) and price distribution indicate jewellery, so the closest existing category is accessories.bag and a new specific name should be accessories.jewelry.",
+  "products": 3645,
+  "events": 491169
+ },
+ "2053013563970159485": {
+  "category": "appliances.kitchen.hob",
+  "new": false,
+  "closest_existing": "appliances.kitchen.hob",
+  "confidence": 0.85,
+  "reason": "Top brands (Gefest, Hansa, Gorenje, Electrolux) and the median price fit cooktops/hobs; sessions also link to oven/hob but the price/brand mix best matches hobs.",
+  "products": 733,
+  "events": 457647
+ },
+ "2053013557024391671": {
+  "category": "furniture.living_room.cabinet",
+  "new": false,
+  "closest_existing": "furniture.living_room.cabinet",
+  "confidence": 0.85,
+  "reason": "Brands and price range indicate large furniture (wardrobes/cabinets/closets) \u2014 the existing furniture.living_room.cabinet is the closest match.",
+  "products": 234,
+  "events": 466966
+ },
+ "2053013553375346967": {
+  "category": "electronics.clocks",
+  "new": false,
+  "closest_existing": "electronics.clocks",
+  "confidence": 0.92,
+  "reason": "Brands (Garmin, Fitbit, Xiaomi, Samsung, Huawei, Honor) and price range point to watches/fitness bands, which fit under electronics.clocks and are often viewed with smartphones and audio.",
+  "products": 77,
+  "events": 320996
+ },
+ "2053013563173241677": {
+  "category": "appliances.personal.hair_styling",
+  "new": true,
+  "closest_existing": "appliances.personal.hair_cutter",
+  "confidence": 0.86,
+  "reason": "Brands and price range (Rowenta, Babyliss, Remington, Philips, Braun) point to personal hair-styling appliances (dryers/straighteners/curlers), which are closest to personal hair appliances but not clippers.",
+  "products": 694,
+  "events": 363327
+ },
+ "2053013553853497655": {
+  "category": "accessories.perfume",
+  "new": true,
+  "closest_existing": "accessories.wallet",
+  "confidence": 0.75,
+  "reason": "Product brands (Montale, Gucci, Chanel, Dior, Creed, etc.) and price range indicate fragrances/perfumes, which best fit under accessories among existing first parts, so I propose accessories.perfume as the new specific name.",
+  "products": 2583,
+  "events": 352054
+ },
+ "2053013559733912211": {
+  "category": "furniture.living_room.cabinet",
+  "new": false,
+  "closest_existing": "furniture.living_room.cabinet",
+  "confidence": 0.88,
+  "reason": "Brands (BRW, BTS, etc.), price range and 'also viewed' items (living_room.cabinet, sofa, bed) indicate mid-range living-room storage/cabinet furniture.",
+  "products": 138,
+  "events": 194159
+ },
+ "2053013563584283495": {
+  "category": "accessories.jewelry",
+  "new": true,
+  "closest_existing": "accessories.wallet",
+  "confidence": 0.78,
+  "reason": "Top brands (Sokolov, Trollbeads) and price distribution indicate jewellery/bracelets/charms (no jewellery category exists), so the closest existing is an accessories.* entry and the new category should be accessories.jewelry.",
+  "products": 150,
+  "events": 260546
+ },
+ "2053013564918072245": {
+  "category": "furniture.floor.rug",
+  "new": true,
+  "closest_existing": "furniture.bedroom.blanket",
+  "confidence": 0.65,
+  "reason": "Brand list (kovroff, vitebskiekovry, baltekstil etc.) and price distribution point to carpets/rugs (home textiles), closest existing is bedroom blankets so add furniture.floor.rug.",
+  "products": 2077,
+  "events": 191413
+ },
+ "2053013561218695907": {
+  "category": "electronics.video.game_console",
+  "new": true,
+  "closest_existing": "electronics.video.tv",
+  "confidence": 0.78,
+  "reason": "Brands (Sony, Microsoft, Nintendo, Sega) and median price ~ $489 indicate home video game consoles, closest existing is video.tv and a new electronics.video.game_console category is appropriate.",
+  "products": 158,
+  "events": 171170
+ },
+ "2053013553526341921": {
+  "category": "auto.wheels",
+  "new": true,
+  "closest_existing": "auto.accessories.compressor",
+  "confidence": 0.66,
+  "reason": "Common brands (Rial, Alutec, MAK, Rimax, Skad) are wheel/rim manufacturers and prices match car wheels, so closest existing is a car accessory but a new auto.wheels category is needed.",
+  "products": 2042,
+  "events": 252753
+ },
+ "2053013552385491165": {
+  "category": "appliances.environment.air_purifier",
+  "new": true,
+  "closest_existing": "appliances.environment.air_heater",
+  "confidence": 0.75,
+  "reason": "Brands (Boneco, Crane, Xiaomi, Philips) and price range point to air-treatment devices (humidifiers/air purifiers), so the nearest existing is air_heater and a new specific name is air_purifier.",
+  "products": 202,
+  "events": 158078
+ },
+ "2053013552259662037": {
+  "category": "appliances.environment.water_heater",
+  "new": false,
+  "closest_existing": "appliances.environment.water_heater",
+  "confidence": 0.88,
+  "reason": "Brands listed (Ariston, Navien, Kiturami, Buderus, Rinnai, etc.) and price range match boilers/water heaters, so the existing water_heater category is the best fit.",
+  "products": 417,
+  "events": 142074
+ },
+ "2062461754293617058": {
+  "category": "auto.accessories.interior_accessories",
+  "new": true,
+  "closest_existing": "accessories.bag",
+  "confidence": 0.6,
+  "reason": "Brands like CarFashion/Cantra and cross-views with car electronics indicate car interior organizers/accessories (bags) so a dedicated auto.accessories interior category fits best.",
+  "products": 525,
+  "events": 145511
+ },
+ "2053013563550729061": {
+  "category": "accessories.jewelry",
+  "new": true,
+  "closest_existing": "accessories.bag",
+  "confidence": 0.75,
+  "reason": "Brand names (Trollbeads, Sokolov, aquamarine, jade) and median price indicate jewelry/gemstone accessories, and the catalog has no jewelry category so the nearest existing fit is accessories.bag.",
+  "products": 495,
+  "events": 137271
+ },
+ "2053013558525952589": {
+  "category": "electronics.smartphone.accessories",
+  "new": true,
+  "closest_existing": "electronics.smartphone",
+  "confidence": 0.85,
+  "reason": "Listings are low\u2011priced smartphone accessories (cases, chargers, cables) branded for Samsung/Apple/Xiaomi, so use electronics.smartphone and add electronics.smartphone.accessories as the precise category.",
+  "products": 933,
+  "events": 133389
+ },
+ "2053013554994348409": {
+  "category": "appliances.kitchen.kettle",
+  "new": false,
+  "closest_existing": "appliances.kitchen.kettle",
+  "confidence": 0.88,
+  "reason": "Brands, price range and 'also viewed' items point to small kitchen appliances \u2014 especially electric kettles (Scarlett, Redmond, Polaris, Maxwell, Tristar make many kettles).",
+  "products": 93,
+  "events": 114291
+ },
+ "2053013558031024687": {
+  "category": "kitchen.tableware.dinner_sets",
+  "new": true,
+  "closest_existing": "appliances.kitchen.kettle",
+  "confidence": 0.35,
+  "reason": "Product brands (Luminarc, Pasabahce, Dulevo, Carlsbad) and prices indicate porcelain/glass dinnerware sets, so closest existing is a kitchen item (kettle) but a new kitchen.tableware.dinner_sets name fits better.",
+  "products": 218,
+  "events": 126056
+ },
+ "2053013553484398879": {
+  "category": "auto.battery",
+  "new": true,
+  "closest_existing": "auto.accessories.compressor",
+  "confidence": 0.15,
+  "reason": "Brands (Varta, Exide, Bosch, etc.), price and co-views indicate automotive starter/accumulator batteries not covered by existing auto.accessories items like compressor.",
+  "products": 663,
+  "events": 122288
+ },
+ "2053013557166998015": {
+  "category": "furniture.bedroom.mattress",
+  "new": true,
+  "closest_existing": "furniture.bedroom.bed",
+  "confidence": 0.9,
+  "reason": "Brands (Askona, Casper, Orto-bed, etc.), price range and \"also viewed\" bedroom beds indicate these are mattresses, a different product from beds so a new name is needed.",
+  "products": 396,
+  "events": 112399
+ },
+ "2085718636156158307": {
+  "category": "furniture.living_room.cabinet",
+  "new": false,
+  "closest_existing": "furniture.living_room.cabinet",
+  "confidence": 0.9,
+  "reason": "Brands (BRW, Pinskdrev etc.), price range and 'also viewed' items (beds, tables, sofas) indicate small home storage furniture\u2014cabinets/chests\u2014so living_room.cabinet fits best.",
+  "products": 106,
+  "events": 110468
+ },
+ "2053013555355058573": {
+  "category": "appliances.kitchen.multicooker",
+  "new": true,
+  "closest_existing": "appliances.kitchen.steam_cooker",
+  "confidence": 0.82,
+  "reason": "Brands (Redmond, Polaris, Moulinex, Scarlett, etc.) and median price match multicookers/slow\u2011cookers; the nearest existing category is steam_cooker, so add appliances.kitchen.multicooker.",
+  "products": 150,
+  "events": 112469
+ },
+ "2053013555287949705": {
+  "category": "appliances.kitchen.mixer",
+  "new": false,
+  "closest_existing": "appliances.kitchen.mixer",
+  "confidence": 0.95,
+  "reason": "Brands (KitchenAid, Kenwood, Bosch, Moulinex) and related views (blender, meat grinder, juicer) indicate countertop/hand kitchen mixers.",
+  "products": 108,
+  "events": 104288
+ },
+ "2144356630513320518": {
+  "category": "apparel.dress",
+  "new": false,
+  "closest_existing": "apparel.dress",
+  "confidence": 0.85,
+  "reason": "Browsing context (shoes, underwear, jeans, costumes) and brand mix indicate a women's clothing category best matching dresses.",
+  "products": 55,
+  "events": 100810
+ },
+ "2053013558190408249": {
+  "category": "appliances.kitchen.cookware",
+  "new": true,
+  "closest_existing": "appliances.kitchen.kettle",
+  "confidence": 0.78,
+  "reason": "Brands (Tefal, Kukmara, BergHOFF, Ballarini etc.), price range and product count point to cookware (pots/pans) which is a kitchen category absent from the list, closest existing match being small kitchen items like kettles.",
+  "products": 1602,
+  "events": 108306
+ },
+ "2053013554625249641": {
+  "category": "electronics.audio.acoustic",
+  "new": false,
+  "closest_existing": "electronics.audio.acoustic",
+  "confidence": 0.92,
+  "reason": "Brands (JBL, Marshall, Bose, Microlab, Sven, EWA) and price range match portable/bookshelf loudspeakers rather than headphones or subwoofers.",
+  "products": 474,
+  "events": 89480
+ },
+ "2053013554524586339": {
+  "category": "electronics.audio.soundbar",
+  "new": true,
+  "closest_existing": "electronics.audio.acoustic",
+  "confidence": 0.82,
+  "reason": "Brands (Sony, LG, Panasonic, Yamaha), price level and frequent co-views with TVs and speakers point to TV-oriented audio devices (soundbars), best matched to speakers with a new specific soundbar subcategory.",
+  "products": 64,
+  "events": 91616
+ },
+ "2053013560144954031": {
+  "category": "construction.tools.generator",
+  "new": false,
+  "closest_existing": "construction.tools.generator",
+  "confidence": 0.57,
+  "reason": "Brands (Karcher, Stihl, Huter, Makita, Kranzle, Denzel, P.I.T.) and price range point to outdoor/garden power equipment (generators and similar portable power tools), so construction.tools.generator is the closest existing match.",
+  "products": 175,
+  "events": 93942
+ },
+ "2053013556277805513": {
+  "category": "construction.tools.drill",
+  "new": false,
+  "closest_existing": "construction.tools.drill",
+  "confidence": 0.8,
+  "reason": "Top brands (Metabo, Bosch, Makita, DeWalt, etc.) and price range match handheld power tools, and sessions also view drills and saws so 'drill' is the closest existing category.",
+  "products": 596,
+  "events": 77880
+ },
+ "2053013561277416167": {
+  "category": "electronics.software.videogames",
+  "new": true,
+  "closest_existing": "electronics.video.tv",
+  "confidence": 0.65,
+  "reason": "Product list is video game software (Ubisoft, Nintendo, EA etc.), closest existing match is consumer_video electronics but the proper new category is videogame software.",
+  "products": 372,
+  "events": 88225
+ },
+ "2053013558458843721": {
+  "category": "electronics.smartphone.accessories",
+  "new": true,
+  "closest_existing": "electronics.smartphone",
+  "confidence": 0.88,
+  "reason": "Brands (Remax, Hoco, PowerPlant, iWalk, Hiper, Joyroom etc.), low/medium prices and 'also viewed' with smartphones/headphones indicate mobile phone accessories (chargers, cables, power banks, earphones), not actual phones.",
+  "products": 309,
+  "events": 86356
+ },
+ "2053013553199186187": {
+  "category": "kids.toys",
+  "new": false,
+  "closest_existing": "kids.toys",
+  "confidence": 0.98,
+  "reason": "Brand mix (Hasbro, Mattel, Barbie, Bburago, Silverlit, Shopkins), low price median and frequent co-views with kids categories indicate a general toys category.",
+  "products": 1732,
+  "events": 75023
+ },
+ "2053013560555995845": {
+  "category": "electronics.camera.photo",
+  "new": false,
+  "closest_existing": "electronics.camera.photo",
+  "confidence": 0.95,
+  "reason": "Top brands (Canon, Nikon, Sony, Fujifilm, Panasonic, Olympus, Pentax) and price distribution indicate photographic cameras (DSLR/mirrorless/compact), matching electronics.camera.photo.",
+  "products": 189,
+  "events": 74396
+ },
+ "2053013558249128509": {
+  "category": "appliances.kitchen.cookware",
+  "new": true,
+  "closest_existing": "appliances.kitchen.grill",
+  "confidence": 0.3,
+  "reason": "Brands (Rondell, Tefal, Gipfel, Berghoff, emal) and prices indicate pots/pans and cookware sets, which don't exist in the list so the nearest existing is appliances.kitchen.grill but the proper name is appliances.kitchen.cookware.",
+  "products": 293,
+  "events": 74450
+ },
+ "2053013566562238479": {
+  "category": "construction.components.wallpaper",
+  "new": true,
+  "closest_existing": "construction.tools.painting",
+  "confidence": 0.78,
+  "reason": "Brand mix (Rasch, Erismann, Wallberry, Decocode) and low prices indicate wallpaper/wallcoverings for wall finishing, so the nearest existing category is painting tools but the precise name is construction.components.wallpaper.",
+  "products": 1240,
+  "events": 67362
+ },
+ "2164367422893589471": {
+  "category": "auto.accessories.motor_oil",
+  "new": true,
+  "closest_existing": "auto.accessories.anti_freeze",
+  "confidence": 0.78,
+  "reason": "Items are automotive engine oils/lubricants (Mobil, Castrol, Motul), so the nearest existing label is auto.accessories.anti_freeze but a new auto.accessories.motor_oil category is appropriate.",
+  "products": 335,
+  "events": 67106
+ },
+ "2053013561956893455": {
+  "category": "furniture.bedroom.bed_linen",
+  "new": true,
+  "closest_existing": "furniture.bedroom.blanket",
+  "confidence": 0.78,
+  "reason": "Brands, price and 'also viewed' items indicate bedding/bed-linen sets (sheets/coverlets) so the nearest existing category is blankets but a new bed_linen name fits better.",
+  "products": 813,
+  "events": 65656
+ },
+ "2053013560287560373": {
+  "category": "kids.toys",
+  "new": false,
+  "closest_existing": "kids.toys",
+  "confidence": 0.92,
+  "reason": "Brands (Rivertoys, Rastar, licensed Mercedes/BMW/Jeep) and median price indicate battery-powered ride-on toy cars, which belong under kids.toys.",
+  "products": 160,
+  "events": 57608
+ },
+ "2053013553115300101": {
+  "category": "kids.toys",
+  "new": false,
+  "closest_existing": "kids.toys",
+  "confidence": 0.95,
+  "reason": "Brands like Maisto, Bburago, Welly, Bruder and Silverlit plus price/view patterns indicate toy vehicles \u2014 fits the kids.toys category.",
+  "products": 766,
+  "events": 57136
+ },
+ "2053013558223962683": {
+  "category": "appliances.kitchen.cookware",
+  "new": true,
+  "closest_existing": "appliances.kitchen.grill",
+  "confidence": 0.78,
+  "reason": "Brand mix (Tefal, Rondell, Bergner, Fissman, etc.) and price distribution indicate cookware (pots, pans, sets), which is not listed \u2014 the closest existing appliance category is kitchen.grill.",
+  "products": 620,
+  "events": 64591
+ },
+ "2053013553165631753": {
+  "category": "kids.toys",
+  "new": false,
+  "closest_existing": "kids.toys",
+  "confidence": 0.95,
+  "reason": "Brands like Lego, Cobi, Magformers and Makeblock identify construction/building and educational toys, matching kids.toys.",
+  "products": 1668,
+  "events": 53143
+ },
+ "2053013552821698803": {
+  "category": "computers.peripherals.router",
+  "new": true,
+  "closest_existing": "computers.peripherals.printer",
+  "confidence": 0.78,
+  "reason": "Brands (TP-Link, D-Link, Asus, MikroTik, Ubiquiti, Zyxel, Xiaomi) and price range indicate home networking devices (routers/APs/switches), so the nearest existing is a computer peripheral (printer) but a new routers category fits best.",
+  "products": 318,
+  "events": 58396
+ },
+ "2053013563424899933": {
+  "category": "electronics.clocks",
+  "new": false,
+  "closest_existing": "electronics.clocks",
+  "confidence": 0.88,
+  "reason": "Brand mix (Sokolov, Trollbeads, etc.), median price and 'also viewed' (smartphone, bags, wallets) indicate watches/jewellery\u2014closest existing match is electronics.clocks.",
+  "products": 331,
+  "events": 54767
+ },
+ "2059484601444729123": {
+  "category": "auto.scooter",
+  "new": true,
+  "closest_existing": "sport.bicycle",
+  "confidence": 0.66,
+  "reason": "Brands (Keeway, Honda, Racer) and price point indicate scooters/mopeds (small motor vehicles); the only similar existing category is sport.bicycle, so I propose auto.scooter as the proper new name.",
+  "products": 33,
+  "events": 55774
+ },
+ "2053013562837697343": {
+  "category": "books.printed_books",
+  "new": true,
+  "closest_existing": "computers.ebooks",
+  "confidence": 0.9,
+  "reason": "Low-price items branded by Russian publishers (Eksmo, AST, etc.) are physical books \u2014 closest existing is computers.ebooks, but this is a different kind so a new books.printed_books category fits.",
+  "products": 1332,
+  "events": 52798
+ },
+ "2135658542386905834": {
+  "category": "apparel.jacket",
+  "new": false,
+  "closest_existing": "apparel.jacket",
+  "confidence": 0.85,
+  "reason": "Brands (Tom Farr, Fila, Persona, ConceptClub) and co-views (shoes, dress, jeans, keds, underwear) indicate clothing\u2014price level and mix point to outerwear/ jackets rather than other apparel types.",
+  "products": 149,
+  "events": 52413
+ },
+ "2053013563517174627": {
+  "category": "accessories.jewelry",
+  "new": true,
+  "closest_existing": "accessories.wallet",
+  "confidence": 0.84,
+  "reason": "Brand list (Sokolov, Diamant, Trollbeads, etc.), price range and 'also viewed' suggest fashion jewelry (rings/necklaces/earrings), so create accessories.jewelry as a specific category.",
+  "products": 628,
+  "events": 52514
+ },
+ "2053013557066334713": {
+  "category": "furniture.living_room.cabinet",
+  "new": false,
+  "closest_existing": "furniture.living_room.cabinet",
+  "confidence": 0.86,
+  "reason": "Common brands and median price match living-room storage/TV cabinets and shelving, and sessions also view sofas, beds and tables indicating general living-room furniture.",
+  "products": 518,
+  "events": 50300
+ },
+ "2053013553912217915": {
+  "category": "electronics.audio.acoustic",
+  "new": false,
+  "closest_existing": "electronics.audio.acoustic",
+  "confidence": 0.82,
+  "reason": "Brands and co-viewed items are car audio components (speakers/amps/head-units), which best map to the audio speakers category electronics.audio.acoustic among the existing names.",
+  "products": 226,
+  "events": 49468
+ },
+ "2053013556462354899": {
+  "category": "medicine.tools.tonometer",
+  "new": false,
+  "closest_existing": "medicine.tools.tonometer",
+  "confidence": 0.95,
+  "reason": "Brands (Omron, B.Well, Gamma) and median price match blood pressure monitors (tonometers).",
+  "products": 19,
+  "events": 47914
+ },
+ "2053013564641248165": {
+  "category": "sport.trainer",
+  "new": false,
+  "closest_existing": "sport.trainer",
+  "confidence": 0.95,
+  "reason": "Brands (Kettler, Steelflex, HouseFit, JKexer etc.), price range and also-viewed items indicate home fitness/cardio trainers (treadmills/ellipticals/bikes), matching sport.trainer.",
+  "products": 76,
+  "events": 46477
+ },
+ "2102307650380235197": {
+  "category": "auto.accessories.roof_box",
+  "new": true,
+  "closest_existing": "accessories.bag",
+  "confidence": 0.75,
+  "reason": "Brands (Thule, Atlant, Koffer) and session views point to car luggage/roof boxes\u2014closest existing is accessories.bag, but the proper fine-grained class is auto.accessories.roof_box.",
+  "products": 75,
+  "events": 48718
+ },
+ "2053013563139687243": {
+  "category": "appliances.personal.hair_cutter",
+  "new": false,
+  "closest_existing": "appliances.personal.hair_cutter",
+  "confidence": 0.95,
+  "reason": "Brands (Philips, Braun, Panasonic, Remington, Vitek, Gemei), price range and 'also viewed' items indicate personal electric shavers/trimmers and similar grooming devices, matching appliances.personal.hair_cutter.",
+  "products": 113,
+  "events": 45042
+ },
+ "2053013562913194819": {
+  "category": "appliances.personal.hair_cutter",
+  "new": false,
+  "closest_existing": "appliances.personal.hair_cutter",
+  "confidence": 0.95,
+  "reason": "Brands (Braun, Philips, Remington, TouchBeauty, Scarlett) and price range strongly indicate electric shavers/epilators/personal groomers matching appliances.personal.hair_cutter.",
+  "products": 78,
+  "events": 44213
+ },
+ "2053013559675191951": {
+  "category": "furniture.living_room.cabinet",
+  "new": false,
+  "closest_existing": "furniture.living_room.cabinet",
+  "confidence": 0.8,
+  "reason": "Brands, price range and 'also viewed' items point to small-to-medium household furniture (cabinets/stands/shelves) typical for living-room cabinetry.",
+  "products": 213,
+  "events": 42689
+ },
+ "2055156924273394455": {
+  "category": "sport.boat.inflatable_boat",
+  "new": true,
+  "closest_existing": "sport.bicycle",
+  "confidence": 0.78,
+  "reason": "Brands (Intex, Bestway, Kolibri, Riviera etc.), prices and browsing context indicate inflatable/recreational boats rather than bicycles, so sport.bicycle is the closest existing and a new name sport.boat.inflatable_boat fits precisely.",
+  "products": 144,
+  "events": 38997
+ },
+ "2053013554071601477": {
+  "category": "computers.components.case",
+  "new": true,
+  "closest_existing": "computers.components.cooler",
+  "confidence": 0.82,
+  "reason": "Brands and shopper behavior indicate PC chassis (computer cases) \u2014 nearest existing component is 'cooler', but a distinct 'computers.components.case' category is needed.",
+  "products": 420,
+  "events": 41919
+ },
+ "2096280601366626625": {
+  "category": "auto.accessories.compressor",
+  "new": false,
+  "closest_existing": "auto.accessories.compressor",
+  "confidence": 0.35,
+  "reason": "Brands and price distribution point to small auto tools/garage equipment (portable compressors/inflators) among general car-accessory and tool makers, so the compressor accessory is the closest match.",
+  "products": 166,
+  "events": 44310
+ },
+ "2053013558895051365": {
+  "category": "beauty.skin_care",
+  "new": true,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.28,
+  "reason": "Products are cosmetics/skincare (Nivea, Bioderma, Vichy) unlike devices, so the nearest existing is appliances.personal.massager but the correct category is beauty.skin_care.",
+  "products": 1397,
+  "events": 38967
+ },
+ "2137704926053138958": {
+  "category": "apparel.shoes",
+  "new": false,
+  "closest_existing": "apparel.shoes",
+  "confidence": 0.95,
+  "reason": "Brands (Nike, Jordan, Tomfarr), price point (~$100) and \"also viewed\" items indicate athletic/casual shoes (sneakers), so the general shoes category fits best.",
+  "products": 24,
+  "events": 37528
+ },
+ "2053013555380224399": {
+  "category": "furniture.living_room.cabinet",
+  "new": false,
+  "closest_existing": "furniture.living_room.cabinet",
+  "confidence": 0.82,
+  "reason": "Brand mix (BRW, Nika, Mibb), price range and co-views with beds/sofas/tables indicate mid-priced furniture storage units (cabinets/wardrobes).",
+  "products": 66,
+  "events": 35315
+ },
+ "2053013552863641845": {
+  "category": "computers.components.hdd",
+  "new": false,
+  "closest_existing": "computers.components.hdd",
+  "confidence": 0.92,
+  "reason": "Top brands (Seagate, Samsung, Kingston, Transcend, ADATA) and 'also viewed' items point to storage drives/NAS, matching computers.components.hdd.",
+  "products": 211,
+  "events": 34535
+ },
+ "2152167773222993940": {
+  "category": "electronics.clocks",
+  "new": false,
+  "closest_existing": "electronics.clocks",
+  "confidence": 0.9,
+  "reason": "Median price ~100 USD, brands and 'also viewed' (clocks, smartphones, bags, wallets) point to watches/smartwatches, which fit electronics.clocks.",
+  "products": 162,
+  "events": 34308
+ },
+ "2053013558492398155": {
+  "category": "electronics.smartphone",
+  "new": false,
+  "closest_existing": "electronics.smartphone",
+  "confidence": 0.86,
+  "reason": "Brands (Baseus, UGREEN, HOCO, Xiaomi etc.), low price range and 'also viewed' items indicate these are smartphone accessories (chargers/cables/cases) matching electronics.smartphone.",
+  "products": 43,
+  "events": 32106
+ },
+ "2053013562812531517": {
+  "category": "books.paper_books",
+  "new": true,
+  "closest_existing": "computers.ebooks",
+  "confidence": 0.75,
+  "reason": "Most items are book publishers/printed books (not apps) so the nearest existing match is computers.ebooks, but a new books.paper_books better describes this physical/books assortment.",
+  "products": 2094,
+  "events": 32685
+ },
+ "2053013561159975647": {
+  "category": "computers.peripherals.game_controller",
+  "new": true,
+  "closest_existing": "computers.peripherals.mouse",
+  "confidence": 0.6,
+  "reason": "Brands (Sony, Microsoft, Logitech, Thrustmaster, Hori etc.) and price range indicate gaming controllers/joysticks/wheels \u2014 closest existing is an input peripheral (mouse), so add a specific game_controller category.",
+  "products": 176,
+  "events": 32725
+ },
+ "2053013565882762215": {
+  "category": "apparel.shoes",
+  "new": false,
+  "closest_existing": "apparel.shoes",
+  "confidence": 0.95,
+  "reason": "Brands (Rieker, Tamaris, Caprice, Remonte etc.), price range and 'also viewed' (apparel.shoes, keds, sandals) indicate general footwear category.",
+  "products": 352,
+  "events": 31982
+ },
+ "2053013562250494749": {
+  "category": "auto.accessories.car_charger",
+  "new": true,
+  "closest_existing": "auto.accessories.player",
+  "confidence": 0.6,
+  "reason": "Low\u2011price car electronics and smartphone-related auto accessories (chargers/holders) best match auto electronics; closest listed is car audio players so propose a new specific auto.accessories.car_charger category.",
+  "products": 3759,
+  "events": 34945
+ },
+ "2053013561185141473": {
+  "category": "electronics.drone",
+  "new": true,
+  "closest_existing": "electronics.camera.video",
+  "confidence": 0.9,
+  "reason": "Brands (DJI, Parrot, Yuneec, Syma, MJX, GoPro) and prices indicate consumer drones/quadcopters used for aerial video, so closest existing is camera.video and a new specific category electronics.drone is warranted.",
+  "products": 61,
+  "events": 32004
+ },
+ "2134905045613805589": {
+  "category": "apparel.jacket",
+  "new": false,
+  "closest_existing": "apparel.jacket",
+  "confidence": 0.7,
+  "reason": "Also-viewed items are mostly clothing (shoes, jeans, shirt) and median price (~$160) fits mid-range outerwear, so apparel.jacket is the best match.",
+  "products": 38,
+  "events": 30731
+ },
+ "2053013557452210699": {
+  "category": "furniture.bathroom.shower_cabin",
+  "new": true,
+  "closest_existing": "furniture.bathroom.bath",
+  "confidence": 0.9,
+  "reason": "Brands (Erlit, Radaway, Aquilon, AM.PM) and prices correspond to shower cabins/enclosures \u2014 a distinct bathroom fixture so a new shower_cabin category fits.",
+  "products": 118,
+  "events": 30654
+ },
+ "2061717937420501730": {
+  "category": "appliances.kitchen.water_filter",
+  "new": true,
+  "closest_existing": "appliances.kitchen.kettle",
+  "confidence": 0.62,
+  "reason": "Most products are small kitchen water-treatment items (Brita, BWT) so the nearest existing kitchen water appliance is kettle, but a distinct category 'appliances.kitchen.water_filter' fits better.",
+  "products": 97,
+  "events": 30469
+ },
+ "2084217994270999025": {
+  "category": "sport.personal_transport.electric",
+  "new": true,
+  "closest_existing": "sport.bicycle",
+  "confidence": 0.8,
+  "reason": "Products are personal electric transport devices (scooters/hoverboards/unicycles) most like bicycles, so use sport.bicycle as closest and create sport.personal_transport.electric for the specific kind.",
+  "products": 244,
+  "events": 30569
+ },
+ "2053013566067311601": {
+  "category": "appliances.sewing_machine",
+  "new": false,
+  "closest_existing": "appliances.sewing_machine",
+  "confidence": 0.98,
+  "reason": "Brand list (Janome, Juki, Bernina, Brother, Singer, Toyota etc.), price range and 'also viewed' items clearly indicate household sewing machines.",
+  "products": 82,
+  "events": 30065
+ },
+ "2053013561453576945": {
+  "category": "accessories.bag",
+  "new": false,
+  "closest_existing": "accessories.bag",
+  "confidence": 0.98,
+  "reason": "Brands like Roncato, Delsey, Travelite, Titan and Carpisa indicate luggage/travel bags (suitcases, travel bags), matching accessories.bag.",
+  "products": 546,
+  "events": 28497
+ },
+ "2104564977229628393": {
+  "category": "electronics.audio.acoustic",
+  "new": false,
+  "closest_existing": "electronics.audio.acoustic",
+  "confidence": 0.72,
+  "reason": "Price, brands and co-views (car audio players, subwoofbers, alarms) indicate speakers/audio systems, matching electronics.audio.acoustic.",
+  "products": 55,
+  "events": 29331
+ },
+ "2053013562611204913": {
+  "category": "kids.books",
+  "new": true,
+  "closest_existing": "kids.toys",
+  "confidence": 0.95,
+  "reason": "Brand mix (machaon, rosmen, clever, devar, AST) and low prices indicate children's books, so kids.toys is the nearest existing but the correct new category is kids.books.",
+  "products": 2035,
+  "events": 28565
+ },
+ "2053013558752445019": {
+  "category": "cosmetics.makeup",
+  "new": true,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.2,
+  "reason": "Product set is cosmetics/makeup (Pupa, Smashbox, Bourjois, etc.) and the closest existing match among listed categories is personal appliances, so a new cosmetics.makeup category is needed.",
+  "products": 759,
+  "events": 30244
+ },
+ "2127425440925614628": {
+  "category": "construction.tools.drill",
+  "new": false,
+  "closest_existing": "construction.tools.drill",
+  "confidence": 0.9,
+  "reason": "Top brands (Bosch, DeWalt, Makita, Metabo, etc.), price distribution and also-viewed (drill, saw, welding) indicate this is a power-drill/power-tools category.",
+  "products": 116,
+  "events": 27337
+ },
+ "2053013561327747819": {
+  "category": "sport.camping",
+  "new": true,
+  "closest_existing": "accessories.bag",
+  "confidence": 0.15,
+  "reason": "Brands like Coleman, Naturehike and Quechua point to camping/outdoor gear (tents, sleeping bags, mats); accessories.bag (backpacks) is the closest existing but the category is a different kind.",
+  "products": 195,
+  "events": 27695
+ },
+ "2053013552662315243": {
+  "category": "computers.storage.flash_memory",
+  "new": true,
+  "closest_existing": "computers.components.memory",
+  "confidence": 0.82,
+  "reason": "Brand mix (Kingston, Sandisk, Transcend), low median price and views with phones/cameras indicate removable flash storage (USB sticks/memory cards), so use computers.components.memory as closest but add a specific computers.storage.flash_memory name.",
+  "products": 238,
+  "events": 27195
+ },
+ "2053013566478352393": {
+  "category": "sport.nutrition",
+  "new": true,
+  "closest_existing": "sport.trainer",
+  "confidence": 0.6,
+  "reason": "Product brands (Maxler, BSN, Muscletech, etc.) identify sports nutrition/supplements, so the nearest existing sport category is sport.trainer but a new sport.nutrition fits best.",
+  "products": 439,
+  "events": 26948
+ },
+ "2053013558131687989": {
+  "category": "appliances.kitchen.cookware",
+  "new": true,
+  "closest_existing": "appliances.kitchen.grill",
+  "confidence": 0.78,
+  "reason": "Brands (Kukmara, Staub, Berghoff, etc.) and prices indicate cookware (pots, pans, sets) and the nearest existing kitchen category is appliances.kitchen.grill, so add appliances.kitchen.cookware.",
+  "products": 56,
+  "events": 26975
+ },
+ "2053013562778977083": {
+  "category": "electronics.clocks",
+  "new": false,
+  "closest_existing": "electronics.clocks",
+  "confidence": 0.72,
+  "reason": "Large assortment of low\u2011price, mostly unbranded fashion items (brands like Zara/poppuri) and session co\u2011views with phones and apparel fit cheap wristwatches/clocks best.",
+  "products": 1018,
+  "events": 26550
+ },
+ "2090228413959766319": {
+  "category": "furniture.living_room.cabinet",
+  "new": false,
+  "closest_existing": "furniture.living_room.cabinet",
+  "confidence": 0.9,
+  "reason": "Russian furniture brands and the low\u2013mid price range indicate small storage furniture (cabinets/drawers/wardrobes), matching furniture.living_room.cabinet and its 'also viewed' signals.",
+  "products": 60,
+  "events": 25787
+ },
+ "2053013555438944659": {
+  "category": "furniture.bedroom.blanket",
+  "new": false,
+  "closest_existing": "furniture.bedroom.blanket",
+  "confidence": 0.86,
+  "reason": "Brands (plitex, rosetta, childhome, cocoonababy) and price/traffic point to bedding/quilts and baby textile items, which best match blankets in bedroom category.",
+  "products": 146,
+  "events": 26540
+ },
+ "2053013559473865347": {
+  "category": "kids.toys",
+  "new": false,
+  "closest_existing": "kids.toys",
+  "confidence": 0.85,
+  "reason": "Brands (Nika, KHW, Stiga), price distribution and 'also viewed' (kids carriage, skates, bicycles) strongly indicate children's sleds/toboggans\u2014best matched to kids.toys.",
+  "products": 271,
+  "events": 25755
+ },
+ "2053013564741911467": {
+  "category": "sport.trainer",
+  "new": false,
+  "closest_existing": "sport.trainer",
+  "confidence": 0.92,
+  "reason": "Brands (Body-Solid, Domyos, Romana) and price range point to home fitness equipment/mini trainers, and sessions also view sport.trainer and related sports goods.",
+  "products": 61,
+  "events": 25439
+ },
+ "2053013561243861733": {
+  "category": "electronics.camera.video",
+  "new": false,
+  "closest_existing": "electronics.camera.video",
+  "confidence": 0.8,
+  "reason": "Brands (Sony, DJI, HTC) and price distribution fit consumer video cameras/action cams/drones, and sessions also link to TVs and smartphones indicating video devices.",
+  "products": 16,
+  "events": 25639
+ },
+ "2053013557544485393": {
+  "category": "electronics.audio.music_tools.piano",
+  "new": false,
+  "closest_existing": "electronics.audio.music_tools.piano",
+  "confidence": 0.95,
+  "reason": "Brand mix (Yamaha, Korg, Roland, Casio, Kawai, etc.), price range and related views clearly indicate digital pianos/portable keyboards (pianos).",
+  "products": 164,
+  "events": 24858
+ },
+ "2053013559767466645": {
+  "category": "electronics.video.tv",
+  "new": false,
+  "closest_existing": "electronics.video.tv",
+  "confidence": 0.85,
+  "reason": "Price range and viewing patterns (sofa/bed/table alongside electronics) strongly indicate home TVs/large video devices.",
+  "products": 33,
+  "events": 24622
+ },
+ "2061717948493463814": {
+  "category": "appliances.kitchen.cookware",
+  "new": true,
+  "closest_existing": "appliances.kitchen.kettle",
+  "confidence": 0.3,
+  "reason": "Brands (emsa, fissman, berghoff, gipfel, ambition) and prices point to cookware/tableware items and no cookware category exists, so the nearest existing kitchen appliance is appliances.kitchen.kettle.",
+  "products": 296,
+  "events": 25395
+ },
+ "2053013558156853815": {
+  "category": "appliances.kitchen.kitchenware",
+  "new": true,
+  "closest_existing": "appliances.kitchen.kettle",
+  "confidence": 0.6,
+  "reason": "Brands (Gipfel, Berghoff, Victorinox, etc.) and price point indicate cookware/utensils not present in the list, so the nearest existing category is small kitchen appliances (kettle) and I propose a new appliances.kitchen.kitchenware category.",
+  "products": 354,
+  "events": 25210
+ },
+ "2053013552788144369": {
+  "category": "computers.components.flash_memory",
+  "new": true,
+  "closest_existing": "computers.components.memory",
+  "confidence": 0.85,
+  "reason": "Brands and low price distribution indicate removable flash storage (USB/SD cards) which is closest to 'components.memory' but is a different kind than RAM, so a new specific 'flash_memory' subcategory fits.",
+  "products": 473,
+  "events": 24570
+ },
+ "2053013564154708873": {
+  "category": "accessories.eyewear",
+  "new": true,
+  "closest_existing": "accessories.wallet",
+  "confidence": 0.85,
+  "reason": "Brands (Ray-Ban, Prada, Gucci, Polaroid, Cartier, etc.) and price range indicate premium sunglasses/eyewear, best mapped under accessories with a new accessories.eyewear category.",
+  "products": 1149,
+  "events": 24469
+ },
+ "2070005009256284935": {
+  "category": "country_yard.pool.inflatable",
+  "new": true,
+  "closest_existing": "country_yard.furniture.hammok",
+  "confidence": 0.55,
+  "reason": "Top brands (Bestway, Intex) and shoppers' co-views (pumps, swings) point to inflatable/above-ground pools and similar garden leisure inflatables, so the closest existing is outdoor furniture (hammok) but a new specific pool.inflatable category is appropriate.",
+  "products": 128,
+  "events": 24537
+ },
+ "2053013557569651219": {
+  "category": "electronics.audio.music_tools.guitar",
+  "new": true,
+  "closest_existing": "electronics.audio.music_tools.piano",
+  "confidence": 0.78,
+  "reason": "Brands (Fender, Ortega, Kala, Stagg, Flight, Gewa) and price range indicate small string musical instruments (guitars/ukuleles), so the nearest existing is the music_tools/piano instrument group and a new subcategory for guitars is needed.",
+  "products": 235,
+  "events": 24153
+ },
+ "2053013552427434207": {
+  "category": "electronics.video.media_player",
+  "new": true,
+  "closest_existing": "electronics.video.tv",
+  "confidence": 0.9,
+  "reason": "Brands (Dune, Egreat, Xiaomi, Apple, Rombica, Measy, Eltex) and price range match TV set-top/media players rather than actual TVs, so electronics.video.tv is the closest existing and a new media_player subcategory is needed.",
+  "products": 17,
+  "events": 22997
+ },
+ "2127425375913902544": {
+  "category": "auto.accessories.videoregister",
+  "new": false,
+  "closest_existing": "auto.accessories.videoregister",
+  "confidence": 0.9,
+  "reason": "Brands (Neoline, Parkcity, etc.), price range and 'also viewed' items strongly indicate car dashcams/videoregisters.",
+  "products": 43,
+  "events": 23940
+ },
+ "2053013556110033341": {
+  "category": "construction.tools.power_tools",
+  "new": true,
+  "closest_existing": "construction.tools.drill",
+  "confidence": 0.35,
+  "reason": "Brand mix (Bosch, Makita, DeWalt, Metabo etc.), prices and also-viewed items indicate a general assortment of power tools (not only drills), so the closest existing is drills but the true category is broader.",
+  "products": 130,
+  "events": 23938
+ },
+ "2053013561604571899": {
+  "category": "construction.components.door",
+  "new": true,
+  "closest_existing": "construction.components.faucet",
+  "confidence": 0.78,
+  "reason": "Brands like internedoors and zadoor and co-views with construction tools indicate this is a building fixture category (doors), so the closest existing is a construction component and a new specific name is needed.",
+  "products": 214,
+  "events": 22194
+ },
+ "2053013562082722579": {
+  "category": "furniture.universal.light",
+  "new": false,
+  "closest_existing": "furniture.universal.light",
+  "confidence": 0.9,
+  "reason": "Brands (eurosvet, elektrostandard, kinklight, reluce, etc.) and price range point to home lighting fixtures/lamps, matching furniture.universal.light.",
+  "products": 338,
+  "events": 22146
+ },
+ "2175419595093967522": {
+  "category": "electronics.clocks",
+  "new": false,
+  "closest_existing": "electronics.clocks",
+  "confidence": 0.82,
+  "reason": "Brand mix (Yema, Harley\u2011Davidson) and median price ~USD222 strongly indicate wristwatches/timepieces, which fit under electronics.clocks.",
+  "products": 74,
+  "events": 22147
+ },
+ "2053013555178897795": {
+  "category": "appliances.kitchen.multicooker",
+  "new": true,
+  "closest_existing": "appliances.kitchen.steam_cooker",
+  "confidence": 0.9,
+  "reason": "Brands (Redmond, Moulinex, Vitek, Polaris, etc.), price range and 'also viewed' items indicate electric multicookers (multi-cookers), a distinct small kitchen cooker type not listed yet.",
+  "products": 36,
+  "events": 21696
+ },
+ "2053013559708746385": {
+  "category": "furniture.living_room.sofa",
+  "new": false,
+  "closest_existing": "furniture.living_room.sofa",
+  "confidence": 0.9,
+  "reason": "Brands (BRW, SV, Lubimyjdom, Anreks), price range and related \"also viewed\" items (sofa, cabinet, bed) indicate mid\u2011priced living\u2011room seating such as sofas.",
+  "products": 35,
+  "events": 21647
+ },
+ "2053013563450065759": {
+  "category": "accessories.jewelry",
+  "new": true,
+  "closest_existing": "accessories.wallet",
+  "confidence": 0.85,
+  "reason": "Brands (Sokolov, Trollbeads, Rosato) and price point indicate fashion/jewelry items, which belong under accessories but no jewelry category exists, so accessories.wallet is the closest existing match and accessories.jewelry is appropriate new name.",
+  "products": 569,
+  "events": 21463
+ },
+ "2053013564968403895": {
+  "category": "furniture.bathroom.cabinet",
+  "new": true,
+  "closest_existing": "furniture.living_room.cabinet",
+  "confidence": 0.82,
+  "reason": "Brands (Cersanit, Akvaton, Opadiris, etc.) and price range point to bathroom vanities/cabinets \u2014 closest existing is a cabinet but a distinct furniture.bathroom.cabinet category is needed.",
+  "products": 443,
+  "events": 21506
+ },
+ "2134905041696326587": {
+  "category": "apparel.shoes.moccasins",
+  "new": false,
+  "closest_existing": "apparel.shoes.moccasins",
+  "confidence": 0.65,
+  "reason": "Brands and browsing context (shoes, keds, dresses/jeans) point to casual slip-on leather shoes rather than sandals or sport shoes, matching moccasins.",
+  "products": 9,
+  "events": 21420
+ },
+ "2053013557930361385": {
+  "category": "construction.components.flooring",
+  "new": true,
+  "closest_existing": "construction.components.faucet",
+  "confidence": 0.88,
+  "reason": "Brands (Tarkett, IVC, Juteks) and low prices indicate floor coverings/linoleum\u2014a construction component, so flooring under construction.components fits best.",
+  "products": 39,
+  "events": 20583
+ },
+ "2053013552989470973": {
+  "category": "electronics.power.uninterruptible_power_supply",
+  "new": true,
+  "closest_existing": "computers.components.power_supply",
+  "confidence": 0.92,
+  "reason": "Brands (APC, CyberPower, Delta, Liebert, KSTAR) and views with desktops/notebooks indicate UPS/inverters/voltage conditioners for computers, so the nearest existing name is computer power supplies but a new electronics.power.uninterruptible_power_supply is more precise.",
+  "products": 423,
+  "events": 20010
+ },
+ "2053013552469377249": {
+  "category": "electronics.mount.tv_monitor",
+  "new": true,
+  "closest_existing": "electronics.video.tv",
+  "confidence": 0.86,
+  "reason": "Brands (Kromax, Onkron, Loctek, Brateck, Walfix, Holder) indicate TV/monitor wall and desk mounts/holders, so nearest existing is TVs but a distinct mounts category fits better.",
+  "products": 270,
+  "events": 20737
+ },
+ "2137704922018218396": {
+  "category": "apparel.jacket",
+  "new": false,
+  "closest_existing": "apparel.jacket",
+  "confidence": 0.87,
+  "reason": "Brands (Harley\u2011Davidson, Persona, Tom Farr, Conceptclub) and high median price point suggest outerwear/leather jackets, matching apparel.jacket.",
+  "products": 77,
+  "events": 19752
+ },
+ "2053013566310581247": {
+  "category": "auto.scooter_moped",
+  "new": true,
+  "closest_existing": "sport.bicycle",
+  "confidence": 0.8,
+  "reason": "Brand set (Dayun, Keeway, Doohan, Racer) and price range point to motorized scooters/mopeds\u2014closest existing is bicycles, but a new auto.scooter_moped category fits better.",
+  "products": 31,
+  "events": 20154
+ },
+ "2053013566344134657": {
+  "category": "sport.supplements",
+  "new": true,
+  "closest_existing": "sport.trainer",
+  "confidence": 0.62,
+  "reason": "Brands (Dymatize, BSN, Nutrex, Maxler, etc.) and price range indicate sports nutrition/supplements, so the closest existing is sport.trainer and a new category sport.supplements is appropriate.",
+  "products": 139,
+  "events": 19756
+ },
+ "2053013555413778833": {
+  "category": "furniture.bedroom.bed",
+  "new": false,
+  "closest_existing": "furniture.bedroom.bed",
+  "confidence": 0.78,
+  "reason": "Brands and price range indicate baby/children beds (cribs, cots, related furniture), which best matches furniture.bedroom.bed.",
+  "products": 159,
+  "events": 19512
+ },
+ "2053013559104766575": {
+  "category": "kids.fmcg.infant_formula",
+  "new": true,
+  "closest_existing": "kids.fmcg.diapers",
+  "confidence": 0.9,
+  "reason": "Product set is infant milk/formula (Nutrilon, Similac, NAN) so the closest existing is FMCG baby products; create kids.fmcg.infant_formula for formulas.",
+  "products": 122,
+  "events": 19408
+ },
+ "2053013563483620193": {
+  "category": "accessories.jewelry",
+  "new": true,
+  "closest_existing": "electronics.clocks",
+  "confidence": 0.75,
+  "reason": "Brands (Sokolov, Aquamarine) and price range point to jewelry (rings/pendants), which is a different product kind than clocks, so map to electronics.clocks and add accessories.jewelry.",
+  "products": 131,
+  "events": 19043
+ },
+ "2053013553283072273": {
+  "category": "kids.toys",
+  "new": false,
+  "closest_existing": "kids.toys",
+  "confidence": 0.95,
+  "reason": "Brands (Hasbro, Mattel, Trefl, Piatnik) and price range point to toys/board games, matching kids.toys.",
+  "products": 659,
+  "events": 18640
+ },
+ "2053013563391345499": {
+  "category": "appliances.personal.oral_care",
+  "new": true,
+  "closest_existing": "appliances.personal.hair_cutter",
+  "confidence": 0.85,
+  "reason": "Brands (Oral\u2011B, Philips, Colgate, Jetpik) and price range point to electric toothbrushes/oral irrigators; closest existing are small personal grooming appliances, so add appliances.personal.oral_care.",
+  "products": 67,
+  "events": 18943
+ },
+ "2053013566453186567": {
+  "category": "medicine.supplements",
+  "new": true,
+  "closest_existing": "medicine.tools.tonometer",
+  "confidence": 0.65,
+  "reason": "Product brands and prices indicate dietary supplements/sports nutrition; the only related existing first-part is medicine.tools.tonometer, so add medicine.supplements.",
+  "products": 120,
+  "events": 18918
+ },
+ "2090228401527849663": {
+  "category": "electronics.smartphone.accessories.chargers_and_cables",
+  "new": true,
+  "closest_existing": "electronics.smartphone",
+  "confidence": 0.75,
+  "reason": "Low\u2011price brands (UGREEN, Remax, Hoco, Orico, Canyon etc.) and co-views with smartphones indicate mobile accessories (cables/chargers/adapters) rather than full devices.",
+  "products": 433,
+  "events": 18555
+ },
+ "2053013562208551707": {
+  "category": "electronics.audio.acoustic",
+  "new": false,
+  "closest_existing": "electronics.audio.acoustic",
+  "confidence": 0.78,
+  "reason": "Most products look like car/vehicle audio speakers/subwoofers (brand Gerat) so the speakers/acoustic audio category fits best.",
+  "products": 203,
+  "events": 17426
+ },
+ "2055156924466332447": {
+  "category": "sport.fishing",
+  "new": true,
+  "closest_existing": "sport.bicycle",
+  "confidence": 0.34,
+  "reason": "Brands (Shimano, Okuma, Salmo, Graphiteleader) identify fishing tackle/rods/reels which is a sport/outdoor equipment category, so sport.bicycle is the closest existing sport.* name and I propose sport.fishing as the new specific name.",
+  "products": 279,
+  "events": 17121
+ },
+ "2053013558349791811": {
+  "category": "furniture.office.desk",
+  "new": true,
+  "closest_existing": "furniture.kitchen.table",
+  "confidence": 0.75,
+  "reason": "Brands, price range and 'also viewed' (computers.desktop, chairs) indicate furniture for working/computer use (desks), so the closest existing is kitchen.table but the actual category is office/computer desks.",
+  "products": 232,
+  "events": 17489
+ },
+ "2053013556579795419": {
+  "category": "kids.toys",
+  "new": false,
+  "closest_existing": "kids.toys",
+  "confidence": 0.86,
+  "reason": "Brand mix (VTech, Bambola, Chicco, Lorelli) and median price ~46 USD point to baby/children toys and play goods, matching kids.toys.",
+  "products": 94,
+  "events": 16784
+ },
+ "2090971680783466556": {
+  "category": "electronics.detector.metal_detector",
+  "new": true,
+  "closest_existing": "electronics.audio.microphone",
+  "confidence": 0.72,
+  "reason": "Brands (Garrett, Minelab, Nokta, Fisher) identify metal detectors \u2014 handheld electronic detectors similar in form/function to microphones, so add electronics.detector.metal_detector.",
+  "products": 35,
+  "events": 16336
+ },
+ "2053013558836331105": {
+  "category": "cosmetics.skin_care.face_masks",
+  "new": true,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.66,
+  "reason": "Brand mix and low median price indicate cosmetics/skin-care (especially sheet/face masks), and the nearest existing category is personal care appliances so I propose a new cosmetics.skin_care.face_masks name.",
+  "products": 434,
+  "events": 16232
+ },
+ "2053013554692358509": {
+  "category": "appliances.kitchen.kettle",
+  "new": false,
+  "closest_existing": "appliances.kitchen.kettle",
+  "confidence": 0.92,
+  "reason": "Brands (Unit, Redmond, Sinbo, Tristar, Maxwell) and low median price match small electric kettles and user sessions also view other small kitchen appliances including kettles.",
+  "products": 11,
+  "events": 15828
+ },
+ "2106075725441269865": {
+  "category": "appliances.environment.floor_cleaner",
+  "new": true,
+  "closest_existing": "appliances.environment.vacuum",
+  "confidence": 0.65,
+  "reason": "Products are low\u2011cost floor-cleaning tools (mops, spin/steam mops and similar) closest to cleaning appliances (vacuum), so a new specific floor_cleaner subcategory fits.",
+  "products": 35,
+  "events": 16058
+ },
+ "2095518917320508073": {
+  "category": "furniture.floor.rug",
+  "new": true,
+  "closest_existing": "furniture.bedroom.blanket",
+  "confidence": 0.82,
+  "reason": "Brand names (Ragolle, Vitebskiekovry, Balta) and price range indicate small rugs/carpets (home textiles); closest existing is bedroom blankets, so add furniture.floor.rug.",
+  "products": 162,
+  "events": 16036
+ },
+ "2089490106086851034": {
+  "category": "electronics.audio.music_tools.piano",
+  "new": false,
+  "closest_existing": "electronics.audio.music_tools.piano",
+  "confidence": 0.9,
+  "reason": "Brand names and price range match portable electronic keyboards/digital pianos, so electronics.audio.music_tools.piano is the best existing fit.",
+  "products": 10,
+  "events": 15342
+ },
+ "2125931803410694331": {
+  "category": "apparel.jacket",
+  "new": false,
+  "closest_existing": "apparel.jacket",
+  "confidence": 0.88,
+  "reason": "High median price and common brands (Tom Farr, Weekend, Persona) point to outerwear, and sessions also include shoes, dresses and jeans which fit jackets as the category.",
+  "products": 155,
+  "events": 15736
+ },
+ "2053013561814287111": {
+  "category": "furniture.bedroom.blanket",
+  "new": false,
+  "closest_existing": "furniture.bedroom.blanket",
+  "confidence": 0.82,
+  "reason": "Brands (Vladi, Perina, Barokko) and low median price indicate home bedding/blankets and users also view blankets and pillows, so blanket category fits best.",
+  "products": 143,
+  "events": 15268
+ },
+ "2053013559641637517": {
+  "category": "electronics.video.tv",
+  "new": false,
+  "closest_existing": "electronics.video.tv",
+  "confidence": 0.9,
+  "reason": "Median price ~ $900 and sessions show co-views with living-room furniture (sofa, cabinet) and other electronics, consistent with televisions.",
+  "products": 23,
+  "events": 14678
+ },
+ "2059484599414685885": {
+  "category": "sport.trainer",
+  "new": false,
+  "closest_existing": "sport.trainer",
+  "confidence": 0.65,
+  "reason": "Most items are low\u2011price fitness accessories (many Domyos) and are shopped together with sport equipment and wearable electronics, matching exercise/trainer goods.",
+  "products": 77,
+  "events": 15223
+ },
+ "2053013563307459413": {
+  "category": "appliances.personal.hair_care",
+  "new": true,
+  "closest_existing": "appliances.personal.hair_cutter",
+  "confidence": 0.65,
+  "reason": "Products are hair-care cosmetics (shampoos, conditioners, treatments) so the closest existing is personal hair appliances, but a new appliances.personal.hair_care category is needed.",
+  "products": 534,
+  "events": 14208
+ },
+ "2053013563768832881": {
+  "category": "appliances.kitchen.dishwasher",
+  "new": false,
+  "closest_existing": "appliances.kitchen.dishwasher",
+  "confidence": 0.9,
+  "reason": "Brands (Bosch, Electrolux, Gorenje, Candy, Beko, Indesit, Samsung) and the price range correspond to mid\u2011to\u2011high range dishwashers and users also view related large kitchen appliances.",
+  "products": 32,
+  "events": 14314
+ },
+ "2079713978300236035": {
+  "category": "sport.trainer",
+  "new": false,
+  "closest_existing": "sport.trainer",
+  "confidence": 0.7,
+  "reason": "Brand mix (Kampfer, Romana) and median price ~150 USD fit low-cost home fitness trainers/compact exercise equipment, and sessions also link to other sport items like bicycles and trainers.",
+  "products": 162,
+  "events": 14010
+ },
+ "2141355068383822734": {
+  "category": "appliances.iron",
+  "new": false,
+  "closest_existing": "appliances.iron",
+  "confidence": 0.8,
+  "reason": "Brands like Marta and Perilla, the price range (~$35 median) and 'also viewed' links to ironing boards and small kitchen appliances indicate small household irons/steamers.",
+  "products": 22,
+  "events": 13956
+ },
+ "2053013560841208525": {
+  "category": "auto.accessories.gps_navigator",
+  "new": true,
+  "closest_existing": "auto.accessories.videoregister",
+  "confidence": 0.65,
+  "reason": "Brands (Garmin, Navitel, Prestigio, Neoline) and prices point to in-car navigation/GPS devices (users also view dashcams), so the closest existing is videoregister but a new specific name gps_navigator fits best.",
+  "products": 43,
+  "events": 13893
+ },
+ "2095518906859913319": {
+  "category": "construction.tools.angle_grinder",
+  "new": true,
+  "closest_existing": "construction.tools.drill",
+  "confidence": 0.72,
+  "reason": "Product brands and prices indicate power tools (Makita, Bosch, DeWalt, Metabo); closest existing match is drills, but the assortment looks like angle grinders/grinders rather than drills so a new specific category is suggested.",
+  "products": 59,
+  "events": 13409
+ },
+ "2053013561352913645": {
+  "category": "accessories.bag",
+  "new": false,
+  "closest_existing": "accessories.bag",
+  "confidence": 0.92,
+  "reason": "Brands (Deuter, Salewa, Ferrino, Vaude, Travelite, Millet) and median price indicate outdoor/backpacks and travel luggage, matching accessories.bag.",
+  "products": 216,
+  "events": 13251
+ },
+ "2095518921355428757": {
+  "category": "furniture.living_room.cabinet",
+  "new": false,
+  "closest_existing": "furniture.living_room.cabinet",
+  "confidence": 0.88,
+  "reason": "Price range and dominant brand (BRW) point to small-to-mid priced living-room storage/furnishing items commonly sold as cabinets/sideboards, and users who view these also view sofas, beds and tables.",
+  "products": 16,
+  "events": 12894
+ },
+ "2053013558785999453": {
+  "category": "beauty.skin_care",
+  "new": true,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.25,
+  "reason": "Product brands and prices indicate cosmetics and skincare (creams, lotions, masks), so the nearest existing match is personal appliances but a new beauty.skin_care category is more appropriate.",
+  "products": 175,
+  "events": 12723
+ },
+ "2060981320581906480": {
+  "category": "electronics.lighting.flashlight",
+  "new": true,
+  "closest_existing": "electronics.clocks",
+  "confidence": 0.3,
+  "reason": "Brands (Nitecore, Fenix, Acebeam, Wuben, Energizer, Varta) and price range indicate flashlights/headlamps/portable lighting, so create electronics.lighting.flashlight under electronics.",
+  "products": 228,
+  "events": 13351
+ },
+ "2071490004441367490": {
+  "category": "sport.nutrition.supplements",
+  "new": true,
+  "closest_existing": "sport.trainer",
+  "confidence": 0.62,
+  "reason": "Product brands (Nutrex, Biotech, Muscletech, QNT etc.), price range and purchase behavior indicate sports nutrition/supplements \u2014 closest existing is sport.trainer but a new sport.nutrition.supplements category fits better.",
+  "products": 104,
+  "events": 12131
+ },
+ "2053013566587404305": {
+  "category": "sport.fishing.tackle",
+  "new": true,
+  "closest_existing": "sport.bicycle",
+  "confidence": 0.58,
+  "reason": "Product brands (Shimano, Daiwa, Okuma, Penn) and mid-range prices indicate fishing tackle (rods/reels), so the closest existing sport category is sport.bicycle but a new sport.fishing.tackle category fits better.",
+  "products": 240,
+  "events": 12459
+ },
+ "2053013560220451507": {
+  "category": "kids.carriage",
+  "new": false,
+  "closest_existing": "kids.carriage",
+  "confidence": 0.85,
+  "reason": "Top brands (Chicco, Lorelli, Bertoni, Polese) and 'also viewed' items point to baby transport/stroller products, matching kids.carriage.",
+  "products": 128,
+  "events": 12058
+ },
+ "2053013566411243525": {
+  "category": "sport.nutrition",
+  "new": true,
+  "closest_existing": "sport.trainer",
+  "confidence": 0.65,
+  "reason": "Top brands (Dymatize, Cellucor, BioTech, etc.), low median price and high conversion indicate sports nutrition/supplements; the nearest existing first part is sport so sport.trainer is the closest match but a new sport.nutrition category is appropriate.",
+  "products": 226,
+  "events": 12010
+ },
+ "2059484602216481097": {
+  "category": "auto.engine.outboard_motor",
+  "new": true,
+  "closest_existing": "country_yard.cultivator",
+  "confidence": 0.7,
+  "reason": "Brands (Mercury, Yamaha, Suzuki, Motorguide) indicate outboard/boat motors\u2014nearest existing category is outdoor engines (cultivators), so add auto.engine.outboard_motor.",
+  "products": 61,
+  "events": 12039
+ },
+ "2061717948468297988": {
+  "category": "construction.tools.knife",
+  "new": true,
+  "closest_existing": "construction.tools.saw",
+  "confidence": 0.55,
+  "reason": "Product brands (Victorinox, Gerber, Mora, Ruike) and price range indicate pocket/utility knives \u2014 closest existing is cutting tools (saw), so add a specific knives category under construction.tools.",
+  "products": 89,
+  "events": 11587
+ },
+ "2053013560010736293": {
+  "category": "country_yard.cultivator",
+  "new": false,
+  "closest_existing": "country_yard.cultivator",
+  "confidence": 0.8,
+  "reason": "Brands (Neva, Huter, Masteryard/Hyundai) and 'also viewed' items point to garden power equipment (rototillers/cultivators) at the shown price range.",
+  "products": 15,
+  "events": 10931
+ },
+ "2053013558727279193": {
+  "category": "appliances.personal.cosmetics",
+  "new": true,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.32,
+  "reason": "Product brands and prices clearly indicate makeup/cosmetics; the nearest existing category is personal appliances, so a new appliances.personal.cosmetics category is appropriate.",
+  "products": 246,
+  "events": 11555
+ },
+ "2053013558861496931": {
+  "category": "cosmetics.skin_care",
+  "new": true,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.35,
+  "reason": "Product list is clearly cosmetics/skin-care brands (creams, cleansers), nearest existing match is personal-care appliances but the proper category is cosmetics.skin_care.",
+  "products": 569,
+  "events": 10916
+ },
+ "2053013563215184719": {
+  "category": "beauty.hair_care",
+  "new": true,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.93,
+  "reason": "Brands (Kerastase, Matrix, Keune, Kativa, Framesi, etc.) and price range indicate hair-care cosmetics (shampoos, treatments), so create beauty.hair_care while the nearest existing category is appliances.personal.massager.",
+  "products": 362,
+  "events": 10846
+ },
+ "2053013558005858861": {
+  "category": "appliances.kitchen.cookware",
+  "new": true,
+  "closest_existing": "appliances.kitchen.kettle",
+  "confidence": 0.82,
+  "reason": "Brands and prices (Fissman, Berghoff, Rondell, etc.) indicate cookware/kitchenware, which is closest to small kitchen appliances like kettles but is a different product type.",
+  "products": 146,
+  "events": 10679
+ },
+ "2075962341748376288": {
+  "category": "apparel.tshirt",
+  "new": false,
+  "closest_existing": "apparel.tshirt",
+  "confidence": 0.75,
+  "reason": "Brands (Crockid, Carters, Noppies) and low prices indicate baby/kids clothing (tops/onesies/T\u2011shirts), so apparel.tshirt is the closest existing match.",
+  "products": 202,
+  "events": 10548
+ },
+ "2078957452669223168": {
+  "category": "beauty.makeup",
+  "new": true,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.6,
+  "reason": "Products are cosmetics/makeup (Pupa, Smashbox, Bourjois) and the nearest existing category is personal-care appliances, so I propose a new beauty.makeup category.",
+  "products": 499,
+  "events": 10128
+ },
+ "2110937189394154243": {
+  "category": "electronics.optics",
+  "new": true,
+  "closest_existing": "electronics.camera.photo",
+  "confidence": 0.86,
+  "reason": "Brand mix (Levenhuk, Celestron, Bushnell, Nikon, Bresser, Olympus) and price range indicate optical instruments (binoculars/telescopes/microscopes), which are closest to photo equipment but deserve a dedicated electronics.optics category.",
+  "products": 78,
+  "events": 10536
+ },
+ "2053013557955527211": {
+  "category": "construction.materials.laminate_flooring",
+  "new": true,
+  "closest_existing": "construction.tools.saw",
+  "confidence": 0.75,
+  "reason": "Brand list (Kronospan, Tarkett, Egger, Balterio etc.) identifies laminate/engineered flooring \u2014 closest existing is a construction tool (saw), so add specific new category for laminate flooring.",
+  "products": 177,
+  "events": 10047
+ },
+ "2053013558282682943": {
+  "category": "furniture.living_room.chair",
+  "new": false,
+  "closest_existing": "furniture.living_room.chair",
+  "confidence": 0.78,
+  "reason": "Median price (~$329) and co-views with sofa, cabinet and beds suggest living-room seating (armchairs/chairs) rather than kitchen or bedding items.",
+  "products": 12,
+  "events": 9419
+ },
+ "2053013554449088861": {
+  "category": "electronics.tablet",
+  "new": false,
+  "closest_existing": "electronics.tablet",
+  "confidence": 0.86,
+  "reason": "Common brands (Irbis, Amazon), price range (~$167 median) and 'also viewed' items (smartphones, TVs, desktops, audio) match tablets as the product type.",
+  "products": 7,
+  "events": 9961
+ },
+ "2070747673266226092": {
+  "category": "appliances.kitchen.cookware",
+  "new": true,
+  "closest_existing": "appliances.kitchen.kettle",
+  "confidence": 0.78,
+  "reason": "Brand mix (Tefal, Tramontina, Pyrex, Berghoff, Gipfel) and low median price indicate cookware/pots and pans rather than appliances, so kettle is the closest existing but a new cookware category is needed.",
+  "products": 129,
+  "events": 9758
+ },
+ "2099306010899383229": {
+  "category": "construction.tools.drill",
+  "new": false,
+  "closest_existing": "construction.tools.drill",
+  "confidence": 0.8,
+  "reason": "Brands (Bosch, Makita, Metabo, Hitachi, Ryobi, DeWalt) and price range match handheld power tools, and users also view drills and saws in the same sessions.",
+  "products": 57,
+  "events": 9346
+ },
+ "2053013560111399597": {
+  "category": "country_yard.tools.garden_power_tools",
+  "new": true,
+  "closest_existing": "construction.tools.saw",
+  "confidence": 0.82,
+  "reason": "Brands (Stihl, Makita, Bosch, Ryobi, Gardena, Greenworks) and browsing with lawn mowers/generators indicate outdoor petrol/electric garden power tools\u2014closest existing is construction.tools.saw, but a distinct garden power-tools category fits better.",
+  "products": 179,
+  "events": 9358
+ },
+ "2053013560463721151": {
+  "category": "electronics.camera.tripod",
+  "new": true,
+  "closest_existing": "electronics.camera.photo",
+  "confidence": 0.86,
+  "reason": "Top brands (Manfrotto, Gitzo, Joby, Yunteng, etc.) and viewing context point to camera supports (tripods/monopods), so the closest is electronics.camera.photo but a specific category electronics.camera.tripod fits best.",
+  "products": 94,
+  "events": 9195
+ },
+ "2053013558802776671": {
+  "category": "cosmetics.face_care",
+  "new": true,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.45,
+  "reason": "Products are mass-market skincare/cosmetics (Bioderma, Nivea, Vichy etc.), which don't fit any existing category \u2014 closest existing is personal-care appliances, so I created cosmetics.face_care.",
+  "products": 412,
+  "events": 9257
+ },
+ "2079713983761220055": {
+  "category": "kids.toys",
+  "new": false,
+  "closest_existing": "kids.toys",
+  "confidence": 0.87,
+  "reason": "Brands (Bestway, Intex, SmarTrike) and price range point to children\u2019s play equipment/inflatables and ride-ons, which fit the existing kids.toys category.",
+  "products": 14,
+  "events": 9167
+ },
+ "2116907504691576833": {
+  "category": "kids.toys",
+  "new": false,
+  "closest_existing": "kids.toys",
+  "confidence": 0.9,
+  "reason": "Brands (Silverlit, Hasbro, Rastar, WowWee, Tobot, Makeblock, Robotis) and price range indicate toy/robotic and RC toys, so the best match is kids.toys.",
+  "products": 104,
+  "events": 8758
+ },
+ "2076715364204413467": {
+  "category": "apparel.shirt",
+  "new": false,
+  "closest_existing": "apparel.shirt",
+  "confidence": 0.78,
+  "reason": "Top brands (Carter\u2019s, Crockid, Dirkje) and low median price indicate children's everyday clothing, closest to shirts/tops in the apparel section.",
+  "products": 393,
+  "events": 8817
+ },
+ "2053013561554240247": {
+  "category": "furniture.decor.artificial_trees",
+  "new": true,
+  "closest_existing": "furniture.universal.light",
+  "confidence": 0.62,
+  "reason": "Brand clues (Kaemingk, Triumphtree, Pinus) and prices point to artificial/seasonal Christmas trees/home d\u00e9cor; the closest existing fit is general home lighting so a new furniture.decor.artificial_trees category is appropriate.",
+  "products": 161,
+  "events": 9144
+ },
+ "2086471239416676686": {
+  "category": "country_yard.camping_equipment",
+  "new": true,
+  "closest_existing": "country_yard.furniture.hammok",
+  "confidence": 0.75,
+  "reason": "Brands (Coleman, Outwell, Robens, Bestway, Travellight, etc.) and price range point to camping/outdoor gear, so the nearest existing is outdoor garden furniture (hammok) and a dedicated country_yard.camping_equipment category is appropriate.",
+  "products": 57,
+  "events": 9045
+ },
+ "2119149008294249184": {
+  "category": "electronics.video.tv",
+  "new": false,
+  "closest_existing": "electronics.video.tv",
+  "confidence": 0.72,
+  "reason": "Browsing patterns (TVs, projectors, audio) and price range indicate small video/home-theater devices closely matching electronics.video.tv.",
+  "products": 4,
+  "events": 8754
+ },
+ "2053013558618227283": {
+  "category": "appliances.personal.cosmetics",
+  "new": true,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.7,
+  "reason": "Product list are low\u2011price color cosmetics/makeup (Smashbox, Bourjois, Pupa etc.), closest existing category is personal care appliances but a new cosmetics subcategory fits better.",
+  "products": 1135,
+  "events": 8624
+ },
+ "2053013560413389501": {
+  "category": "electronics.camera.photo",
+  "new": false,
+  "closest_existing": "electronics.camera.photo",
+  "confidence": 0.9,
+  "reason": "Top brand Fujifilm and browsing patterns point to still/photo cameras (compact/instant/mirrorless) matching electronics.camera.photo.",
+  "products": 20,
+  "events": 8397
+ },
+ "2053013561638126333": {
+  "category": "construction.tools.drill",
+  "new": false,
+  "closest_existing": "construction.tools.drill",
+  "confidence": 0.6,
+  "reason": "Also-viewed items are mostly power/tools (saw, drill, welding, faucet) and the price range fits mid-range power tools, so this category most closely matches drills/power tools.",
+  "products": 21,
+  "events": 8510
+ },
+ "2105319819401232597": {
+  "category": "electronics.audio.music_tools.instruments",
+  "new": true,
+  "closest_existing": "electronics.audio.music_tools.piano",
+  "confidence": 0.78,
+  "reason": "Brands (Mapex, Yamaha, Roland, Alesis, Sonor, Remo, Kurzweil, Peavey) and prices indicate musical instruments (drums, keyboards, PA/amps), so the nearest existing name is the piano music_tools entry and a new broader instruments category is needed.",
+  "products": 101,
+  "events": 8385
+ },
+ "2053013557225718275": {
+  "category": "construction.components.sink",
+  "new": true,
+  "closest_existing": "construction.components.faucet",
+  "confidence": 0.88,
+  "reason": "Brands (Blanco, Franke, Gran-stone, Florentina, Omoikiri, Teka) and also-viewed faucets/fixtures indicate this is a kitchen/bath sink category, closest to faucets but requiring a new sinks node.",
+  "products": 1107,
+  "events": 8331
+ },
+ "2136221634460123799": {
+  "category": "apparel.jacket",
+  "new": false,
+  "closest_existing": "apparel.jacket",
+  "confidence": 0.92,
+  "reason": "Brands (Tom Farr, Fila), median price ~127 USD and co-views with jeans/shoes/shirts indicate outerwear such as jackets.",
+  "products": 36,
+  "events": 8218
+ },
+ "2053013561302581993": {
+  "category": "sport.camping.tent",
+  "new": true,
+  "closest_existing": "accessories.bag",
+  "confidence": 0.46,
+  "reason": "Brands and prices indicate camping equipment (tents/sleeping bags) and the closest existing fine-grained category is outdoor bags, so create sport.camping.tent for tents.",
+  "products": 79,
+  "events": 8302
+ },
+ "2053013563366179673": {
+  "category": "appliances.personal.oral_care",
+  "new": true,
+  "closest_existing": "appliances.personal.hair_cutter",
+  "confidence": 0.75,
+  "reason": "Brands (Waterpik, Jetpik, Philips, Aquapick) indicate oral-care personal appliances, so the closest existing is personal appliances (hair_cutter) and a new appliances.personal.oral_care category is needed.",
+  "products": 26,
+  "events": 8238
+ },
+ "2102305967893905931": {
+  "category": "electronics.audio.digital_audio_player",
+  "new": true,
+  "closest_existing": "electronics.audio.headphone",
+  "confidence": 0.7,
+  "reason": "Brands (Cowon, Fiio, Hifiman, Ritmix, Sony) and prices point to portable digital audio players/DAPs which belong under electronics.audio, nearest existing is headphones so a new digital_audio_player subcategory is needed.",
+  "products": 49,
+  "events": 8071
+ },
+ "2070005009172398851": {
+  "category": "appliances.kitchen.grill",
+  "new": false,
+  "closest_existing": "appliances.kitchen.grill",
+  "confidence": 0.92,
+  "reason": "Brands (Grillver, Boyscout, Palisad) and median price match portable/outdoor grills and BBQ accessories, and users also viewed appliances.kitchen.grill.",
+  "products": 25,
+  "events": 7821
+ },
+ "2053013557645148695": {
+  "category": "electronics.audio.music_tools.guitar",
+  "new": true,
+  "closest_existing": "electronics.audio.music_tools.piano",
+  "confidence": 0.86,
+  "reason": "Brand mix (Fender, Squier, Yamaha, Ibanez, etc.) and price range indicate guitars\u2014closest existing is the music tools/piano bucket, so create electronics.audio.music_tools.guitar.",
+  "products": 228,
+  "events": 7927
+ },
+ "2070747671722722162": {
+  "category": "furniture.living_room.cabinet",
+  "new": false,
+  "closest_existing": "furniture.living_room.cabinet",
+  "confidence": 0.9,
+  "reason": "Brands, prices and co-views (beds, sofas, tables) indicate small-to-mid priced furniture storage units (cabinets/wardrobes), matching living_room.cabinet.",
+  "products": 48,
+  "events": 7534
+ },
+ "2053013562871251777": {
+  "category": "appliances.personal.massager",
+  "new": false,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.8,
+  "reason": "Brands (TouchBeauty, Gezatone, Beurer, Scarlett, Remington) and price range point to small personal-care/beauty devices (massagers, facial/beauty gadgets) matching appliances.personal.massager.",
+  "products": 16,
+  "events": 7511
+ },
+ "2053013566377689091": {
+  "category": "sport.nutrition",
+  "new": true,
+  "closest_existing": "sport.trainer",
+  "confidence": 0.82,
+  "reason": "Products are sports nutrition/supplements (Muscletech, Dymatize, Olimp etc.), so the nearest existing is sport.trainer but a new sport.nutrition category is appropriate.",
+  "products": 43,
+  "events": 7434
+ },
+ "2053013556521075159": {
+  "category": "kids.feeding",
+  "new": true,
+  "closest_existing": "appliances.personal.scales",
+  "confidence": 0.55,
+  "reason": "Brands (Medela, Philips, Chicco, NUK) and price range point to baby feeding/nursing appliances (breast pumps, bottle warmers, sterilizers) which are closest to small personal appliances but belong under kids.feeding.",
+  "products": 20,
+  "events": 7554
+ },
+ "2134905035589419799": {
+  "category": "sport.fishing.rods_and_reels",
+  "new": true,
+  "closest_existing": "sport.bicycle",
+  "confidence": 0.6,
+  "reason": "Brands (Scierra, Prologic, Greys, IMAX, Norfin) and price range indicate fishing equipment (rods/reels/tackle), so the best existing match is a sport.* category and a new specific name sport.fishing.rods_and_reels fits. ",
+  "products": 71,
+  "events": 7389
+ },
+ "2110937222638207897": {
+  "category": "furniture.bathroom.sink",
+  "new": true,
+  "closest_existing": "furniture.bathroom.bath",
+  "confidence": 0.62,
+  "reason": "Brands and price range (Roca, Cersanit, Akvaton, Opadiris) indicate bathroom washbasins/vanities, so bath is the closest existing and a new furniture.bathroom.sink category fits best.",
+  "products": 221,
+  "events": 7414
+ },
+ "2055909009252155819": {
+  "category": "appliances.kitchen.tableware",
+  "new": true,
+  "closest_existing": "appliances.kitchen.kettle",
+  "confidence": 0.3,
+  "reason": "Product mix (glassware, mugs, dishes, small kitchen/home items) is kitchen/tableware \u2014 the nearest existing entry is appliances.kitchen.kettle, but a new appliances.kitchen.tableware category fits better.",
+  "products": 323,
+  "events": 7186
+ },
+ "2053013562560873263": {
+  "category": "kids.books",
+  "new": true,
+  "closest_existing": "kids.toys",
+  "confidence": 0.8,
+  "reason": "Top brands (Machaon, Clever, Devar, AST) are children's book/educational publishers and price range fits kids' books rather than toys.",
+  "products": 431,
+  "events": 7044
+ },
+ "2055156895844401457": {
+  "category": "appliances.kitchen.tableware.glassware",
+  "new": true,
+  "closest_existing": "appliances.kitchen.kettle",
+  "confidence": 0.12,
+  "reason": "Products are branded glass/tableware (Luminarc, Krosno, Pasabahce) and no existing tableware category exists, so the nearest kitchen category is kettle and a new appliances.kitchen.tableware.glassware fits.",
+  "products": 122,
+  "events": 7248
+ },
+ "2053013561663292159": {
+  "category": "furniture.bedroom.bed_linens",
+  "new": true,
+  "closest_existing": "furniture.bedroom.blanket",
+  "confidence": 0.75,
+  "reason": "Product mix and brands point to bedroom textiles (sheets/duvet covers/pillowcases) which are bedding rather than singular blankets, so closest existing is blanket but a new specific 'bed_linens' fits better.",
+  "products": 144,
+  "events": 6922
+ },
+ "2055156924315337497": {
+  "category": "electronics.navigation.fishfinder",
+  "new": true,
+  "closest_existing": "electronics.smartphone",
+  "confidence": 0.75,
+  "reason": "Top brands (Garmin, Humminbird, Deeper) make portable marine GPS/sonar (fishfinders), so the closest existing category is portable electronics (electronics.smartphone) and the proper specific name is electronics.navigation.fishfinder.",
+  "products": 29,
+  "events": 6956
+ },
+ "2053013562359546659": {
+  "category": "medicine.contact_lenses",
+  "new": true,
+  "closest_existing": "medicine.tools.tonometer",
+  "confidence": 0.95,
+  "reason": "Top brands (Acuvue, CooperVision, Alcon) identify contact lenses, and the only related existing node is the medicine.tonometer, so add medicine.contact_lenses.",
+  "products": 428,
+  "events": 6760
+ },
+ "2127425439776375330": {
+  "category": "construction.tools.measuring_tools",
+  "new": true,
+  "closest_existing": "construction.tools.drill",
+  "confidence": 0.75,
+  "reason": "Brands (Leica, Stabila, Condtrol, Bosch) and prices indicate measuring and leveling instruments for construction, a different kind from drills so I map to the closest existing 'construction.tools.drill' and add a specific new category.",
+  "products": 63,
+  "events": 6735
+ },
+ "2134905039313961849": {
+  "category": "furniture.kitchen.chair",
+  "new": false,
+  "closest_existing": "furniture.kitchen.chair",
+  "confidence": 0.65,
+  "reason": "Most items appear to be low\u2011cost children's seating/small furniture (co\u2011viewed with kitchen chairs and beds and sold under kids brands), so kitchen chair is the closest existing match.",
+  "products": 81,
+  "events": 6718
+ },
+ "2053013559515808389": {
+  "category": "sport.skates",
+  "new": true,
+  "closest_existing": "apparel.shoes",
+  "confidence": 0.87,
+  "reason": "Brands (CCM, Bauer, Fischer, Tisa, Tempish) and prices match ice/inline/hockey skates \u2014 a sports footwear category best split out from general apparel.shoes as sport.skates.",
+  "products": 297,
+  "events": 6700
+ },
+ "2078957452635668734": {
+  "category": "beauty.makeup",
+  "new": true,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.48,
+  "reason": "Product brands and prices clearly indicate a cosmetics/makeup category (no beauty category exists), so the closest existing match is personal appliances.massager but a new category 'beauty.makeup' fits exactly.",
+  "products": 267,
+  "events": 6632
+ },
+ "2084218014168776941": {
+  "category": "kids.toys",
+  "new": false,
+  "closest_existing": "kids.toys",
+  "confidence": 0.76,
+  "reason": "Brands (Smoby, Keter, Zabiaka, etc.), price range and 'also viewed' (kids.toys, kids.swing, kids.carriage) indicate children's toys/large play equipment, so kids.toys is the best match.",
+  "products": 117,
+  "events": 6707
+ },
+ "2053013562644759347": {
+  "category": "furniture.bedroom.pillow",
+  "new": false,
+  "closest_existing": "furniture.bedroom.pillow",
+  "confidence": 0.85,
+  "reason": "Low\u2011price home textile assortment (brands like Machaon/Popurri) and browsing together with beds indicates bedding pillows.",
+  "products": 243,
+  "events": 6468
+ },
+ "2053013557385101831": {
+  "category": "furniture.bathroom.wash_basin",
+  "new": true,
+  "closest_existing": "furniture.bathroom.toilet",
+  "confidence": 0.82,
+  "reason": "Brands and price range match bathroom washbasins/sinks (no sink category exists), so the nearest existing is toilets but the real kind is washbasins.",
+  "products": 419,
+  "events": 6549
+ },
+ "2125175529001713727": {
+  "category": "construction.tools.drill",
+  "new": false,
+  "closest_existing": "construction.tools.drill",
+  "confidence": 0.78,
+  "reason": "Brands (Einhell, DeWalt, Ryobi) and mid-range prices indicate electric power tools (drills/impact drivers), and users also view saws and drills in sessions.",
+  "products": 23,
+  "events": 6353
+ },
+ "2125175570022007765": {
+  "category": "apparel.jacket",
+  "new": false,
+  "closest_existing": "apparel.jacket",
+  "confidence": 0.9,
+  "reason": "Brands (Tom Farr, Persona, Weekend), mid-high price range and browsing alongside dresses, jeans and shoes indicate outerwear/jackets.",
+  "products": 24,
+  "events": 6285
+ },
+ "2053013558098133555": {
+  "category": "appliances.kitchen.tableware",
+  "new": true,
+  "closest_existing": "appliances.kitchen.kettle",
+  "confidence": 0.35,
+  "reason": "Most items are low\u2011price kitchen tableware/serveware (IKEA, Luminarc, Pasabahce), so the closest existing first part is appliances.kitchen and a new specific name is appliances.kitchen.tableware.",
+  "products": 165,
+  "events": 6318
+ },
+ "2053013563332625239": {
+  "category": "appliances.personal.hair_care",
+  "new": true,
+  "closest_existing": "appliances.personal.hair_cutter",
+  "confidence": 0.78,
+  "reason": "Brands (Wella, Nioxin, Keune, etc.) and price range indicate professional haircare products (shampoos/conditions/treatments), so start from appliances.personal but create a hair_care subcategory.",
+  "products": 45,
+  "events": 6288
+ },
+ "2091727629378912491": {
+  "category": "apparel.costume",
+  "new": false,
+  "closest_existing": "apparel.costume",
+  "confidence": 0.9,
+  "reason": "Common brands (Arena) and shopping context point to swimwear/swimsuits, which matches apparel.costume.",
+  "products": 104,
+  "events": 5999
+ },
+ "2147846602826449803": {
+  "category": "construction.tools.saw",
+  "new": false,
+  "closest_existing": "construction.tools.saw",
+  "confidence": 0.86,
+  "reason": "Brands, price range and 'also viewed' (saw, drill, welding, generator) indicate this is a power tools category best matching saws (chainsaws/portable saws).",
+  "products": 43,
+  "events": 6204
+ },
+ "2053013561696846593": {
+  "category": "furniture.bedroom.bed_linen",
+  "new": true,
+  "closest_existing": "furniture.bedroom.blanket",
+  "confidence": 0.86,
+  "reason": "Brands (IKEA, Plitex, Askona, Ecotex, Vegas) and price distribution indicate bed linen/bedding products, so the nearest existing is blanket while a new specific name is furniture.bedroom.bed_linen.",
+  "products": 67,
+  "events": 6073
+ },
+ "2053013558668558935": {
+  "category": "appliances.personal.cosmetics",
+  "new": true,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.72,
+  "reason": "Products are cosmetics/makeup (brands like Smashbox, Pupa, Ardell), so the closest existing is personal appliances and a new category appliances.personal.cosmetics fits this product type.",
+  "products": 35,
+  "events": 6265
+ },
+ "2116907507795361987": {
+  "category": "construction.tools.drill",
+  "new": false,
+  "closest_existing": "construction.tools.drill",
+  "confidence": 0.78,
+  "reason": "Brand mix (Bosch, DeWalt, Makita, Metabo etc.), price range and 'also viewed' items point to handheld power tools such as drills/impact drivers, so construction.tools.drill is the best match.",
+  "products": 60,
+  "events": 5667
+ },
+ "2106075695351333719": {
+  "category": "furniture.universal.light",
+  "new": false,
+  "closest_existing": "furniture.universal.light",
+  "confidence": 0.87,
+  "reason": "Most items (brand Eskar, low median price ~15 USD) are small home lighting fixtures/lamps which best match furniture.universal.light.",
+  "products": 53,
+  "events": 5521
+ },
+ "2053013562753811257": {
+  "category": "electronics.smartphone.accessories",
+  "new": true,
+  "closest_existing": "electronics.smartphone",
+  "confidence": 0.75,
+  "reason": "Low-cost, mostly unbranded smartphone accessories (cases/chargers/cables/protectors/earbuds) frequently viewed with smartphones and headphones, so best fit under electronics.smartphone as a dedicated accessories subcategory.",
+  "products": 206,
+  "events": 5580
+ },
+ "2103807459595387724": {
+  "category": "cosmetics.body_care",
+  "new": true,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.62,
+  "reason": "Product set is personal care/cosmetics (Garnier, Palmers, Ecolab) \u2014 no beauty category exists, so nearest existing is personal care appliances; propose cosmetics.body_care as the proper new name.",
+  "products": 196,
+  "events": 5493
+ },
+ "2053013558072967729": {
+  "category": "appliances.kitchen.tableware",
+  "new": true,
+  "closest_existing": "appliances.kitchen.kettle",
+  "confidence": 0.35,
+  "reason": "Items are low\u2011priced kitchen tableware/glassware (Pasabahce, Luminarc, Tognana) and there is no tableware category, so the nearest existing kitchen item is appliances.kitchen.kettle and I created appliances.kitchen.tableware.",
+  "products": 112,
+  "events": 5524
+ },
+ "2053013556437189073": {
+  "category": "electronics.camera.video",
+  "new": false,
+  "closest_existing": "electronics.camera.video",
+  "confidence": 0.88,
+  "reason": "Brands and browsing context indicate baby/room video monitors \u2014 a subtype of video cameras, so electronics.camera.video is the best existing match.",
+  "products": 48,
+  "events": 5292
+ },
+ "2053013557510930959": {
+  "category": "electronics.audio.guitar_and_bass_amplifier",
+  "new": true,
+  "closest_existing": "electronics.audio.acoustic",
+  "confidence": 0.78,
+  "reason": "Brands (Fender, Marshall, Ampeg, Markbass, Boss, NUX) indicate guitar/bass amps and effects, closest existing is audio.acoustic but a new guitar/bass amplifier category fits better.",
+  "products": 110,
+  "events": 5331
+ },
+ "2053013564557362081": {
+  "category": "sport.trainer",
+  "new": false,
+  "closest_existing": "sport.trainer",
+  "confidence": 0.9,
+  "reason": "Brands (HouseFit, Technogym, Kettler) and mid-range prices indicate home exercise machines (treadmills/elliptals/bikes), matching sport.trainer.",
+  "products": 32,
+  "events": 5177
+ },
+ "2053013562183385881": {
+  "category": "construction.tools.light",
+  "new": false,
+  "closest_existing": "construction.tools.light",
+  "confidence": 0.92,
+  "reason": "Brands (Philips, Camelion, Gauss, Feron, Milight, etc.) and low prices indicate small lighting products (bulbs/lamps), matching construction.tools.light.",
+  "products": 150,
+  "events": 5154
+ },
+ "2151563850841850061": {
+  "category": "auto.accessories.player",
+  "new": false,
+  "closest_existing": "auto.accessories.player",
+  "confidence": 0.75,
+  "reason": "Low-priced car electronics from Neoline/Defender/Ritmix/Xiaomi \u2014 typical car audio/phone accessories most closely matching 'player' items.",
+  "products": 13,
+  "events": 5169
+ },
+ "2053013553887052089": {
+  "category": "electronics.clocks",
+  "new": false,
+  "closest_existing": "electronics.clocks",
+  "confidence": 0.82,
+  "reason": "Price profile and brands (budget smartwatches/fitness trackers) plus frequent co-views with smartphones and headphones match electronics.clocks.",
+  "products": 6,
+  "events": 5093
+ },
+ "2100065069302809284": {
+  "category": "kids.toys",
+  "new": false,
+  "closest_existing": "kids.toys",
+  "confidence": 0.78,
+  "reason": "Brands (Keter, Smoby, Ching-Ching) and median price point match children's play equipment/playhouses, which best fits kids.toys.",
+  "products": 26,
+  "events": 4838
+ },
+ "2053013561126421213": {
+  "category": "electronics.audio.headphone",
+  "new": false,
+  "closest_existing": "electronics.audio.headphone",
+  "confidence": 0.9,
+  "reason": "Low-priced Sony consumer audio items with browsing patterns (also viewed: headphones, smartphones, TVs) best match the headphones category.",
+  "products": 4,
+  "events": 4705
+ },
+ "2098563440799908223": {
+  "category": "construction.tools.grinder",
+  "new": true,
+  "closest_existing": "construction.tools.drill",
+  "confidence": 0.43,
+  "reason": "Brands and prices indicate handheld power grinders/rotary tools (Bosch, Metabo, Dremel, DeWalt), so the nearest existing is drill but the actual kind is grinders.",
+  "products": 32,
+  "events": 5068
+ },
+ "2145153815500816706": {
+  "category": "construction.tools.drill",
+  "new": false,
+  "closest_existing": "construction.tools.drill",
+  "confidence": 0.82,
+  "reason": "Brands (Bosch, DeWalt, Ryobi, Stanley, etc.) and co-views (saw, drill, welding, compressor) indicate power/hand tools, so the best existing match is drills.",
+  "products": 35,
+  "events": 4680
+ },
+ "2112418071384687332": {
+  "category": "electronics.optics.telescope",
+  "new": true,
+  "closest_existing": "electronics.camera.photo",
+  "confidence": 0.9,
+  "reason": "Brands Celestron, Meade and Levenhuk point to telescopes/optical instruments, so the closest existing is camera.photo but a new electronics.optics.telescope category is needed.",
+  "products": 27,
+  "events": 4678
+ },
+ "2075210504652981138": {
+  "category": "sport.trainer",
+  "new": false,
+  "closest_existing": "sport.trainer",
+  "confidence": 0.92,
+  "reason": "Brands (domyos, fitwell, leefitness) and median price indicate home fitness equipment (exercise trainers), matching sport.trainer.",
+  "products": 35,
+  "events": 4482
+ },
+ "2053013562393101093": {
+  "category": "books.comics",
+  "new": true,
+  "closest_existing": "computers.ebooks",
+  "confidence": 0.78,
+  "reason": "Most items are low-priced publisher titles/comics (brands like Hachette, Bubble), so the closest existing tag is computers.ebooks but the proper category is books.comics.",
+  "products": 451,
+  "events": 4405
+ },
+ "2079713971606127501": {
+  "category": "cosmetics.makeup",
+  "new": true,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.42,
+  "reason": "Product brands and prices are clearly cosmetics/makeup (no cosmetics category exists), so the nearest existing personal-care node is appliances.personal.massager and I propose cosmetics.makeup as the correct new category.",
+  "products": 118,
+  "events": 4209
+ },
+ "2088750507198775704": {
+  "category": "computers.peripherals.power_devices",
+  "new": true,
+  "closest_existing": "computers.components.power_supply",
+  "confidence": 0.75,
+  "reason": "Brand mix (APC, Huntkey, PowerPlant, Allocacoc, Gembird, Xiaomi) and low prices point to external/consumer power devices (UPS, power strips, chargers, power banks), nearest existing is PC power supplies so a new peripherals.power_devices name fits.",
+  "products": 148,
+  "events": 4224
+ },
+ "2053013556546240985": {
+  "category": "electronics.camera.video",
+  "new": false,
+  "closest_existing": "electronics.camera.video",
+  "confidence": 0.78,
+  "reason": "Brands (Ramili, Philips, Chicco) and price range point to baby video/audio monitors and similar small baby electronics, which best map to video camera/monitor products.",
+  "products": 26,
+  "events": 4144
+ },
+ "2089490116119625748": {
+  "category": "sport.nutrition",
+  "new": true,
+  "closest_existing": "sport.trainer",
+  "confidence": 0.79,
+  "reason": "Products are sports nutrition and shaker bottles (brands like BlenderBottle, Syntrax, QNT) so the nearest existing is sport.trainer, but a new sport.nutrition category better fits consumables and shakers.",
+  "products": 38,
+  "events": 4138
+ },
+ "2059484387635888645": {
+  "category": "computers.peripherals.printer",
+  "new": false,
+  "closest_existing": "computers.peripherals.printer",
+  "confidence": 0.92,
+  "reason": "Brands (Sunmi, IKKM, Merkurij/Daisy) and price range match POS/thermal/receipt printers and sessions also view printers, tablets and PCs, so this is a printer category.",
+  "products": 10,
+  "events": 3925
+ },
+ "2053013563248739153": {
+  "category": "cosmetics.hair_care",
+  "new": true,
+  "closest_existing": "appliances.personal.hair_cutter",
+  "confidence": 0.42,
+  "reason": "Brands and price point match hair-care cosmetics (shampoos, masks, treatments), while the nearest existing category is the personal hair appliance which is a different product type, so a new cosmetics.hair_care category is needed.",
+  "products": 311,
+  "events": 4074
+ },
+ "2053013561982059281": {
+  "category": "furniture.universal.light",
+  "new": false,
+  "closest_existing": "furniture.universal.light",
+  "confidence": 0.9,
+  "reason": "Brand set and price range match household lighting fixtures/lamps and users also viewed furniture.universal.light and related lighting categories.",
+  "products": 177,
+  "events": 3864
+ },
+ "2053013561747178243": {
+  "category": "furniture.bedroom.bedding",
+  "new": true,
+  "closest_existing": "furniture.bedroom.blanket",
+  "confidence": 0.7,
+  "reason": "Brands, price range and also-viewed items indicate bed textiles (sheets/duvet covers/etc.), which are bedding rather than blankets specifically.",
+  "products": 82,
+  "events": 4049
+ },
+ "2152289064542273825": {
+  "category": "construction.tools.drill",
+  "new": false,
+  "closest_existing": "construction.tools.drill",
+  "confidence": 0.88,
+  "reason": "Brand mix (Bosch, Makita, Einhell, Zubr) and price distribution match handheld power drills and users also view saw/drill tool pages.",
+  "products": 15,
+  "events": 3850
+ },
+ "2141229835995840847": {
+  "category": "construction.tools.drill",
+  "new": false,
+  "closest_existing": "construction.tools.drill",
+  "confidence": 0.87,
+  "reason": "Brands (Makita, Bosch, DeWalt, Ryobi, etc.) and median price match handheld power drills/drivers category used alongside saws and welding tools.",
+  "products": 37,
+  "events": 3839
+ },
+ "2134904816839688395": {
+  "category": "beauty.makeup",
+  "new": true,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.57,
+  "reason": "Products are low-priced cosmetics and makeup (Smashbox, Shiseido, Yves Rocher); closest existing is personal appliances but a new beauty.makeup category is more accurate.",
+  "products": 115,
+  "events": 3808
+ },
+ "2156718775112565355": {
+  "category": "furniture.kitchen.table",
+  "new": false,
+  "closest_existing": "furniture.kitchen.table",
+  "confidence": 0.75,
+  "reason": "Also-viewed items (desktops, chairs, cabinets, sofas) and median price ~$189 fit tables/desks best, and no dedicated office-desk category exists so kitchen.table is the closest match.",
+  "products": 1,
+  "events": 3596
+ },
+ "2110187392055903187": {
+  "category": "sport.fishing",
+  "new": true,
+  "closest_existing": "sport.bicycle",
+  "confidence": 0.78,
+  "reason": "Brand set (Prologic, DAM, Norfin, Bestway) and prices point to fishing/angling gear (rods, reels, inflatables), so closest existing is an outdoor sport equipment category and a new sport.fishing name is needed.",
+  "products": 10,
+  "events": 3775
+ },
+ "2126679652444405974": {
+  "category": "sport.fishing.tackle",
+  "new": true,
+  "closest_existing": "sport.bicycle",
+  "confidence": 0.4,
+  "reason": "Brand set (Berkley, Sufix, Owner, Korda, etc.) and low prices point to fishing tackle, which fits under sport but no fishing category exists so sport.bicycle is the closest existing and sport.fishing.tackle is proposed.",
+  "products": 78,
+  "events": 3778
+ },
+ "2116907507954745551": {
+  "category": "construction.tools.drill",
+  "new": false,
+  "closest_existing": "construction.tools.drill",
+  "confidence": 0.92,
+  "reason": "Brands (Makita, Bosch, Metabo, Hitachi) and co-views with saws/welding point to power drills/rotary power tools, matching construction.tools.drill.",
+  "products": 17,
+  "events": 3426
+ },
+ "2098563448148329133": {
+  "category": "kids.carriage",
+  "new": false,
+  "closest_existing": "kids.carriage",
+  "confidence": 0.78,
+  "reason": "Top brands (Inglesina, Mima, Cybex, Chicco) and session co-views with carriages and nursery furniture indicate this is a prams/strollers category.",
+  "products": 41,
+  "events": 3447
+ },
+ "2119910569631810087": {
+  "category": "construction.tools.drill",
+  "new": false,
+  "closest_existing": "construction.tools.drill",
+  "confidence": 0.9,
+  "reason": "Brands (Makita, Bosch, DeWalt, Metabo, Milwaukee, Hitachi) and related views point to professional power drills/rotary hammers, matching construction.tools.drill.",
+  "products": 47,
+  "events": 3409
+ },
+ "2158174724725670855": {
+  "category": "appliances.kitchen.kettle",
+  "new": false,
+  "closest_existing": "appliances.kitchen.kettle",
+  "confidence": 0.78,
+  "reason": "Brands (Polaris, Scarlett, Kitfort, Redmond, Vitek) and the price range strongly match small kitchen appliances, especially electric kettles which appear in the 'also viewed' list.",
+  "products": 12,
+  "events": 3567
+ },
+ "2106830258215846573": {
+  "category": "construction.components.faucet",
+  "new": false,
+  "closest_existing": "construction.components.faucet",
+  "confidence": 0.99,
+  "reason": "Brands (Grohe, Bravat, Damixa, AM.PM, etc.), price range and 'also viewed' items indicate this category is plumbing fixtures/taps (faucets).",
+  "products": 91,
+  "events": 3279
+ },
+ "2078957461921858354": {
+  "category": "apparel.tshirt",
+  "new": false,
+  "closest_existing": "apparel.tshirt",
+  "confidence": 0.78,
+  "reason": "Brands and low median price indicate mass-market children's clothing, most closely matching T\u2011shirts/children's tops in apparel.tshirt.",
+  "products": 100,
+  "events": 3282
+ },
+ "2061717948367634684": {
+  "category": "construction.tools.hand_tools",
+  "new": true,
+  "closest_existing": "construction.tools.drill",
+  "confidence": 0.45,
+  "reason": "Brands (Leatherman, Gerber, Bessey, Metabo) indicate a mix of handheld and power tools so the nearest existing fine-grained category is drills, but the real set fits a new construction.tools.hand_tools category.",
+  "products": 33,
+  "events": 3359
+ },
+ "2060981320548352046": {
+  "category": "country_yard.camping",
+  "new": true,
+  "closest_existing": "country_yard.furniture.hammok",
+  "confidence": 0.55,
+  "reason": "Brands (Naturehike, Kovea, Bestway) and price range point to camping/outdoor equipment; the closest existing match is outdoor furniture (hammok), but a new country_yard.camping category is more appropriate.",
+  "products": 28,
+  "events": 3282
+ },
+ "2127424806855902066": {
+  "category": "furniture.kitchen.chair",
+  "new": false,
+  "closest_existing": "furniture.kitchen.chair",
+  "confidence": 0.65,
+  "reason": "Brands (Stokke, Inglesina) and related views (kids.carriage, furniture.kitchen.chair, kids.swing) indicate child seating/high-chair items, so kitchen chair is the closest existing category.",
+  "products": 66,
+  "events": 3234
+ },
+ "2075210506573972478": {
+  "category": "accessories.wallet",
+  "new": false,
+  "closest_existing": "accessories.wallet",
+  "confidence": 0.88,
+  "reason": "Brands (Picard, Petek) and low median price point match small leather goods (wallets), and sessions also view bags and wallets.",
+  "products": 47,
+  "events": 3168
+ },
+ "2086471225382536008": {
+  "category": "furniture.living_room.cabinet",
+  "new": false,
+  "closest_existing": "furniture.living_room.cabinet",
+  "confidence": 0.8,
+  "reason": "Brands and price range match small living-room furniture (TV stands/coffee tables/small cabinets) and sessions also view sofas, cabinets and bedroom/kitchen furniture, so living_room.cabinet fits best.",
+  "products": 26,
+  "events": 3186
+ },
+ "2152289023127715889": {
+  "category": "auto.accessories.floor_mats",
+  "new": true,
+  "closest_existing": "auto.accessories.player",
+  "confidence": 0.2,
+  "reason": "Brands (Novline, Norplast, Klever) and price range match car interior accessories (floor/trunk mats), which are not in the existing list so I picked a nearest auto.accessories entry and proposed a specific new name.",
+  "products": 96,
+  "events": 3223
+ },
+ "2127425438190928416": {
+  "category": "construction.tools.ladder",
+  "new": true,
+  "closest_existing": "construction.tools.painting",
+  "confidence": 0.8,
+  "reason": "Brands (Krause, Alumet, Sibrteh) and browsing context (painting, drill, saw) indicate ladders/step-ladders, a different product type so add construction.tools.ladder.",
+  "products": 99,
+  "events": 3066
+ },
+ "2147123662791115686": {
+  "category": "accessories.bag",
+  "new": false,
+  "closest_existing": "accessories.bag",
+  "confidence": 0.88,
+  "reason": "Brand mix (Devente, Kite, Grizzly, Rinax etc.), price range and co-views with kids items indicate these are school/kids backpacks and bags, a subtype of accessories.bag.",
+  "products": 222,
+  "events": 3065
+ },
+ "2060237588744111062": {
+  "category": "sport.trainer",
+  "new": false,
+  "closest_existing": "sport.trainer",
+  "confidence": 0.95,
+  "reason": "Brands (Steelflex), price (~$1k) and 'also viewed' (sport.trainer, running shoes, bikes) indicate these are home exercise machines / trainers.",
+  "products": 3,
+  "events": 2860
+ },
+ "2071489994601529806": {
+  "category": "appliances.kitchen.cookware",
+  "new": true,
+  "closest_existing": "appliances.kitchen.grill",
+  "confidence": 0.78,
+  "reason": "Brands (Gipfel, Berghoff, Tognana, Smeg) and prices indicate cookware (pots, pans, kitchenware) which has no existing category, so closest is grill and I created appliances.kitchen.cookware.",
+  "products": 50,
+  "events": 2976
+ },
+ "2053013558978937451": {
+  "category": "kids.fmcg.infant_formula",
+  "new": true,
+  "closest_existing": "kids.fmcg.diapers",
+  "confidence": 0.9,
+  "reason": "Products are low-priced baby nutrition (Nutricia, Kabrita) so the nearest existing bucket is kids.fmcg.diapers; create kids.fmcg.infant_formula for these formula/milk items.",
+  "products": 60,
+  "events": 3010
+ },
+ "2060981320481243178": {
+  "category": "country_yard.camping",
+  "new": true,
+  "closest_existing": "appliances.kitchen.grill",
+  "confidence": 0.73,
+  "reason": "Brands (Optimus, Kovea, Campingaz, Naturehike) and price range match portable camping stoves and cookware which are closest to kitchen grills but belong in an outdoor/camping category.",
+  "products": 30,
+  "events": 2875
+ },
+ "2146660886926852416": {
+  "category": "apparel.underwear",
+  "new": false,
+  "closest_existing": "apparel.underwear",
+  "confidence": 0.92,
+  "reason": "Brands (Nike, Puma, Noppies), price range and 'also viewed' items (apparel.underwear, tshirt) indicate lingerie/sports-underwear rather than other apparel types.",
+  "products": 17,
+  "events": 2605
+ },
+ "2135658359968236364": {
+  "category": "furniture.kitchen.chair",
+  "new": false,
+  "closest_existing": "furniture.kitchen.chair",
+  "confidence": 0.55,
+  "reason": "Brands (Stokke, Beaba, Tega) and also-viewed items point to baby seating/high-chair and related baby furniture, most similar to kitchen/chair products.",
+  "products": 29,
+  "events": 2794
+ },
+ "2079713982830084515": {
+  "category": "sport.camping_tent",
+  "new": true,
+  "closest_existing": "accessories.bag",
+  "confidence": 0.6,
+  "reason": "Brands (Outwell, Naturehike, Norfin) and price range match camping/tents gear, which isn't in list \u2014 closest existing is accessories.bag but the true class is camping tents.",
+  "products": 15,
+  "events": 2693
+ },
+ "2080463777718862211": {
+  "category": "appliances.personal.makeup",
+  "new": true,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.72,
+  "reason": "Brand list (Smashbox, Pupa, Essence, Lumene, Eveline) and low price points indicate cosmetics/makeup, so nearest existing is personal appliances but a new category appliances.personal.makeup fits exactly.",
+  "products": 180,
+  "events": 2512
+ },
+ "2116907518801216297": {
+  "category": "electronics.telephone",
+  "new": false,
+  "closest_existing": "electronics.telephone",
+  "confidence": 0.6,
+  "reason": "Brands (President, Technomax) point to communication/radio devices which best match the phones/telephone category and align with 'also viewed' smartphones and clocks.",
+  "products": 4,
+  "events": 2588
+ },
+ "2084962291626803333": {
+  "category": "cosmetics.makeup",
+  "new": true,
+  "closest_existing": "accessories.bag",
+  "confidence": 0.3,
+  "reason": "Products are cosmetics/makeup (Pupa, Flormar, Smashbox), so the nearest existing bucket is accessories.bag, but a new cosmetics.makeup category is appropriate.",
+  "products": 100,
+  "events": 2508
+ },
+ "2053013553459233053": {
+  "category": "auto.accessories.engine_oil",
+  "new": true,
+  "closest_existing": "auto.accessories.anti_freeze",
+  "confidence": 0.9,
+  "reason": "Brands (Mobil, Motul, ELF, Gazpromneft, Bardahl, etc.), price and product mix indicate motor oils/lubricants (automotive fluids), so the nearest existing category is auto.accessories.anti_freeze and the proper new name is auto.accessories.engine_oil.",
+  "products": 50,
+  "events": 2436
+ },
+ "2094006184079000416": {
+  "category": "electronics.audio.music_tools.guitar",
+  "new": true,
+  "closest_existing": "electronics.audio.music_tools.piano",
+  "confidence": 0.87,
+  "reason": "Brand mix (Stagg, Yamaha, Gewa, Strunal, Flight) and price range point to musical string instruments, chiefly acoustic guitars, so the nearest existing is music_tools.piano and a new guitars category is needed.",
+  "products": 61,
+  "events": 2436
+ },
+ "2080463777567867259": {
+  "category": "beauty.makeup",
+  "new": true,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.82,
+  "reason": "Product brands and prices indicate mass-market makeup/cosmetics not present in the taxonomy so the nearest existing match is personal appliances, but the correct new category is beauty.makeup.",
+  "products": 308,
+  "events": 2423
+ },
+ "2053013559935238815": {
+  "category": "country_yard.lawn_mower",
+  "new": false,
+  "closest_existing": "country_yard.lawn_mower",
+  "confidence": 0.9,
+  "reason": "Brands (Viking, Bosch, AL\u2011KO), price range and \"also viewed\" items (lawn_mower, cultivator, pumps/generators) indicate garden power equipment\u2014most specifically lawn mowers.",
+  "products": 15,
+  "events": 2339
+ },
+ "2053013565589160919": {
+  "category": "apparel.shoes.moccasins",
+  "new": false,
+  "closest_existing": "apparel.shoes.moccasins",
+  "confidence": 0.75,
+  "reason": "Brands (Rieker, Caprice, Greyder) and low median price match casual flat shoes/loafers (moccasins); shoppers also view other flat/summer shoes.",
+  "products": 53,
+  "events": 2127
+ },
+ "2134905045328592909": {
+  "category": "sport.ball",
+  "new": true,
+  "closest_existing": "sport.tennis",
+  "confidence": 0.75,
+  "reason": "Brands (Wilson, Babolat, Spalding, Molten, Mitre) and prices indicate sports balls (tennis/football/basketball/volleyball); the closest existing is sport.tennis but a new sport.ball category fits better.",
+  "products": 40,
+  "events": 2148
+ },
+ "2127425270821421370": {
+  "category": "sport.fishing.lure",
+  "new": true,
+  "closest_existing": "sport.bicycle",
+  "confidence": 0.18,
+  "reason": "Brands (Duo, Lunkerhunt, MadCat) are fishing-lure makers so this is fishing tackle; no fishing category exists so the closest listed sport.* item is sport.bicycle and a new sport.fishing.lure is needed.",
+  "products": 96,
+  "events": 2359
+ },
+ "2145727399348666855": {
+  "category": "sport.nutrition",
+  "new": true,
+  "closest_existing": "sport.trainer",
+  "confidence": 0.66,
+  "reason": "Brands and price indicate sports nutrition/supplements (GeneticLab, Maxler, Fit\u2011Rx); closest existing section is sport.trainer, so add sport.nutrition for this distinct product type.",
+  "products": 14,
+  "events": 2124
+ },
+ "2075210506532029436": {
+  "category": "accessories.wallet",
+  "new": false,
+  "closest_existing": "accessories.wallet",
+  "confidence": 0.92,
+  "reason": "Brands (Petek, Karya) and the low median price point fit small leather goods; \"also viewed\" includes bags, belts and umbrellas which match wallet shoppers.",
+  "products": 21,
+  "events": 2004
+ },
+ "2127425432411177496": {
+  "category": "beauty.makeup.nail_polish",
+  "new": true,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.47,
+  "reason": "Brand mix (Orly, CND, Rimmel, PNB) and very low prices indicate nail polish/cosmetics; the nearest existing category is personal massagers, so a new beauty.makeup.nail_polish is needed.",
+  "products": 385,
+  "events": 2123
+ },
+ "2075962341790319330": {
+  "category": "apparel.underwear",
+  "new": false,
+  "closest_existing": "apparel.underwear",
+  "confidence": 0.85,
+  "reason": "Brands (Crockid, Carter's), low prices and co-views with diapers/carriages indicate baby/children underwear/onesies, so apparel.underwear is the closest match.",
+  "products": 217,
+  "events": 2060
+ },
+ "2053013560035902119": {
+  "category": "country_yard.garden_power_tools",
+  "new": true,
+  "closest_existing": "construction.tools.saw",
+  "confidence": 0.78,
+  "reason": "Brands (Stihl, Husqvarna, Gardena, Makita, DeWalt) and price range indicate garden/yard petrol/electric power tools (chainsaws, trimmers, blowers) \u2014 closest existing is saws, but a new country_yard.garden_power_tools name fits better.",
+  "products": 69,
+  "events": 2109
+ },
+ "2070747673358500784": {
+  "category": "appliances.kitchen.cookware",
+  "new": true,
+  "closest_existing": "appliances.kitchen.kettle",
+  "confidence": 0.62,
+  "reason": "Brands (Bergner, Berghoff, Polaris, etc.) and low median price point to cookware/utensils rather than appliances, so kettle is the closest existing but a new cookware category fits better.",
+  "products": 37,
+  "events": 1942
+ },
+ "2145603402644587402": {
+  "category": "electronics.optics.microscopes_and_telescopes",
+  "new": true,
+  "closest_existing": "electronics.camera.photo",
+  "confidence": 0.81,
+  "reason": "Top brands Levenhuk and Bresser are makers of microscopes/telescopes (optical instruments), closest to camera/optics but a distinct product type so a new optics subcategory fits.",
+  "products": 19,
+  "events": 1940
+ },
+ "2124430574616576362": {
+  "category": "sport.fitness.accessories",
+  "new": true,
+  "closest_existing": "sport.trainer",
+  "confidence": 0.7,
+  "reason": "Products are small fitness accessories (Technogym-related, low median price) so the nearest existing match is sport.trainer, but a new sport.fitness.accessories category better describes them.",
+  "products": 11,
+  "events": 1919
+ },
+ "2142171269733286244": {
+  "category": "sport.fishing",
+  "new": true,
+  "closest_existing": "sport.bicycle",
+  "confidence": 0.65,
+  "reason": "Brands (Masterfish, Rextor, Heinola, Mora, Tonar) indicate fishing tackle \u2014 nearest existing category is sport.bicycle, so add sport.fishing for specificity.",
+  "products": 22,
+  "events": 2001
+ },
+ "2155812777791324581": {
+  "category": "country_yard.lawn_mower",
+  "new": false,
+  "closest_existing": "country_yard.lawn_mower",
+  "confidence": 0.9,
+  "reason": "Brands (Husqvarna, AL\u2011KO, Greenworks, Huter) and the price range indicate garden power equipment\u2014most consistent with lawn mowers.",
+  "products": 23,
+  "events": 1848
+ },
+ "2145727399558382059": {
+  "category": "sport.supplements",
+  "new": true,
+  "closest_existing": "sport.trainer",
+  "confidence": 0.86,
+  "reason": "Brands (BSN, Cellucor, MHP, Muscletech) and price range indicate sports nutrition/supplements, a new sport subcategory best matching but closest existing is sport.trainer.",
+  "products": 59,
+  "events": 1823
+ },
+ "2074462942123786261": {
+  "category": "sport.nutrition",
+  "new": true,
+  "closest_existing": "sport.trainer",
+  "confidence": 0.78,
+  "reason": "Brands and price range indicate sports nutrition/supplements; no existing nutrition category exists so sport.trainer is the closest existing match and a new name sport.nutrition is appropriate.",
+  "products": 70,
+  "events": 1795
+ },
+ "2053013558593061457": {
+  "category": "beauty.makeup",
+  "new": true,
+  "closest_existing": "accessories.bag",
+  "confidence": 0.72,
+  "reason": "Brand mix (Shiseido, Bourjois, Pupa, etc.) and low price points clearly indicate makeup/cosmetics \u2014 no cosmetics category exists so the nearest existing is accessories.bag and a new category beauty.makeup is appropriate.",
+  "products": 334,
+  "events": 1914
+ },
+ "2059484599339188409": {
+  "category": "sport.trainer",
+  "new": false,
+  "closest_existing": "sport.trainer",
+  "confidence": 0.92,
+  "reason": "Brands Fitlux/DFC and price range point to home fitness equipment (treadmills/exercise bikes), matching sport.trainer.",
+  "products": 6,
+  "events": 1659
+ },
+ "2150829959453606568": {
+  "category": "electronics.clocks",
+  "new": false,
+  "closest_existing": "electronics.clocks",
+  "confidence": 0.7,
+  "reason": "Low\u2011price Timson items and the \"also viewed\" set (kettles, lights, pillows) point to small household clocks/timers, matching electronics.clocks.",
+  "products": 1,
+  "events": 1725
+ },
+ "2141478391348462154": {
+  "category": "accessories.cosmetics",
+  "new": true,
+  "closest_existing": "accessories.bag",
+  "confidence": 0.65,
+  "reason": "The products are cosmetics/makeup (brands like Pupa, Topface, Ardell) which best fit under personal accessories\u2014no existing cosmetics category exists, so accessories.bag is the closest specific match.",
+  "products": 58,
+  "events": 1730
+ },
+ "2060237591176806498": {
+  "category": "country_yard.lawn_mower",
+  "new": false,
+  "closest_existing": "country_yard.lawn_mower",
+  "confidence": 0.75,
+  "reason": "Brands (Palisad, OBI), related 'also viewed' garden items (swing, hammock) and median price ~USD283 fit garden power equipment such as lawn mowers.",
+  "products": 5,
+  "events": 1655
+ },
+ "2116907525201723525": {
+  "category": "sport.trainer",
+  "new": false,
+  "closest_existing": "sport.trainer",
+  "confidence": 0.92,
+  "reason": "Top brands Tacx and Btwin indicate indoor bicycle trainers/rollers, which belong under sport.trainer.",
+  "products": 12,
+  "events": 1629
+ },
+ "2053013557695480347": {
+  "category": "construction.materials.adhesives_and_sealants",
+  "new": true,
+  "closest_existing": "construction.tools.painting",
+  "confidence": 0.82,
+  "reason": "Brands (Bergauf, Tytan, Knauf, Weber, BASF) and low prices point to building chemicals (adhesives, sealants, putty) so the nearest existing is construction.tools.painting but a dedicated adhesives_and_sealants subcategory is more accurate.",
+  "products": 50,
+  "events": 1648
+ },
+ "2110187395755278421": {
+  "category": "apparel.tshirt",
+  "new": false,
+  "closest_existing": "apparel.tshirt",
+  "confidence": 0.6,
+  "reason": "Price point and brands plus 'also viewed' (dresses, skirts, jeans, underwear) point to low\u2011cost casual women's tops like t\u2011shirts.",
+  "products": 101,
+  "events": 1605
+ },
+ "2146430800990568867": {
+  "category": "cosmetics.hair_care",
+  "new": true,
+  "closest_existing": "appliances.personal.hair_cutter",
+  "confidence": 0.65,
+  "reason": "Brands (Garnier, L'Oreal, Kapous, Estel) and low prices indicate mass-market hair/beauty products, nearest existing match is personal hair cutter so propose cosmetics.hair_care.",
+  "products": 151,
+  "events": 1633
+ },
+ "2078957452602114300": {
+  "category": "cosmetics.makeup",
+  "new": true,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.78,
+  "reason": "Brands and price range are typical cosmetics/makeup (Bourjois, Shiseido, Pupa etc.), so the nearest existing is the personal-care appliances entry but a new cosmetics.makeup category is appropriate.",
+  "products": 137,
+  "events": 1483
+ },
+ "2053013561914950413": {
+  "category": "furniture.bedroom.pillowcase",
+  "new": true,
+  "closest_existing": "furniture.bedroom.pillow",
+  "confidence": 0.78,
+  "reason": "Low-priced Ikea/Ecotex/Arua items strongly suggest small bed textiles (pillowcases/sheets); the existing closest match is pillows, but the actual products are more likely pillowcases (different product).",
+  "products": 14,
+  "events": 1536
+ },
+ "2060981320514797612": {
+  "category": "sport.camping",
+  "new": true,
+  "closest_existing": "accessories.bag",
+  "confidence": 0.62,
+  "reason": "Brands (Ferrino, Kovea, Regatta) and session views suggest outdoor/camping equipment (backpacks, stoves), closest existing is bags but the real category is camping gear.",
+  "products": 20,
+  "events": 1472
+ },
+ "2053013556403634639": {
+  "category": "electronics.baby_monitor",
+  "new": true,
+  "closest_existing": "electronics.camera.video",
+  "confidence": 0.75,
+  "reason": "Brands (Motorola, VTech, Philips), price range and views with kids products indicate baby audio/video monitors\u2014consumer video/audio devices best matched to camera.video, but should be a new electronics.baby_monitor category.",
+  "products": 9,
+  "events": 1466
+ },
+ "2058719829233238746": {
+  "category": "apparel.sock",
+  "new": false,
+  "closest_existing": "apparel.sock",
+  "confidence": 0.85,
+  "reason": "Low median price (~$10) and strong co-views with apparel.shoes and sport.trainer indicate these are footwear-related low-cost items (socks).",
+  "products": 3,
+  "events": 1448
+ },
+ "2071489994693804498": {
+  "category": "appliances.kitchen.cookware",
+  "new": true,
+  "closest_existing": "appliances.kitchen.kettle",
+  "confidence": 0.82,
+  "reason": "Brands (Gipfel, Rondell, Ballarini, Tefal, Polaris, Redmond) and low prices indicate pots/pans and other cookware, so the closest existing is small kitchen appliances (kettle) but a new appliances.kitchen.cookware category is needed.",
+  "products": 49,
+  "events": 1447
+ },
+ "2134904835026190593": {
+  "category": "accessories.bag",
+  "new": false,
+  "closest_existing": "accessories.bag",
+  "confidence": 0.88,
+  "reason": "Price range, brands (e.g. 'Frozen' kids designs) and 'also viewed' links to shoes and bags indicate this is a bag/backpack assortment.",
+  "products": 55,
+  "events": 1358
+ },
+ "2053013562451821351": {
+  "category": "electronics.smartphone.accessories",
+  "new": true,
+  "closest_existing": "electronics.smartphone",
+  "confidence": 0.78,
+  "reason": "Very low-priced, unbranded items commonly bought with phones and headphones \u2014 these are smartphone accessories (cases/chargers/screen protectors), so nearest existing is electronics.smartphone but a new accessories subcategory fits better.",
+  "products": 61,
+  "events": 1429
+ },
+ "2090971680431145002": {
+  "category": "sport.fishing.reel",
+  "new": true,
+  "closest_existing": "sport.bicycle",
+  "confidence": 0.38,
+  "reason": "Brands Prologic and MAD indicate fishing gear (likely reels) and the closest available first part is sport, so propose sport.fishing.reel.",
+  "products": 17,
+  "events": 1357
+ },
+ "2070004998778912979": {
+  "category": "appliances.kitchen.cookware",
+  "new": true,
+  "closest_existing": "appliances.kitchen.kettle",
+  "confidence": 0.75,
+  "reason": "Brands (Pyrex, Bergner, Guzzini, Berghoff) and price range point to non\u2011electric kitchen cookware/tableware rather than an appliance, so kettle is the closest existing but a new cookware name fits better.",
+  "products": 19,
+  "events": 1307
+ },
+ "2100065069009208002": {
+  "category": "kids.toys",
+  "new": false,
+  "closest_existing": "kids.toys",
+  "confidence": 0.86,
+  "reason": "Brands (zebratoys, romana, palplay) and related views (kids.toys, kids.dolls, kids.swing) indicate children\u2019s toys/play equipment rather than adult furniture.",
+  "products": 4,
+  "events": 1287
+ },
+ "2126679657276244294": {
+  "category": "kids.high_chair",
+  "new": true,
+  "closest_existing": "kids.carriage",
+  "confidence": 0.8,
+  "reason": "Brands (Fitchbaby, Lorelli, Fisher-Price) and low price range point to baby feeding/high chairs (baby equipment), so the closest existing is kids.carriage but a new specific kids.high_chair category is needed.",
+  "products": 5,
+  "events": 1329
+ },
+ "2053013558643393109": {
+  "category": "appliances.personal.cosmetics",
+  "new": true,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.78,
+  "reason": "Products are cosmetics/makeup brands (Smashbox, L'Oreal, VT) which don't exist in the list; the nearest existing category is personal appliances, so create appliances.personal.cosmetics.",
+  "products": 16,
+  "events": 1270
+ },
+ "2105319817211805903": {
+  "category": "electronics.audio.music_tools.percussion",
+  "new": true,
+  "closest_existing": "electronics.audio.music_tools.piano",
+  "confidence": 0.62,
+  "reason": "Top brands (Meinl, Remo, Stagg, Gewa) point to drums/percussion, so piano is the closest existing match but a new electronics.audio.music_tools.percussion better fits.",
+  "products": 63,
+  "events": 1285
+ },
+ "2127425430859285014": {
+  "category": "cosmetics.nail_polish",
+  "new": true,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.48,
+  "reason": "Product brands and low price point point to personal care cosmetics (mostly nail polishes), so the closest existing is personal appliances but a new cosmetics.nail_polish category fits better.",
+  "products": 66,
+  "events": 1283
+ },
+ "2053013558559507023": {
+  "category": "beauty.makeup",
+  "new": true,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.62,
+  "reason": "Product mix (Pupa, Bourjois, Lumene, Smashbox, etc.) is clearly cosmetics/makeup and the closest existing category is personal-care appliances, so create beauty.makeup.",
+  "products": 169,
+  "events": 1261
+ },
+ "2053013555657048481": {
+  "category": "electronics.clocks",
+  "new": false,
+  "closest_existing": "electronics.clocks",
+  "confidence": 0.7,
+  "reason": "Brand mix (Ferrari and others), median price ~65 USD and shoppers also view smartphones, trainers and clocks \u2014 matches wristwatches/sport watches under electronics.clocks.",
+  "products": 41,
+  "events": 1147
+ },
+ "2076715364279910943": {
+  "category": "apparel.sock",
+  "new": false,
+  "closest_existing": "apparel.sock",
+  "confidence": 0.85,
+  "reason": "Low-priced children's clothing (brands like Crockid), often viewed with kids items and shoes, best fits the apparel.sock category.",
+  "products": 52,
+  "events": 1145
+ },
+ "2053013563273904979": {
+  "category": "appliances.personal.hair_care",
+  "new": true,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.6,
+  "reason": "Brands (Batiste, Klorane, Keune, Londa, GKhair) and low price range indicate hair-care/shampoo/styling products \u2014 the nearest existing bucket is personal appliances, so create appliances.personal.hair_care.",
+  "products": 15,
+  "events": 1053
+ },
+ "2150829657950257794": {
+  "category": "furniture.bathroom.sink",
+  "new": true,
+  "closest_existing": "furniture.bathroom.toilet",
+  "confidence": 0.78,
+  "reason": "Brands (Erlit, Domani-Spa) and related views (bath, toilet, faucet) indicate bathroom sanitary ware\u2014closest existing is toilet, but the category is sinks so a new furniture.bathroom.sink is needed.",
+  "products": 22,
+  "events": 1062
+ },
+ "2141478391264576072": {
+  "category": "beauty.makeup",
+  "new": true,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.58,
+  "reason": "Product brands (Rimmel, Bourjois, Shiseido, etc.) indicate cosmetics/makeup\u2014no beauty category exists, so the closest existing is personal-care appliances; propose new category beauty.makeup.",
+  "products": 113,
+  "events": 1028
+ },
+ "2142047355153678986": {
+  "category": "sport.diving",
+  "new": true,
+  "closest_existing": "sport.trainer",
+  "confidence": 0.4,
+  "reason": "Brands like Cressi and Cobra indicate snorkeling/diving gear, so the nearest existing sports category is sport.trainer but it warrants a new sport.diving category.",
+  "products": 9,
+  "events": 996
+ },
+ "2059484599456628927": {
+  "category": "sport.trainer",
+  "new": false,
+  "closest_existing": "sport.trainer",
+  "confidence": 0.78,
+  "reason": "Products and co-views point to indoor fitness equipment/bike trainers (brands and price range match sport.trainer).",
+  "products": 4,
+  "events": 986
+ },
+ "2141355067922449282": {
+  "category": "construction.tools.measuring_tools",
+  "new": true,
+  "closest_existing": "construction.tools.drill",
+  "confidence": 0.73,
+  "reason": "Brands Leica/Bosch/Stanley, price range and co-views with saw/drill indicate construction measuring instruments (laser distance meters, levels), so use drill as the closest existing and add measuring_tools.",
+  "products": 13,
+  "events": 961
+ },
+ "2075962341706433246": {
+  "category": "apparel.tshirt",
+  "new": false,
+  "closest_existing": "apparel.tshirt",
+  "confidence": 0.8,
+  "reason": "Products are low\u2011priced Crockid children's garments and sessions commonly view apparel.tshirt and apparel.shorts, indicating kids' T\u2011shirts are the best match.",
+  "products": 6,
+  "events": 876
+ },
+ "2053013559071212141": {
+  "category": "kids.fmcg.baby_food",
+  "new": true,
+  "closest_existing": "kids.fmcg.diapers",
+  "confidence": 0.78,
+  "reason": "Brands (Gerber, Heinz, Kabrita) and very low prices indicate baby food/puree products; the only nearby existing category is kids.fmcg.diapers so I propose kids.fmcg.baby_food.",
+  "products": 40,
+  "events": 911
+ },
+ "2090971680481476652": {
+  "category": "accessories.bag",
+  "new": false,
+  "closest_existing": "accessories.bag",
+  "confidence": 0.7,
+  "reason": "Low-priced Genlog/Prologic items viewed with smartphones and notebooks suggest cases/sleeves and small bags, best matched to accessories.bag.",
+  "products": 35,
+  "events": 889
+ },
+ "2053013562325992225": {
+  "category": "medicine.ophthalmic_solutions",
+  "new": true,
+  "closest_existing": "medicine.tools.tonometer",
+  "confidence": 0.85,
+  "reason": "Avizor and Alcon are eye\u2011care/contact\u2011lens solution brands, and the only related existing category is the medicine tools one, so a new medicine.ophthalmic_solutions fits.",
+  "products": 13,
+  "events": 850
+ },
+ "2160098698049093979": {
+  "category": "construction.tools.drill",
+  "new": false,
+  "closest_existing": "construction.tools.drill",
+  "confidence": 0.7,
+  "reason": "Brands (Bosch, Stanley, Zubr), price range and co-views with drills/saws/ compressors indicate small handheld power tools similar to drills.",
+  "products": 12,
+  "events": 794
+ },
+ "2053013557787755041": {
+  "category": "construction.materials.adhesives_and_sealants",
+  "new": true,
+  "closest_existing": "construction.tools.painting",
+  "confidence": 0.75,
+  "reason": "Brand mix (Ceresit, BASF, HeidelbergCement, Bergauf) and low prices point to construction chemicals (tile adhesives, sealants, grout), which are closest to the painting/finishing tools category, so create a specific adhesives_and_sealants subcategory.",
+  "products": 18,
+  "events": 774
+ },
+ "2082717806897398246": {
+  "category": "country_yard.inflatable",
+  "new": true,
+  "closest_existing": "country_yard.furniture.hammok",
+  "confidence": 0.75,
+  "reason": "Brands Bestway and Intex make inflatable pools/air mattresses \u2014 outdoor leisure items closest to garden furniture (hammok), so add a garden inflatables category.",
+  "products": 14,
+  "events": 847
+ },
+ "2149939352476582010": {
+  "category": "appliances.kitchen.kettle",
+  "new": false,
+  "closest_existing": "appliances.kitchen.kettle",
+  "confidence": 0.6,
+  "reason": "Most common brand Polaris and the session co-views (kettle, ironing board, small home appliances) point to small kitchen appliances such as electric kettles.",
+  "products": 1,
+  "events": 736
+ },
+ "2155114825741500949": {
+  "category": "apparel.jacket",
+  "new": false,
+  "closest_existing": "apparel.jacket",
+  "confidence": 0.57,
+  "reason": "Brands (dirkjebabywear, blueseven) indicate baby/children clothing so an apparel.* category fits best; of the specific apparel types available, jacket/outerwear best matches typical price and product mix.",
+  "products": 39,
+  "events": 724
+ },
+ "2090971675423146874": {
+  "category": "kids.skates",
+  "new": false,
+  "closest_existing": "kids.skates",
+  "confidence": 0.72,
+  "reason": "Most products and the dominant brand X-Game point to small skate/scooter-style kids sports items (also-viewed includes kids.skates and related shoes/bikes), so kids.skates is the best match.",
+  "products": 9,
+  "events": 698
+ },
+ "2146551904958677622": {
+  "category": "sport.trainer",
+  "new": false,
+  "closest_existing": "sport.trainer",
+  "confidence": 0.9,
+  "reason": "Brands (Adidas), price range (~$90) and 'also viewed' (sport.trainer, apparel.shoes) indicate this is a sports trainers/sneakers category.",
+  "products": 10,
+  "events": 665
+ },
+ "2053013559138321009": {
+  "category": "sport.ski.goggles",
+  "new": true,
+  "closest_existing": "sport.ski",
+  "confidence": 0.9,
+  "reason": "Brands (anon, julbo, alpina) and also-viewed pages (sport.ski, sport.snowboard) indicate ski/snowboard goggles, so closest existing is sport.ski and a new specific name sport.ski.goggles fits.",
+  "products": 104,
+  "events": 665
+ },
+ "2127425433661080090": {
+  "category": "electronics.clocks",
+  "new": false,
+  "closest_existing": "electronics.clocks",
+  "confidence": 0.85,
+  "reason": "Low-cost TV-Shop gadgets around $25 and the 'also viewed' link to electronics.clocks indicate this category is clocks/watches rather than another product type.",
+  "products": 1,
+  "events": 566
+ },
+ "2159649186167915110": {
+  "category": "construction.tools.tool_kit",
+  "new": true,
+  "closest_existing": "construction.tools.drill",
+  "confidence": 0.7,
+  "reason": "Brands Total and Zubr plus low median price indicate inexpensive hand/tool kits or drill accessories\u2014closest existing is drill but the products are actually small tool kits/accessories.",
+  "products": 3,
+  "events": 662
+ },
+ "2090971685539807320": {
+  "category": "country_yard.pool.inflatable",
+  "new": true,
+  "closest_existing": "construction.tools.pump",
+  "confidence": 0.67,
+  "reason": "Brands Intex and Bestway predominantly make inflatable/above-ground garden pools and related accessories, a garden pool category (not pumps) so suggest a new country_yard.pool.inflatable name while the nearest existing is pumps.",
+  "products": 10,
+  "events": 579
+ },
+ "2053013557737423389": {
+  "category": "construction.materials.adhesives_and_sealants",
+  "new": true,
+  "closest_existing": "construction.tools.painting",
+  "confidence": 0.35,
+  "reason": "Items are low-cost construction mixtures (adhesives, sealants, putties) so the nearest existing fit is construction.tools.painting, but a new construction.materials.adhesives_and_sealants category is more accurate.",
+  "products": 20,
+  "events": 544
+ },
+ "2146430800906682785": {
+  "category": "cosmetics.hair_care",
+  "new": true,
+  "closest_existing": "appliances.personal.hair_cutter",
+  "confidence": 0.45,
+  "reason": "Brands (Kapous, Ollin, L'Oreal) and low prices indicate hair-care/cosmetic products, so closest existing is hair_cutter though a new cosmetics.hair_care category fits better.",
+  "products": 19,
+  "events": 495
+ },
+ "2110937219442148235": {
+  "category": "apparel.sock",
+  "new": false,
+  "closest_existing": "apparel.sock",
+  "confidence": 0.9,
+  "reason": "Low-price items viewed with dresses, skirts and underwear suggest hosiery/socks category best matches the existing apparel.sock. ",
+  "products": 12,
+  "events": 365
+ },
+ "2162513074060264222": {
+  "category": "apparel.jacket",
+  "new": false,
+  "closest_existing": "apparel.jacket",
+  "confidence": 0.82,
+  "reason": "Brands (Norfin, Sasta, Chub, Vaude, GeoffAnderson) are outdoor/fishing apparel makers and the price range fits jackets/outerwear.",
+  "products": 25,
+  "events": 369
+ },
+ "2145727399449330153": {
+  "category": "sport.nutrition.supplements",
+  "new": true,
+  "closest_existing": "sport.trainer",
+  "confidence": 0.6,
+  "reason": "Brands (Maxler, BSN) indicate sports nutrition; no nutrition category exists so sport.trainer is the closest existing match and a new sport.nutrition.supplements category is appropriate.",
+  "products": 10,
+  "events": 429
+ },
+ "2053013561529074421": {
+  "category": "furniture.universal.light",
+  "new": false,
+  "closest_existing": "furniture.universal.light",
+  "confidence": 0.82,
+  "reason": "Brands (Kaemingk, Edelman), low\u2013mid price and 'also viewed' lighting items indicate consumer decorative/home lights, matching furniture.universal.light.",
+  "products": 12,
+  "events": 286
+ },
+ "2156501936323428882": {
+  "category": "beauty.skin_care",
+  "new": true,
+  "closest_existing": "kids.fmcg.diapers",
+  "confidence": 0.62,
+  "reason": "Products are low\u2011priced FMCG personal care (Nivea, Nuxe, Palmers) and there is no cosmetics category, so the closest existing is the FMCG diapers entry while the correct new name is beauty.skin_care.",
+  "products": 90,
+  "events": 322
+ },
+ "2151564095713706619": {
+  "category": "furniture.bedroom.bed",
+  "new": false,
+  "closest_existing": "furniture.bedroom.bed",
+  "confidence": 0.85,
+  "reason": "Brand Intex and low $20\u201330 price point indicate inflatable air mattresses/airbeds, which are a type of bedroom bed.",
+  "products": 3,
+  "events": 285
+ },
+ "2162513070000177858": {
+  "category": "construction.tools.welding",
+  "new": false,
+  "closest_existing": "construction.tools.welding",
+  "confidence": 0.95,
+  "reason": "Brands (Jasic, Resanta, Aurora), price range and related views strongly indicate welding machines/inverters, matching construction.tools.welding.",
+  "products": 8,
+  "events": 240
+ },
+ "2141478496122176368": {
+  "category": "appliances.personal.hair_care",
+  "new": true,
+  "closest_existing": "appliances.personal.hair_cutter",
+  "confidence": 0.6,
+  "reason": "Brands Kapous and Elite are hair-care/cosmetic items (low price point), so the closest existing is the hair-related personal appliances and a new hair_care cosmetics subcategory is warranted.",
+  "products": 17,
+  "events": 256
+ },
+ "2160912607672795565": {
+  "category": "electronics.audio.music_tools.piano",
+  "new": false,
+  "closest_existing": "electronics.audio.music_tools.piano",
+  "confidence": 0.95,
+  "reason": "Brands Yamaha and Jupiter and related views (audio.acoustic, piano, headphones) indicate digital/acoustic pianos/keyboards, matching electronics.audio.music_tools.piano.",
+  "products": 7,
+  "events": 239
+ },
+ "2059484599372742843": {
+  "category": "electronics.clocks",
+  "new": false,
+  "closest_existing": "electronics.clocks",
+  "confidence": 0.9,
+  "reason": "Products are wearable/time devices (smartwatches/fitness bands) around $99, viewed with phones, trainers and shoes so match electronics.clocks.",
+  "products": 1,
+  "events": 159
+ },
+ "2149484852091552186": {
+  "category": "appliances.personal.massager",
+  "new": false,
+  "closest_existing": "appliances.personal.massager",
+  "confidence": 0.65,
+  "reason": "Low-priced, small personal-care products (brand Lina, median ~$36) with shoppers also viewing personal massagers and hair cutters match the personal massager category.",
+  "products": 1,
+  "events": 238
+ },
+ "2053013559322870393": {
+  "category": "sport.ski",
+  "new": false,
+  "closest_existing": "sport.ski",
+  "confidence": 0.95,
+  "reason": "Major brand Fischer (ski manufacturer), price range ~200 USD and sessions also view sport.ski and sport.snowboard, so these are skis/ski gear.",
+  "products": 6,
+  "events": 107
+ },
+ "2135658545893344074": {
+  "category": "sport.bicycle",
+  "new": false,
+  "closest_existing": "sport.bicycle",
+  "confidence": 0.9,
+  "reason": "Brand SolarStorm is known for LED bicycle lights and the price/also-viewed items (bicycles, bags, skates) indicate bike accessories, matching sport.bicycle.",
+  "products": 4,
+  "events": 147
+ },
+ "2150829923885908490": {
+  "category": "auto.accessories.videoregister",
+  "new": false,
+  "closest_existing": "auto.accessories.videoregister",
+  "confidence": 0.75,
+  "reason": "Mid-priced car electronics (brand PT-Group makes dashcams) and sessions also include car players and videoregisters, so this matches dashcams.",
+  "products": 24,
+  "events": 235
+ },
+ "2155241212938814273": {
+  "category": "beauty.hair_care",
+  "new": true,
+  "closest_existing": "appliances.personal.hair_cutter",
+  "confidence": 0.38,
+  "reason": "Brands (Kapous, StudioProfessional) indicate cheap hair-care/cosmetic products \u2014 closest existing is the personal hair appliances group but the items are consumable cosmetics, so propose beauty.hair_care.",
+  "products": 15,
+  "events": 111
+ },
+ "2053013559222207091": {
+  "category": "apparel.gloves",
+  "new": true,
+  "closest_existing": "apparel.scarf",
+  "confidence": 0.85,
+  "reason": "Unbranded, low\u2011price seasonal wearable items viewed with skis/snowboards indicate gloves; apparel.scarf is the closest existing category so add apparel.gloves.",
+  "products": 1,
+  "events": 91
+ },
+ "2150829667932701348": {
+  "category": "construction.materials.adhesives_and_grouts",
+  "new": true,
+  "closest_existing": "construction.tools.painting",
+  "confidence": 0.82,
+  "reason": "Mapei is a tile-adhesive/grout brand and the price/usage pattern matches building materials\u2014closest existing is painting/tools, so add a materials.adhesives_and_grouts subcategory.",
+  "products": 25,
+  "events": 86
+ },
+ "2151564008329576933": {
+  "category": "electronics.clocks",
+  "new": false,
+  "closest_existing": "electronics.clocks",
+  "confidence": 0.7,
+  "reason": "Low-price small home electronics (median ~$7) sold by small-appliance brands and viewed together with bedroom/bedside items like pillows and alarm clocks.",
+  "products": 4,
+  "events": 87
+ },
+ "2159419215583380463": {
+  "category": "apparel.tshirt",
+  "new": false,
+  "closest_existing": "apparel.tshirt",
+  "confidence": 0.85,
+  "reason": "Low-priced ConceptClub items and browsing context (bags, shoes) match cheap casual apparel, most specifically T\u2011shirts.",
+  "products": 10,
+  "events": 49
+ },
+ "2076715358323998979": {
+  "category": "electronics.clocks.smart_watch",
+  "new": true,
+  "closest_existing": "electronics.clocks",
+  "confidence": 0.78,
+  "reason": "Price, brands and \"also viewed\" (smartphone, headphones, clocks) suggest wearable/clock devices (smartwatches), and the closest existing category is electronics.clocks so create a subcategory for smart watches.",
+  "products": 8,
+  "events": 62
+ },
+ "2112418215870071678": {
+  "category": "furniture.living_room.cabinet",
+  "new": false,
+  "closest_existing": "furniture.living_room.cabinet",
+  "confidence": 0.82,
+  "reason": "Brand and browsing context point to home furniture (cabinets/tables/sofas/beds), so living_room.cabinet is the closest match.",
+  "products": 1,
+  "events": 52
+ },
+ "2134905019189691101": {
+  "category": "apparel.jacket",
+  "new": false,
+  "closest_existing": "apparel.jacket",
+  "confidence": 0.87,
+  "reason": "Most common brand is Harley\u2011Davidson and median price ~$306 fits branded leather/motorcycle jackets, so this matches apparel.jacket.",
+  "products": 1,
+  "events": 45
+ },
+ "2162513024617808683": {
+  "category": "appliances.iron",
+  "new": false,
+  "closest_existing": "appliances.iron",
+  "confidence": 0.65,
+  "reason": "Session co-views include appliances.iron and ironing_board and the items are small household personal/kitchen appliances, so appliances.iron is the closest match.",
+  "products": 3,
+  "events": 46
+ },
+ "2158174729414901910": {
+  "category": "furniture.bedroom.blanket",
+  "new": false,
+  "closest_existing": "furniture.bedroom.blanket",
+  "confidence": 0.65,
+  "reason": "Price range and browsing pattern (viewed with beds, kids carriage and diapers) indicate low-cost bedding/home-textile items\u2014most like bedroom blankets (including baby blankets).",
+  "products": 10,
+  "events": 46
+ },
+ "2160912655915679819": {
+  "category": "apparel.swimming.goggles",
+  "new": true,
+  "closest_existing": "apparel.costume",
+  "confidence": 0.65,
+  "reason": "Brands Arena and Cobra and low median price (~$10) point to swim accessories (goggles/caps); the nearest existing category is apparel.costume but a dedicated apparel.swimming.goggles category fits better.",
+  "products": 7,
+  "events": 46
+ },
+ "2053013566503518219": {
+  "category": "construction.tools.drill",
+  "new": false,
+  "closest_existing": "construction.tools.drill",
+  "confidence": 0.8,
+  "reason": "OBI is a DIY/home-improvement brand and the price range matches small power tools such as drills.",
+  "products": 2,
+  "events": 6
+ },
+ "2070747685681365440": {
+  "category": "furniture.decor",
+  "new": true,
+  "closest_existing": "electronics.clocks",
+  "confidence": 0.62,
+  "reason": "Most products (Koopman, very low price) are small home/decoration/household items \u2014 closest existing match is electronics.clocks, but a new furniture.decor category better describes cheap home decor.",
+  "products": 1,
+  "events": 23
+ },
+ "2159535974915244827": {
+  "category": "kids.skates",
+  "new": false,
+  "closest_existing": "kids.skates",
+  "confidence": 0.8,
+  "reason": "Most products are Bauer skates (ice/hockey/inline), so the closest existing specific category is skates (kids.skates) based on product type and price range.",
+  "products": 1,
+  "events": 8
+ },
+ "2053013564699968425": {
+  "category": "appliances.kitchen.microwave",
+  "new": false,
+  "closest_existing": "appliances.kitchen.microwave",
+  "confidence": 0.65,
+  "reason": "Median price and listed brands fit small kitchen appliances (microwaves), and users also viewed ovens in the same sessions.",
+  "products": 4,
+  "events": 8
+ },
+ "2055909011886178857": {
+  "category": "construction.tools.generator",
+  "new": false,
+  "closest_existing": "construction.tools.generator",
+  "confidence": 0.9,
+  "reason": "Patriot is a known maker of power/garden equipment in Russia, median price ~287 USD fits portable generators, and sessions also viewed construction.tools.saw indicating power tools category.",
+  "products": 1,
+  "events": 5
+ },
+ "2053013555690602915": {
+  "category": "furniture.bedroom.bed",
+  "new": false,
+  "closest_existing": "furniture.bedroom.bed",
+  "confidence": 0.85,
+  "reason": "Most products (brand Bestway) are inflatable air-mattresses/beds which fit under the bedroom bed category by purpose and price range.",
+  "products": 3,
+  "events": 4
+ },
+ "2145727308156108933": {
+  "category": "furniture.universal.light",
+  "new": false,
+  "closest_existing": "furniture.universal.light",
+  "confidence": 0.55,
+  "reason": "Kaemingk mainly makes decorative/seasonal lighting and ornaments, so the nearest existing category is the general home lighting category.",
+  "products": 1,
+  "events": 1
+ },
+ "2146306510567768475": {
+  "category": "furniture.decor.christmas",
+  "new": true,
+  "closest_existing": "furniture.universal.light",
+  "confidence": 0.65,
+  "reason": "Kaemingk is primarily a maker of seasonal/Christmas decorations and decorative lights which are closer to home decor than to construction or appliance lighting.",
+  "products": 1,
+  "events": 1
+ }
+}

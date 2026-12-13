@@ -1,0 +1,5054 @@
+[
+ {
+  "target": "paper",
+  "target_name": "5 most-used products hidden",
+  "shopper_id": 897375,
+  "history": [
+   {
+    "product_id": 299287,
+    "label": "Beauty & Personal Care > Shave & Hair Removal > Women's > Tweezers \u00b7 pefei \u00b7 $10",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 388820,
+    "label": "Sports & Outdoors > Sports > Water Sports > Diving & Snorkeling > Diving Suits > Wetsuits > Full Suits \u00b7 mutao \u00b7 $110",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 411810,
+    "label": "Sports & Outdoors > Exercise & Fitness > Accessories > Waist Trimmers \u00b7 aideasmart \u00b7 $10",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 424580,
+    "label": "Beauty & Personal Care > Tools & Accessories > Mirrors > Makeup Mirrors \u00b7 leadzones \u00b7 $90",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 434687,
+    "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Safety & Survival > Hand & Foot Warmers > Hand Warmers \u00b7 j jinpei \u00b7 $120",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 447934,
+    "label": "Sports & Outdoors > Exercise & Fitness > Yoga > Mats \u00b7 oududianzi \u00b7 $89",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 461194,
+    "label": "Sports & Outdoors > Hunting & Fishing > Fishing > Rod & Reel Combos \u00b7 rhinr \u00b7 $50",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 462327,
+    "label": "Beauty & Personal Care > Hair Care > Hair Extensions, Wigs & Accessories > Wigs \u00b7 bestung \u00b7 $23",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 467932,
+    "label": "Sports & Outdoors > Fan Shop > Sports Equipment > Golf Equipment > Golf Umbrellas \u00b7 tumella \u00b7 $40",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 478868,
+    "label": "Sports & Outdoors > Hunting & Fishing > Fishing > Accessories > Fishing Hats \u00b7 qooenz \u00b7 $24",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 479597,
+    "label": "Beauty & Personal Care > Hair Care > Hair Extensions, Wigs & Accessories > Hair Extensions \u00b7 tess \u00b7 $90",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 486051,
+    "label": "Beauty & Personal Care > Tools & Accessories > Mirrors > Compact & Travel Mirrors \u00b7 slimoon \u00b7 $40",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 489269,
+    "label": "Sports & Outdoors > Exercise & Fitness > Cardio Training > Elliptical Trainers \u00b7 yosuda \u00b7 $500",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 497101,
+    "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Camping Furniture > Cots & Hammocks > Cots \u00b7 homdox \u00b7 $80",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 461962,
+    "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > False Nails & Accessories > Acrylic Nail Tools \u00b7 alle\u02d9s \u00b7 $37",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 466890,
+    "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Safety & Survival > Hand & Foot Warmers > Hand Warmers \u00b7 rabbitroom \u00b7 $60",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 466926,
+    "label": "Beauty & Personal Care > Skin Care > Face > Sets & Kits \u00b7 ihelol \u00b7 $?",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 486617,
+    "label": "Beauty & Personal Care > Hair Care > Hair Extensions, Wigs & Accessories > Hairpieces \u00b7 ve sunny \u00b7 $85",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 446432,
+    "label": "Beauty & Personal Care > Tools & Accessories > Makeup Brushes & Tools > Eye > False Eyelashes & Adhesives > Eyelash Adhesives \u00b7 the lash supply \u00b7 $30",
+    "hit": false
+   },
+   {
+    "product_id": 454132,
+    "label": "Sports & Outdoors > Sports > Other Sports > Dance > Ballet Equipment \u00b7 seleware \u00b7 $77",
+    "hit": false
+   },
+   {
+    "product_id": 465828,
+    "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Sleeping Bags & Camp Bedding > Blankets \u00b7 lunchalot \u00b7 $?",
+    "hit": false
+   },
+   {
+    "product_id": 469745,
+    "label": "Beauty & Personal Care > Tools & Accessories > Mirrors > Makeup Mirrors \u00b7 dulmssxy \u00b7 $57",
+    "hit": false
+   },
+   {
+    "product_id": 491029,
+    "label": "Beauty & Personal Care > Personal Care > Bath & Bathing Accessories > Bathing Accessories > Bath & Body Brushes \u00b7 dungu \u00b7 $10",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 1078411,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 866871,
+    "products": 12,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 909856,
+    "products": 21,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 542803,
+    "products": 13,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 580544,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 609087,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 195708,
+    "products": 14,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 446880,
+    "products": 28,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1093822,
+    "products": 20,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 539443,
+    "products": 35,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 478956,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Mascara \u00b7 essence cosmetics \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 199357,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hot-Air Brushes \u00b7 revlon \u00b7 $39",
+     "hit": false
+    },
+    {
+     "product_id": 160875,
+     "label": "Cell Phones & Accessories > Accessories > Maintenance, Upkeep & Repairs > Screen Protectors \u00b7 amfilm \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 321530,
+     "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 maybelline new york \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 475206,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Serums \u00b7 truskin naturals \u00b7 $22",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 4217,
+     "label": "Beauty & Personal Care > Hair Care > Hair Cutting Tools > Hair Clippers & Accessories > Finishing Trimmers \u00b7 wahl professional \u00b7 $56",
+     "hit": false
+    },
+    {
+     "product_id": 32125,
+     "label": "Beauty & Personal Care > Skin Care > Body > Cleansers > Soaps \u00b7 dial \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 74387,
+     "label": "Beauty & Personal Care > Personal Care > Piercing & Tattoo Supplies > Tattoo Supplies > Aftercare Products \u00b7 pirate face tattoo \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 96948,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Tools & Accessories > Nail Tools > Nail Clippers \u00b7 tweezerman \u00b7 $10",
+     "hit": false
+    },
+    {
+     "product_id": 98358,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Foot & Hand Care > Foot Creams & Lotions \u00b7 udderly smooth \u00b7 $9",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 10840,
+     "label": "Beauty & Personal Care > Personal Care > Deodorants & Antiperspirants > Antiperspirant Deodorant \u00b7 suave \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 148034,
+     "label": "Beauty & Personal Care > Fragrance > Women's > Eau de Toilette \u00b7 elizabeth taylor \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 151157,
+     "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Backpacks, Bags & Accessories > Backpacking Packs > Hiking Daypacks \u00b7 leader accessories \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 154766,
+     "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Camping Furniture > Cots & Hammocks > Hammocks \u00b7 the rocky peak \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 162798,
+     "label": "Beauty & Personal Care > Hair Care > Hair Coloring Products > Hair Color \u00b7 ewinever \u00b7 $6",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 457104,
+     "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Safety & Survival > Hand & Foot Warmers > Hand Warmers \u00b7 hothands \u00b7 $23",
+     "hit": false
+    },
+    {
+     "product_id": 431466,
+     "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Safety & Survival > Hand & Foot Warmers > Hand Warmers \u00b7 zippo \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 49663,
+     "label": "Beauty & Personal Care > Skin Care > Face > Sets & Kits \u00b7 olay \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 414317,
+     "label": "Beauty & Personal Care > Shave & Hair Removal > Women's > Waxing > Waxing Kits \u00b7 gigi \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 457096,
+     "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Safety & Survival > Hand & Foot Warmers > Hand Warmers \u00b7 hothands \u00b7 $25",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 457104,
+     "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Safety & Survival > Hand & Foot Warmers > Hand Warmers \u00b7 hothands \u00b7 $23",
+     "hit": false
+    },
+    {
+     "product_id": 431466,
+     "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Safety & Survival > Hand & Foot Warmers > Hand Warmers \u00b7 zippo \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 49663,
+     "label": "Beauty & Personal Care > Skin Care > Face > Sets & Kits \u00b7 olay \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 414317,
+     "label": "Beauty & Personal Care > Shave & Hair Removal > Women's > Waxing > Waxing Kits \u00b7 gigi \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 457096,
+     "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Safety & Survival > Hand & Foot Warmers > Hand Warmers \u00b7 hothands \u00b7 $25",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=1": [
+    {
+     "product_id": 2976,
+     "label": "Beauty & Personal Care > Tools & Accessories > Mirrors > Makeup Mirrors \u00b7 jerdon \u00b7 $45",
+     "hit": false
+    },
+    {
+     "product_id": 407468,
+     "label": "Beauty & Personal Care > Shave & Hair Removal > Women's > Tweezers \u00b7 majestic bombay \u00b7 $10",
+     "hit": false
+    },
+    {
+     "product_id": 457244,
+     "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Backpacks, Bags & Accessories > Backpacking Packs > Hiking Daypacks \u00b7 venture pal \u00b7 $25",
+     "hit": false
+    },
+    {
+     "product_id": 229362,
+     "label": "Beauty & Personal Care > Tools & Accessories > Mirrors > Compact & Travel Mirrors \u00b7 jiben \u00b7 $26",
+     "hit": false
+    },
+    {
+     "product_id": 333651,
+     "label": "Sports & Outdoors > Sports & Outdoor Recreation Accessories > Sports Water Bottles \u00b7 buzio \u00b7 $40",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "paper",
+  "target_name": "5 most-used products hidden",
+  "shopper_id": 1229112,
+  "history": [
+   {
+    "product_id": 339313,
+    "label": "Beauty & Personal Care > Makeup > Lips > Lipstick \u00b7 maybelline new york \u00b7 $6",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 409838,
+    "label": "Beauty & Personal Care > Makeup > Face > Foundation Primers \u00b7 nyx professional makeup \u00b7 $10",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 476130,
+    "label": "Beauty & Personal Care > Makeup > Face \u00b7 physicians formula \u00b7 $?",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 491753,
+    "label": "Beauty & Personal Care > Makeup > Face \u00b7 nyx professional makeup \u00b7 $9",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 83454,
+    "label": "Beauty & Personal Care > Makeup > Face > Powder \u00b7 nyx professional makeup \u00b7 $9",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 122848,
+    "label": "Beauty & Personal Care > Tools & Accessories > Makeup Brushes & Tools > Brush Sets \u00b7 bs-mall \u00b7 $?",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 389706,
+    "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Thermal Styling Gloves \u00b7 teenitor \u00b7 $7",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 392675,
+    "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Nail Thickening Solution \u00b7 vrenmol \u00b7 $16",
+    "hit": false
+   },
+   {
+    "product_id": 407799,
+    "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Shampoo & Conditioner Sets \u00b7 not your mother's \u00b7 $17",
+    "hit": false
+   },
+   {
+    "product_id": 407964,
+    "label": "Beauty & Personal Care > Shave & Hair Removal > Women's > Tweezers \u00b7 bedace \u00b7 $6",
+    "hit": false
+   },
+   {
+    "product_id": 437795,
+    "label": "Beauty & Personal Care > Tools & Accessories > Makeup Brushes & Tools > Brush Sets \u00b7 vander \u00b7 $12",
+    "hit": false
+   },
+   {
+    "product_id": 469841,
+    "label": "Beauty & Personal Care > Skin Care > Lip Care > Balms & Moisturizers \u00b7 miniling \u00b7 $9",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 427564,
+    "products": 12,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 746259,
+    "products": 13,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 342053,
+    "products": 11,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 768886,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 734677,
+    "products": 14,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 30772,
+    "products": 19,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 8049,
+    "products": 13,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 474679,
+    "products": 15,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 571751,
+    "products": 12,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 744751,
+    "products": 14,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 478956,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Mascara \u00b7 essence cosmetics \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 199357,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hot-Air Brushes \u00b7 revlon \u00b7 $39",
+     "hit": false
+    },
+    {
+     "product_id": 160875,
+     "label": "Cell Phones & Accessories > Accessories > Maintenance, Upkeep & Repairs > Screen Protectors \u00b7 amfilm \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 321530,
+     "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 maybelline new york \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 475206,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Serums \u00b7 truskin naturals \u00b7 $22",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 70398,
+     "label": "Beauty & Personal Care > Makeup > Face > Foundation \u00b7 nyx professional makeup \u00b7 $11",
+     "hit": false
+    },
+    {
+     "product_id": 72980,
+     "label": "Beauty & Personal Care > Makeup > Face > Foundation Primers \u00b7 nyx professional makeup \u00b7 $12",
+     "hit": false
+    },
+    {
+     "product_id": 398758,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Eyeliner \u00b7 l'or\u00e9al paris \u00b7 $13",
+     "hit": false
+    },
+    {
+     "product_id": 15275,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Tools & Accessories > Cuticle Tools > Cuticle Nippers \u00b7 opi \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 21706,
+     "label": "Beauty & Personal Care > Skin Care > Eyes > Gels \u00b7 no brand \u00b7 $18",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 307005,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Eyeshadow \u00b7 nyx professional makeup \u00b7 $13",
+     "hit": false
+    },
+    {
+     "product_id": 307282,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lipstick \u00b7 nyx professional makeup \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 392849,
+     "label": "Beauty & Personal Care > Makeup > Face > Powder \u00b7 mehron \u00b7 $10",
+     "hit": false
+    },
+    {
+     "product_id": 9535,
+     "label": "Beauty & Personal Care > Makeup > Face > Blush \u00b7 jouer \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 15275,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Tools & Accessories > Cuticle Tools > Cuticle Nippers \u00b7 opi \u00b7 $15",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 307282,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lipstick \u00b7 nyx professional makeup \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 460151,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lip Glosses \u00b7 nyx professional makeup \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 483633,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Liner & Shadow Combinations \u00b7 nyx professional makeup \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 475375,
+     "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 nyx professional makeup \u00b7 $6",
+     "hit": false
+    },
+    {
+     "product_id": 383867,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lipstick \u00b7 nyx professional makeup \u00b7 $15",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 307282,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lipstick \u00b7 nyx professional makeup \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 307005,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Eyeshadow \u00b7 nyx professional makeup \u00b7 $13",
+     "hit": false
+    },
+    {
+     "product_id": 475375,
+     "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 nyx professional makeup \u00b7 $6",
+     "hit": false
+    },
+    {
+     "product_id": 460151,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lip Glosses \u00b7 nyx professional makeup \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 483633,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Liner & Shadow Combinations \u00b7 nyx professional makeup \u00b7 $5",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=1": [
+    {
+     "product_id": 470261,
+     "label": "Beauty & Personal Care > Makeup > Face > Powder \u00b7 maybelline new york \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 307282,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lipstick \u00b7 nyx professional makeup \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 475375,
+     "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 nyx professional makeup \u00b7 $6",
+     "hit": false
+    },
+    {
+     "product_id": 72980,
+     "label": "Beauty & Personal Care > Makeup > Face > Foundation Primers \u00b7 nyx professional makeup \u00b7 $12",
+     "hit": false
+    },
+    {
+     "product_id": 494400,
+     "label": "Beauty & Personal Care > Makeup > Face > Foundation Primers \u00b7 e.l.f. \u00b7 $6",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "paper",
+  "target_name": "5 most-used products hidden",
+  "shopper_id": 677609,
+  "history": [
+   {
+    "product_id": 16062,
+    "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Tools & Accessories \u00b7 se \u00b7 $8",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 52623,
+    "label": "Beauty & Personal Care > Personal Care > Deodorants & Antiperspirants > Deodorant \u00b7 revlon \u00b7 $?",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 185720,
+    "label": "Beauty & Personal Care > Tools & Accessories > Makeup Brushes & Tools > Sharpeners \u00b7 e.l.f. \u00b7 $2",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 414121,
+    "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Shampoo & Conditioner Sets \u00b7 tigi \u00b7 $22",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 491598,
+    "label": "Beauty & Personal Care > Tools & Accessories > Bags & Cases > Cosmetic Bags \u00b7 mkpcw \u00b7 $12",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 82399,
+    "label": "Beauty & Personal Care > Personal Care > Bath & Bathing Accessories > Bathing Accessories \u00b7 burmax \u00b7 $?",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 143949,
+    "label": "Beauty & Personal Care > Fragrance > Women's > Eau de Parfum \u00b7 katy perry \u00b7 $50",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 187170,
+    "label": "Beauty & Personal Care > Makeup > Body > Temporary Tattoos \u00b7 akstore \u00b7 $7",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 203073,
+    "label": "Beauty & Personal Care > Hair Care > Styling Products > Hair Sprays \u00b7 got2b \u00b7 $20",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 336939,
+    "label": "Beauty & Personal Care > Tools & Accessories > Mirrors > Compact & Travel Mirrors \u00b7 miss sweet \u00b7 $13",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 359003,
+    "label": "Beauty & Personal Care > Hair Care > Hair Coloring Products > Coloring & Highlighting Tools > Caps, Foils & Wraps \u00b7 willbond \u00b7 $7",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 366848,
+    "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hair Combs \u00b7 leinuosen \u00b7 $5",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 383872,
+    "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hot-Air Brushes \u00b7 conair \u00b7 $?",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 452783,
+    "label": "Beauty & Personal Care > Personal Care > Bath & Bathing Accessories > Bathing Accessories > Bath & Body Brushes \u00b7 brookstone \u00b7 $28",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 14843,
+    "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Tools & Accessories > Cuticle Tools > Cuticle Scissors \u00b7 revlon \u00b7 $6",
+    "hit": false,
+    "action": "rated 3\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 343960,
+    "label": "Beauty & Personal Care > Personal Care > Bath & Bathing Accessories > Bathing Accessories > Loofahs \u00b7 amazerbath \u00b7 $10",
+    "hit": false,
+    "action": "rated 3\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 402834,
+    "label": "Beauty & Personal Care > Customers' Most-Loved: Beauty \u00b7 essence cosmetics \u00b7 $29",
+    "hit": false,
+    "action": "rated 3\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 413452,
+    "label": "Beauty & Personal Care > Personal Care > Deodorants & Antiperspirants > Antiperspirant Deodorant \u00b7 gillette \u00b7 $?",
+    "hit": false,
+    "action": "rated 3\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 266232,
+    "label": "Beauty & Personal Care > Hair Care > Styling Products > Hair Sprays \u00b7 garnier \u00b7 $?",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 292428,
+    "label": "Beauty & Personal Care > Hair Care > Hair Accessories > Hair Pins \u00b7 tecunite \u00b7 $8",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 325676,
+    "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Conditioners \u00b7 hask \u00b7 $24",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 327765,
+    "label": "Beauty & Personal Care > Shave & Hair Removal > Men's > Eyebrow Trimmers \u00b7 eaone \u00b7 $?",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 365057,
+    "label": "Beauty & Personal Care > Hair Care > Hair Coloring Products > Coloring & Highlighting Tools > Caps, Foils & Wraps \u00b7 forpro professional collection \u00b7 $110",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 370954,
+    "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hair Brushes \u00b7 frienda \u00b7 $7",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 413345,
+    "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Tools & Accessories > Cuticle Tools > Cuticle Scissors \u00b7 livingo \u00b7 $10",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 496504,
+    "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Shampoos \u00b7 not your mother's \u00b7 $15",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 220874,
+    "label": "Beauty & Personal Care > Skin Care > Body > Moisturizers > Creams \u00b7 advanced clinicals \u00b7 $15",
+    "hit": false
+   },
+   {
+    "product_id": 358930,
+    "label": "Beauty & Personal Care > Hair Care > Hair Extensions, Wigs & Accessories > Wig Caps \u00b7 fandamei \u00b7 $6",
+    "hit": false
+   },
+   {
+    "product_id": 364888,
+    "label": "Beauty & Personal Care > Makeup > Lips > Lip Glosses \u00b7 rimmel \u00b7 $4",
+    "hit": false
+   },
+   {
+    "product_id": 440751,
+    "label": "Beauty & Personal Care > Tools & Accessories > Cotton Balls & Swabs > Cotton Swabs \u00b7 amazon basics \u00b7 $3",
+    "hit": false
+   },
+   {
+    "product_id": 478445,
+    "label": "Beauty & Personal Care > Hair Care > Hair Extensions, Wigs & Accessories > Wigs \u00b7 morvally \u00b7 $20",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 1220792,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1377038,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 486120,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 659823,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 182273,
+    "products": 26,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1371546,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1254120,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 332028,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 918578,
+    "products": 12,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 900384,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 478956,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Mascara \u00b7 essence cosmetics \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 199357,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hot-Air Brushes \u00b7 revlon \u00b7 $39",
+     "hit": false
+    },
+    {
+     "product_id": 160875,
+     "label": "Cell Phones & Accessories > Accessories > Maintenance, Upkeep & Repairs > Screen Protectors \u00b7 amfilm \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 321530,
+     "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 maybelline new york \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 475206,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Serums \u00b7 truskin naturals \u00b7 $22",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 8657,
+     "label": "Beauty & Personal Care > Fragrance > Women's > Eau de Toilette \u00b7 carolina herrera \u00b7 $52",
+     "hit": false
+    },
+    {
+     "product_id": 9545,
+     "label": "Beauty & Personal Care > Hair Care > Styling Products > Hair Sprays \u00b7 chi \u00b7 $12",
+     "hit": false
+    },
+    {
+     "product_id": 13116,
+     "label": "Beauty & Personal Care > Fragrance > Women's > Sets \u00b7 alfred sung \u00b7 $30",
+     "hit": false
+    },
+    {
+     "product_id": 17232,
+     "label": "Beauty & Personal Care > Hair Care > Styling Products > Gels \u00b7 john frieda \u00b7 $9",
+     "hit": false
+    },
+    {
+     "product_id": 19563,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Eyeshadow \u00b7 covergirl \u00b7 $6",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 33849,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Foot & Hand Care > Foot Creams & Lotions \u00b7 the body shop \u00b7 $10",
+     "hit": false
+    },
+    {
+     "product_id": 36097,
+     "label": "Beauty & Personal Care > Skin Care > Sunscreens & Tanning Products > Sunscreens > Body Sunscreens \u00b7 neutrogena \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 51757,
+     "label": "Beauty & Personal Care > Skin Care > Sunscreens & Tanning Products > Sunscreens > Body Sunscreens \u00b7 banana boat \u00b7 $11",
+     "hit": false
+    },
+    {
+     "product_id": 58934,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Irons > Straighteners \u00b7 conair \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 135820,
+     "label": "Beauty & Personal Care > Hair Care > Hair Cutting Tools > Hair Clippers & Accessories \u00b7 diane \u00b7 $17",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 332909,
+     "label": "Beauty & Personal Care > Tools & Accessories > Bags & Cases > Cosmetic Bags \u00b7 conair \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 460151,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lip Glosses \u00b7 nyx professional makeup \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 437394,
+     "label": "Beauty & Personal Care > Shave & Hair Removal > Women's > Tweezers \u00b7 tweezer guru \u00b7 $16",
+     "hit": false
+    },
+    {
+     "product_id": 466778,
+     "label": "Beauty & Personal Care > Hair Care > Hair Accessories > Elastics & Ties \u00b7 conair \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 457475,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hair Brushes \u00b7 crave naturals \u00b7 $16",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 332909,
+     "label": "Beauty & Personal Care > Tools & Accessories > Bags & Cases > Cosmetic Bags \u00b7 conair \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 460151,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lip Glosses \u00b7 nyx professional makeup \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 494246,
+     "label": "Beauty & Personal Care > Skin Care > Face > Creams & Moisturizers > Face Mists \u00b7 mario badescu \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 437394,
+     "label": "Beauty & Personal Care > Shave & Hair Removal > Women's > Tweezers \u00b7 tweezer guru \u00b7 $16",
+     "hit": false
+    },
+    {
+     "product_id": 228667,
+     "label": "Beauty & Personal Care > Makeup > Face > Powder \u00b7 airspun \u00b7 $?",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=1": [
+    {
+     "product_id": 119269,
+     "label": "Beauty & Personal Care > Personal Care > Deodorants & Antiperspirants > Antiperspirant Deodorant \u00b7 mitchum \u00b7 $21",
+     "hit": false
+    },
+    {
+     "product_id": 199357,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hot-Air Brushes \u00b7 revlon \u00b7 $39",
+     "hit": false
+    },
+    {
+     "product_id": 488715,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lip Glosses \u00b7 maybelline new york \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 395737,
+     "label": "Beauty & Personal Care > Hair Care > Hair Treatment Oils \u00b7 kate blanc cosmetics \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 241180,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hair Brushes \u00b7 osensia \u00b7 $17",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "paper",
+  "target_name": "5 most-used products hidden",
+  "shopper_id": 995916,
+  "history": [
+   {
+    "product_id": 125733,
+    "label": "Beauty & Personal Care > Hair Care > Styling Products > Styling Treatments \u00b7 hsi professional \u00b7 $16",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 134415,
+    "label": "Beauty & Personal Care > Skin Care > Face > Creams & Moisturizers > Face Moisturizers \u00b7 la fresh \u00b7 $?",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 141199,
+    "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Shampoos \u00b7 fanola \u00b7 $15",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 166176,
+    "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Nail Art Accessories > Cuticle Protectors \u00b7 pueen \u00b7 $7",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 283469,
+    "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Tools > Stampers & Scrapers \u00b7 ejiubas \u00b7 $9",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 361501,
+    "label": "Beauty & Personal Care > Hair Care > Hair Masks \u00b7 hi-pro-pac \u00b7 $12",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 369227,
+    "label": "Beauty & Personal Care > Hair Care > Hair Cutting Tools > Shears \u00b7 equinox international \u00b7 $13",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 401485,
+    "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Tools > Templates \u00b7 born pretty \u00b7 $23",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 47986,
+    "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Nail Polish \u00b7 konad nail art \u00b7 $8",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 290464,
+    "label": "Beauty & Personal Care > Skin Care > Body > Moisturizers > Lotions \u00b7 amlactin \u00b7 $?",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 465059,
+    "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Base & Top Coats > Top Coat \u00b7 pretty diva \u00b7 $9",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 199488,
+    "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Nail Polish \u00b7 bio seaweed \u00b7 $25",
+    "hit": false
+   },
+   {
+    "product_id": 325513,
+    "label": "Beauty & Personal Care > Makeup > Lips > Lip Stains \u00b7 rimmel \u00b7 $7",
+    "hit": false
+   },
+   {
+    "product_id": 365835,
+    "label": "Beauty & Personal Care > Hair Care > Hair Accessories > Clips & Barrettes > Clips \u00b7 deeka \u00b7 $10",
+    "hit": false
+   },
+   {
+    "product_id": 404900,
+    "label": "Beauty & Personal Care > Hair Care > Styling Products > Gels \u00b7 funan \u00b7 $6",
+    "hit": false
+   },
+   {
+    "product_id": 420003,
+    "label": "Beauty & Personal Care > Tools & Accessories > Bags & Cases > Train Cases \u00b7 rownyeon \u00b7 $40",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 1119313,
+    "products": 17,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 847789,
+    "products": 14,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1341169,
+    "products": 15,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 211434,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 723374,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 543058,
+    "products": 12,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 445525,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 721455,
+    "products": 15,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1078188,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1212786,
+    "products": 12,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 478956,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Mascara \u00b7 essence cosmetics \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 199357,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hot-Air Brushes \u00b7 revlon \u00b7 $39",
+     "hit": false
+    },
+    {
+     "product_id": 160875,
+     "label": "Cell Phones & Accessories > Accessories > Maintenance, Upkeep & Repairs > Screen Protectors \u00b7 amfilm \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 321530,
+     "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 maybelline new york \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 475206,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Serums \u00b7 truskin naturals \u00b7 $22",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 204620,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Tools > Stampers & Scrapers \u00b7 born pretty \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 368548,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hair Brushes \u00b7 heeta \u00b7 $8",
+     "hit": false
+    },
+    {
+     "product_id": 4240,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Nail Polish \u00b7 china glaze \u00b7 $8",
+     "hit": false
+    },
+    {
+     "product_id": 26558,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Foot & Hand Care > Moisturizing Socks \u00b7 earth therapeutics \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 28869,
+     "label": "Beauty & Personal Care > Skin Care > Face > Creams & Moisturizers > Face Moisturizers \u00b7 aveeno \u00b7 $?",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 136909,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Gel Polish \u00b7 aimeili \u00b7 $8",
+     "hit": false
+    },
+    {
+     "product_id": 424366,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Nail Art Accessories > Glitters \u00b7 pretty diva \u00b7 $13",
+     "hit": false
+    },
+    {
+     "product_id": 35557,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lipstick \u00b7 revlon \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 42315,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > False Nails & Accessories > Nail Glue \u00b7 ibd \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 51167,
+     "label": "Beauty & Personal Care > Tools & Accessories > Makeup Brushes & Tools > Eye > False Eyelashes & Adhesives \u00b7 osaka dioverde \u00b7 $?",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 21357,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Base & Top Coats > Top Coat \u00b7 ardell \u00b7 $8",
+     "hit": false
+    },
+    {
+     "product_id": 460151,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lip Glosses \u00b7 nyx professional makeup \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 488490,
+     "label": "Beauty & Personal Care > Tools & Accessories > Makeup Brushes & Tools > Face > Blenders & Sponges \u00b7 beakey \u00b7 $9",
+     "hit": false
+    },
+    {
+     "product_id": 402866,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Care > Cuticle Care > Cuticle Oils \u00b7 cuccio \u00b7 $6",
+     "hit": false
+    },
+    {
+     "product_id": 441423,
+     "label": "Beauty & Personal Care > Tools & Accessories > Makeup Brushes & Tools > Face > Blenders & Sponges \u00b7 aesthetica \u00b7 $7",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 21357,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Base & Top Coats > Top Coat \u00b7 ardell \u00b7 $8",
+     "hit": false
+    },
+    {
+     "product_id": 460151,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lip Glosses \u00b7 nyx professional makeup \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 488490,
+     "label": "Beauty & Personal Care > Tools & Accessories > Makeup Brushes & Tools > Face > Blenders & Sponges \u00b7 beakey \u00b7 $9",
+     "hit": false
+    },
+    {
+     "product_id": 402866,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Care > Cuticle Care > Cuticle Oils \u00b7 cuccio \u00b7 $6",
+     "hit": false
+    },
+    {
+     "product_id": 441423,
+     "label": "Beauty & Personal Care > Tools & Accessories > Makeup Brushes & Tools > Face > Blenders & Sponges \u00b7 aesthetica \u00b7 $7",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=1": [
+    {
+     "product_id": 21357,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Base & Top Coats > Top Coat \u00b7 ardell \u00b7 $8",
+     "hit": false
+    },
+    {
+     "product_id": 37050,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Tools > Stampers & Scrapers \u00b7 konad nail art \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 113903,
+     "label": "Beauty & Personal Care > Hair Care > Hair Masks \u00b7 arvazallia \u00b7 $13",
+     "hit": false
+    },
+    {
+     "product_id": 192180,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > False Nails & Accessories > Nail Glue \u00b7 nyk1 \u00b7 $13",
+     "hit": false
+    },
+    {
+     "product_id": 460151,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lip Glosses \u00b7 nyx professional makeup \u00b7 $5",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "paper",
+  "target_name": "5 most-used products hidden",
+  "shopper_id": 486467,
+  "history": [
+   {
+    "product_id": 31945,
+    "label": "Sports & Outdoors > Sports & Outdoor Recreation Accessories > Sports Water Bottles \u00b7 nalgene \u00b7 $16",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 50794,
+    "label": "Beauty & Personal Care > Skin Care > Sunscreens & Tanning Products > Self-Tanners > Body Self-Tanners \u00b7 norvell \u00b7 $?",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 111294,
+    "label": "Sports & Outdoors > Sports > Skates, Skateboards & Scooters > Protective Gear \u00b7 fantasycart \u00b7 $10",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 114851,
+    "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Irons > Wavers \u00b7 bed head \u00b7 $30",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 120435,
+    "label": "Sports & Outdoors > Sports & Outdoor Recreation Accessories > Sports Water Bottles \u00b7 just my style \u00b7 $8",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 237633,
+    "label": "Cell Phones & Accessories > Accessories > Smartwatch Accessories > Smartwatch Cases \u00b7 ouluoqi \u00b7 $?",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 257440,
+    "label": "Beauty & Personal Care > Hair Care > Styling Products > Foams \u00b7 bumble and bumble \u00b7 $30",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 274497,
+    "label": "Sports & Outdoors > Fan Shop > Clothing > T-Shirts \u00b7 ots \u00b7 $?",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 279539,
+    "label": "Cell Phones & Accessories > Accessories > Smartwatch Accessories > Smartwatch Bands \u00b7 viqiv \u00b7 $20",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 288871,
+    "label": "Sports & Outdoors > Sports > Winter Sports > Snowboarding > Board Bags \u00b7 high sierra \u00b7 $33",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 369440,
+    "label": "Beauty & Personal Care > Salon & Spa > Hair Care > Styling Products > Gels \u00b7 no brand \u00b7 $32",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 261351,
+    "label": "Cell Phones & Accessories > Accessories > Smartwatch Accessories > Smartwatch Screen Protectors \u00b7 lk \u00b7 $?",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 259021,
+    "label": "Sports & Outdoors > Sports > Team Sports > Other Team Sports > Cheerleading > Poms \u00b7 forum novelties \u00b7 $?",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 361026,
+    "label": "Beauty & Personal Care > Salon & Spa > Hair Care > Styling Products \u00b7 no brand \u00b7 $31",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 378291,
+    "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Drying Hoods \u00b7 mifine \u00b7 $11",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 388154,
+    "label": "Cell Phones & Accessories > Accessories > Smartwatch Accessories > Smartwatch Bands \u00b7 snblk \u00b7 $16",
+    "hit": false
+   },
+   {
+    "product_id": 406827,
+    "label": "Cell Phones & Accessories > Cases, Holsters & Sleeves > Flip Cases \u00b7 varikke \u00b7 $25",
+    "hit": false
+   },
+   {
+    "product_id": 476317,
+    "label": "Sports & Outdoors > Sports & Outdoor Recreation Accessories > Sports Water Bottle Accessories \u00b7 dbiw \u00b7 $10",
+    "hit": false
+   },
+   {
+    "product_id": 478956,
+    "label": "Beauty & Personal Care > Makeup > Eyes > Mascara \u00b7 essence cosmetics \u00b7 $5",
+    "hit": false
+   },
+   {
+    "product_id": 497189,
+    "label": "Beauty & Personal Care > Salon & Spa > Foot, Hand & Nail Care > Nail Art & Polish \u00b7 opi \u00b7 $11",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 372346,
+    "products": 13,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 372975,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1334547,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 505259,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 693217,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 36625,
+    "products": 21,
+    "shared_with_shopper": 1,
+    "has_hidden": [
+     {
+      "product_id": 478956,
+      "label": "Beauty & Personal Care > Makeup > Eyes > Mascara \u00b7 essence cosmetics \u00b7 $5",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 83835,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 657483,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 859451,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 967946,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 478956,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Mascara \u00b7 essence cosmetics \u00b7 $5",
+     "hit": true
+    },
+    {
+     "product_id": 199357,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hot-Air Brushes \u00b7 revlon \u00b7 $39",
+     "hit": false
+    },
+    {
+     "product_id": 160875,
+     "label": "Cell Phones & Accessories > Accessories > Maintenance, Upkeep & Repairs > Screen Protectors \u00b7 amfilm \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 321530,
+     "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 maybelline new york \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 475206,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Serums \u00b7 truskin naturals \u00b7 $22",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 146,
+     "label": "Sports & Outdoors > Hunting & Fishing > Tactical & Personal Defense \u00b7 no brand \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 3023,
+     "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Safety & Survival \u00b7 coghlan's \u00b7 $8",
+     "hit": false
+    },
+    {
+     "product_id": 6515,
+     "label": "Sports & Outdoors > Outdoor Recreation > Paintball > Tanks, Regulators & Parts > Tanks \u00b7 tippmann \u00b7 $29",
+     "hit": false
+    },
+    {
+     "product_id": 8050,
+     "label": "Sports & Outdoors > Hunting & Fishing > Hunting > Knives & Tools > Hunting Knife Sharpeners \u00b7 lansky \u00b7 $50",
+     "hit": false
+    },
+    {
+     "product_id": 10988,
+     "label": "Beauty & Personal Care > Skin Care > Sunscreens & Tanning Products > Self-Tanners > Body Self-Tanners \u00b7 l\u2019or\u00e9al paris \u00b7 $13",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 21357,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Base & Top Coats > Top Coat \u00b7 ardell \u00b7 $8",
+     "hit": false
+    },
+    {
+     "product_id": 40771,
+     "label": "Beauty & Personal Care > Hair Care > Hair Accessories > Hair Pins \u00b7 france luxe \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 66259,
+     "label": "Beauty & Personal Care > Hair Care > Hair Treatment Oils \u00b7 one-n-only \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 99855,
+     "label": "Cell Phones & Accessories > Cases, Holsters & Sleeves > Basic Cases \u00b7 elago \u00b7 $10",
+     "hit": false
+    },
+    {
+     "product_id": 121019,
+     "label": "Cell Phones & Accessories > Accessories > Maintenance, Upkeep & Repairs > Replacement Parts \u00b7 niutop \u00b7 $9",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 356102,
+     "label": "Sports & Outdoors > Sports & Outdoor Recreation Accessories > Sports Water Bottles \u00b7 nalgene \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 493584,
+     "label": "Sports & Outdoors > Sports & Outdoor Recreation Accessories > Sports Water Bottles \u00b7 pogo \u00b7 $12",
+     "hit": false
+    },
+    {
+     "product_id": 337597,
+     "label": "Sports & Outdoors > Sports & Outdoor Recreation Accessories > Sports Water Bottles \u00b7 nalgene \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 376327,
+     "label": "Sports & Outdoors > Sports & Outdoor Recreation Accessories > Sports Water Bottles \u00b7 nalgene \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 216416,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Portable Power Banks \u00b7 anker \u00b7 $?",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 356102,
+     "label": "Sports & Outdoors > Sports & Outdoor Recreation Accessories > Sports Water Bottles \u00b7 nalgene \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 342028,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Portable Power Banks \u00b7 anker \u00b7 $30",
+     "hit": false
+    },
+    {
+     "product_id": 493584,
+     "label": "Sports & Outdoors > Sports & Outdoor Recreation Accessories > Sports Water Bottles \u00b7 pogo \u00b7 $12",
+     "hit": false
+    },
+    {
+     "product_id": 337597,
+     "label": "Sports & Outdoors > Sports & Outdoor Recreation Accessories > Sports Water Bottles \u00b7 nalgene \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 376327,
+     "label": "Sports & Outdoors > Sports & Outdoor Recreation Accessories > Sports Water Bottles \u00b7 nalgene \u00b7 $15",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=1": [
+    {
+     "product_id": 275443,
+     "label": "Cell Phones & Accessories > Accessories > Smartwatch Accessories > Smartwatch Bands \u00b7 aottom \u00b7 $25",
+     "hit": false
+    },
+    {
+     "product_id": 356102,
+     "label": "Sports & Outdoors > Sports & Outdoor Recreation Accessories > Sports Water Bottles \u00b7 nalgene \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 493584,
+     "label": "Sports & Outdoors > Sports & Outdoor Recreation Accessories > Sports Water Bottles \u00b7 pogo \u00b7 $12",
+     "hit": false
+    },
+    {
+     "product_id": 439962,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Irons > Wavers \u00b7 bed head \u00b7 $33",
+     "hit": false
+    },
+    {
+     "product_id": 337597,
+     "label": "Sports & Outdoors > Sports & Outdoor Recreation Accessories > Sports Water Bottles \u00b7 nalgene \u00b7 $15",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "intent",
+  "target_name": "carted/bought products hidden",
+  "shopper_id": 897375,
+  "history": [
+   {
+    "product_id": 299287,
+    "label": "Beauty & Personal Care > Shave & Hair Removal > Women's > Tweezers \u00b7 pefei \u00b7 $10",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 388820,
+    "label": "Sports & Outdoors > Sports > Water Sports > Diving & Snorkeling > Diving Suits > Wetsuits > Full Suits \u00b7 mutao \u00b7 $110",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 411810,
+    "label": "Sports & Outdoors > Exercise & Fitness > Accessories > Waist Trimmers \u00b7 aideasmart \u00b7 $10",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 424580,
+    "label": "Beauty & Personal Care > Tools & Accessories > Mirrors > Makeup Mirrors \u00b7 leadzones \u00b7 $90",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 434687,
+    "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Safety & Survival > Hand & Foot Warmers > Hand Warmers \u00b7 j jinpei \u00b7 $120",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 447934,
+    "label": "Sports & Outdoors > Exercise & Fitness > Yoga > Mats \u00b7 oududianzi \u00b7 $89",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 461194,
+    "label": "Sports & Outdoors > Hunting & Fishing > Fishing > Rod & Reel Combos \u00b7 rhinr \u00b7 $50",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 462327,
+    "label": "Beauty & Personal Care > Hair Care > Hair Extensions, Wigs & Accessories > Wigs \u00b7 bestung \u00b7 $23",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 467932,
+    "label": "Sports & Outdoors > Fan Shop > Sports Equipment > Golf Equipment > Golf Umbrellas \u00b7 tumella \u00b7 $40",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 478868,
+    "label": "Sports & Outdoors > Hunting & Fishing > Fishing > Accessories > Fishing Hats \u00b7 qooenz \u00b7 $24",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 479597,
+    "label": "Beauty & Personal Care > Hair Care > Hair Extensions, Wigs & Accessories > Hair Extensions \u00b7 tess \u00b7 $90",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 486051,
+    "label": "Beauty & Personal Care > Tools & Accessories > Mirrors > Compact & Travel Mirrors \u00b7 slimoon \u00b7 $40",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 489269,
+    "label": "Sports & Outdoors > Exercise & Fitness > Cardio Training > Elliptical Trainers \u00b7 yosuda \u00b7 $500",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 497101,
+    "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Camping Furniture > Cots & Hammocks > Cots \u00b7 homdox \u00b7 $80",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 461962,
+    "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > False Nails & Accessories > Acrylic Nail Tools \u00b7 alle\u02d9s \u00b7 $37",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 466890,
+    "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Safety & Survival > Hand & Foot Warmers > Hand Warmers \u00b7 rabbitroom \u00b7 $60",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 466926,
+    "label": "Beauty & Personal Care > Skin Care > Face > Sets & Kits \u00b7 ihelol \u00b7 $?",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 486617,
+    "label": "Beauty & Personal Care > Hair Care > Hair Extensions, Wigs & Accessories > Hairpieces \u00b7 ve sunny \u00b7 $85",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 446432,
+    "label": "Beauty & Personal Care > Tools & Accessories > Makeup Brushes & Tools > Eye > False Eyelashes & Adhesives > Eyelash Adhesives \u00b7 the lash supply \u00b7 $30",
+    "hit": false
+   },
+   {
+    "product_id": 454132,
+    "label": "Sports & Outdoors > Sports > Other Sports > Dance > Ballet Equipment \u00b7 seleware \u00b7 $77",
+    "hit": false
+   },
+   {
+    "product_id": 465828,
+    "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Sleeping Bags & Camp Bedding > Blankets \u00b7 lunchalot \u00b7 $?",
+    "hit": false
+   },
+   {
+    "product_id": 469745,
+    "label": "Beauty & Personal Care > Tools & Accessories > Mirrors > Makeup Mirrors \u00b7 dulmssxy \u00b7 $57",
+    "hit": false
+   },
+   {
+    "product_id": 491029,
+    "label": "Beauty & Personal Care > Personal Care > Bath & Bathing Accessories > Bathing Accessories > Bath & Body Brushes \u00b7 dungu \u00b7 $10",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 1078411,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 866871,
+    "products": 12,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 909856,
+    "products": 21,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 542803,
+    "products": 13,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 580544,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 609087,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 195708,
+    "products": 14,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 446880,
+    "products": 28,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1093822,
+    "products": 20,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 539443,
+    "products": 35,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 478956,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Mascara \u00b7 essence cosmetics \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 199357,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hot-Air Brushes \u00b7 revlon \u00b7 $39",
+     "hit": false
+    },
+    {
+     "product_id": 160875,
+     "label": "Cell Phones & Accessories > Accessories > Maintenance, Upkeep & Repairs > Screen Protectors \u00b7 amfilm \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 321530,
+     "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 maybelline new york \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 475206,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Serums \u00b7 truskin naturals \u00b7 $22",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 4217,
+     "label": "Beauty & Personal Care > Hair Care > Hair Cutting Tools > Hair Clippers & Accessories > Finishing Trimmers \u00b7 wahl professional \u00b7 $56",
+     "hit": false
+    },
+    {
+     "product_id": 32125,
+     "label": "Beauty & Personal Care > Skin Care > Body > Cleansers > Soaps \u00b7 dial \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 74387,
+     "label": "Beauty & Personal Care > Personal Care > Piercing & Tattoo Supplies > Tattoo Supplies > Aftercare Products \u00b7 pirate face tattoo \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 96948,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Tools & Accessories > Nail Tools > Nail Clippers \u00b7 tweezerman \u00b7 $10",
+     "hit": false
+    },
+    {
+     "product_id": 98358,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Foot & Hand Care > Foot Creams & Lotions \u00b7 udderly smooth \u00b7 $9",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 10840,
+     "label": "Beauty & Personal Care > Personal Care > Deodorants & Antiperspirants > Antiperspirant Deodorant \u00b7 suave \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 148034,
+     "label": "Beauty & Personal Care > Fragrance > Women's > Eau de Toilette \u00b7 elizabeth taylor \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 151157,
+     "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Backpacks, Bags & Accessories > Backpacking Packs > Hiking Daypacks \u00b7 leader accessories \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 154766,
+     "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Camping Furniture > Cots & Hammocks > Hammocks \u00b7 the rocky peak \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 162798,
+     "label": "Beauty & Personal Care > Hair Care > Hair Coloring Products > Hair Color \u00b7 ewinever \u00b7 $6",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 457104,
+     "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Safety & Survival > Hand & Foot Warmers > Hand Warmers \u00b7 hothands \u00b7 $23",
+     "hit": false
+    },
+    {
+     "product_id": 431466,
+     "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Safety & Survival > Hand & Foot Warmers > Hand Warmers \u00b7 zippo \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 49663,
+     "label": "Beauty & Personal Care > Skin Care > Face > Sets & Kits \u00b7 olay \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 414317,
+     "label": "Beauty & Personal Care > Shave & Hair Removal > Women's > Waxing > Waxing Kits \u00b7 gigi \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 457096,
+     "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Safety & Survival > Hand & Foot Warmers > Hand Warmers \u00b7 hothands \u00b7 $25",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 457104,
+     "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Safety & Survival > Hand & Foot Warmers > Hand Warmers \u00b7 hothands \u00b7 $23",
+     "hit": false
+    },
+    {
+     "product_id": 431466,
+     "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Safety & Survival > Hand & Foot Warmers > Hand Warmers \u00b7 zippo \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 49663,
+     "label": "Beauty & Personal Care > Skin Care > Face > Sets & Kits \u00b7 olay \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 414317,
+     "label": "Beauty & Personal Care > Shave & Hair Removal > Women's > Waxing > Waxing Kits \u00b7 gigi \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 457096,
+     "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Safety & Survival > Hand & Foot Warmers > Hand Warmers \u00b7 hothands \u00b7 $25",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=1": [
+    {
+     "product_id": 2976,
+     "label": "Beauty & Personal Care > Tools & Accessories > Mirrors > Makeup Mirrors \u00b7 jerdon \u00b7 $45",
+     "hit": false
+    },
+    {
+     "product_id": 407468,
+     "label": "Beauty & Personal Care > Shave & Hair Removal > Women's > Tweezers \u00b7 majestic bombay \u00b7 $10",
+     "hit": false
+    },
+    {
+     "product_id": 457244,
+     "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Backpacks, Bags & Accessories > Backpacking Packs > Hiking Daypacks \u00b7 venture pal \u00b7 $25",
+     "hit": false
+    },
+    {
+     "product_id": 229362,
+     "label": "Beauty & Personal Care > Tools & Accessories > Mirrors > Compact & Travel Mirrors \u00b7 jiben \u00b7 $26",
+     "hit": false
+    },
+    {
+     "product_id": 333651,
+     "label": "Sports & Outdoors > Sports & Outdoor Recreation Accessories > Sports Water Bottles \u00b7 buzio \u00b7 $40",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "intent",
+  "target_name": "carted/bought products hidden",
+  "shopper_id": 1229112,
+  "history": [
+   {
+    "product_id": 339313,
+    "label": "Beauty & Personal Care > Makeup > Lips > Lipstick \u00b7 maybelline new york \u00b7 $6",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 409838,
+    "label": "Beauty & Personal Care > Makeup > Face > Foundation Primers \u00b7 nyx professional makeup \u00b7 $10",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 491753,
+    "label": "Beauty & Personal Care > Makeup > Face \u00b7 nyx professional makeup \u00b7 $9",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 83454,
+    "label": "Beauty & Personal Care > Makeup > Face > Powder \u00b7 nyx professional makeup \u00b7 $9",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 389706,
+    "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Thermal Styling Gloves \u00b7 teenitor \u00b7 $7",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 392675,
+    "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Nail Thickening Solution \u00b7 vrenmol \u00b7 $16",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 407799,
+    "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Shampoo & Conditioner Sets \u00b7 not your mother's \u00b7 $17",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 122848,
+    "label": "Beauty & Personal Care > Tools & Accessories > Makeup Brushes & Tools > Brush Sets \u00b7 bs-mall \u00b7 $?",
+    "hit": false
+   },
+   {
+    "product_id": 407964,
+    "label": "Beauty & Personal Care > Shave & Hair Removal > Women's > Tweezers \u00b7 bedace \u00b7 $6",
+    "hit": false
+   },
+   {
+    "product_id": 437795,
+    "label": "Beauty & Personal Care > Tools & Accessories > Makeup Brushes & Tools > Brush Sets \u00b7 vander \u00b7 $12",
+    "hit": false
+   },
+   {
+    "product_id": 469841,
+    "label": "Beauty & Personal Care > Skin Care > Lip Care > Balms & Moisturizers \u00b7 miniling \u00b7 $9",
+    "hit": false
+   },
+   {
+    "product_id": 476130,
+    "label": "Beauty & Personal Care > Makeup > Face \u00b7 physicians formula \u00b7 $?",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 427564,
+    "products": 12,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 734677,
+    "products": 14,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 342053,
+    "products": 11,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1227915,
+    "products": 17,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 744751,
+    "products": 14,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1196554,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 907622,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 751941,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 714156,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 63892,
+    "products": 13,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 478956,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Mascara \u00b7 essence cosmetics \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 199357,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hot-Air Brushes \u00b7 revlon \u00b7 $39",
+     "hit": false
+    },
+    {
+     "product_id": 160875,
+     "label": "Cell Phones & Accessories > Accessories > Maintenance, Upkeep & Repairs > Screen Protectors \u00b7 amfilm \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 321530,
+     "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 maybelline new york \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 475206,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Serums \u00b7 truskin naturals \u00b7 $22",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 70398,
+     "label": "Beauty & Personal Care > Makeup > Face > Foundation \u00b7 nyx professional makeup \u00b7 $11",
+     "hit": false
+    },
+    {
+     "product_id": 72980,
+     "label": "Beauty & Personal Care > Makeup > Face > Foundation Primers \u00b7 nyx professional makeup \u00b7 $12",
+     "hit": false
+    },
+    {
+     "product_id": 398758,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Eyeliner \u00b7 l'or\u00e9al paris \u00b7 $13",
+     "hit": false
+    },
+    {
+     "product_id": 15275,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Tools & Accessories > Cuticle Tools > Cuticle Nippers \u00b7 opi \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 21706,
+     "label": "Beauty & Personal Care > Skin Care > Eyes > Gels \u00b7 no brand \u00b7 $18",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 9535,
+     "label": "Beauty & Personal Care > Makeup > Face > Blush \u00b7 jouer \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 15275,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Tools & Accessories > Cuticle Tools > Cuticle Nippers \u00b7 opi \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 22845,
+     "label": "Beauty & Personal Care > Shave & Hair Removal > Women's > Electric Shavers > Foil Shavers \u00b7 panasonic \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 23793,
+     "label": "Beauty & Personal Care > Hair Care > Styling Products > Serums \u00b7 tigi \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 29568,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Irons > Straighteners \u00b7 remington \u00b7 $?",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 307282,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lipstick \u00b7 nyx professional makeup \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 460151,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lip Glosses \u00b7 nyx professional makeup \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 72980,
+     "label": "Beauty & Personal Care > Makeup > Face > Foundation Primers \u00b7 nyx professional makeup \u00b7 $12",
+     "hit": false
+    },
+    {
+     "product_id": 383867,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lipstick \u00b7 nyx professional makeup \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 475375,
+     "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 nyx professional makeup \u00b7 $6",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 307282,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lipstick \u00b7 nyx professional makeup \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 475375,
+     "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 nyx professional makeup \u00b7 $6",
+     "hit": false
+    },
+    {
+     "product_id": 307005,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Eyeshadow \u00b7 nyx professional makeup \u00b7 $13",
+     "hit": false
+    },
+    {
+     "product_id": 471870,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lipstick \u00b7 maybelline new york \u00b7 $9",
+     "hit": false
+    },
+    {
+     "product_id": 460151,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lip Glosses \u00b7 nyx professional makeup \u00b7 $5",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=1": [
+    {
+     "product_id": 475375,
+     "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 nyx professional makeup \u00b7 $6",
+     "hit": false
+    },
+    {
+     "product_id": 307282,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lipstick \u00b7 nyx professional makeup \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 499298,
+     "label": "Beauty & Personal Care > Makeup > Face > Foundation Primers \u00b7 maybelline \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 494400,
+     "label": "Beauty & Personal Care > Makeup > Face > Foundation Primers \u00b7 e.l.f. \u00b7 $6",
+     "hit": false
+    },
+    {
+     "product_id": 307005,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Eyeshadow \u00b7 nyx professional makeup \u00b7 $13",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "intent",
+  "target_name": "carted/bought products hidden",
+  "shopper_id": 677609,
+  "history": [
+   {
+    "product_id": 16062,
+    "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Tools & Accessories \u00b7 se \u00b7 $8",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 52623,
+    "label": "Beauty & Personal Care > Personal Care > Deodorants & Antiperspirants > Deodorant \u00b7 revlon \u00b7 $?",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 185720,
+    "label": "Beauty & Personal Care > Tools & Accessories > Makeup Brushes & Tools > Sharpeners \u00b7 e.l.f. \u00b7 $2",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 414121,
+    "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Shampoo & Conditioner Sets \u00b7 tigi \u00b7 $22",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 491598,
+    "label": "Beauty & Personal Care > Tools & Accessories > Bags & Cases > Cosmetic Bags \u00b7 mkpcw \u00b7 $12",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 82399,
+    "label": "Beauty & Personal Care > Personal Care > Bath & Bathing Accessories > Bathing Accessories \u00b7 burmax \u00b7 $?",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 187170,
+    "label": "Beauty & Personal Care > Makeup > Body > Temporary Tattoos \u00b7 akstore \u00b7 $7",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 203073,
+    "label": "Beauty & Personal Care > Hair Care > Styling Products > Hair Sprays \u00b7 got2b \u00b7 $20",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 336939,
+    "label": "Beauty & Personal Care > Tools & Accessories > Mirrors > Compact & Travel Mirrors \u00b7 miss sweet \u00b7 $13",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 359003,
+    "label": "Beauty & Personal Care > Hair Care > Hair Coloring Products > Coloring & Highlighting Tools > Caps, Foils & Wraps \u00b7 willbond \u00b7 $7",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 366848,
+    "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hair Combs \u00b7 leinuosen \u00b7 $5",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 383872,
+    "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hot-Air Brushes \u00b7 conair \u00b7 $?",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 452783,
+    "label": "Beauty & Personal Care > Personal Care > Bath & Bathing Accessories > Bathing Accessories > Bath & Body Brushes \u00b7 brookstone \u00b7 $28",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 14843,
+    "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Tools & Accessories > Cuticle Tools > Cuticle Scissors \u00b7 revlon \u00b7 $6",
+    "hit": false,
+    "action": "rated 3\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 343960,
+    "label": "Beauty & Personal Care > Personal Care > Bath & Bathing Accessories > Bathing Accessories > Loofahs \u00b7 amazerbath \u00b7 $10",
+    "hit": false,
+    "action": "rated 3\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 364888,
+    "label": "Beauty & Personal Care > Makeup > Lips > Lip Glosses \u00b7 rimmel \u00b7 $4",
+    "hit": false,
+    "action": "rated 3\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 402834,
+    "label": "Beauty & Personal Care > Customers' Most-Loved: Beauty \u00b7 essence cosmetics \u00b7 $29",
+    "hit": false,
+    "action": "rated 3\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 413452,
+    "label": "Beauty & Personal Care > Personal Care > Deodorants & Antiperspirants > Antiperspirant Deodorant \u00b7 gillette \u00b7 $?",
+    "hit": false,
+    "action": "rated 3\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 266232,
+    "label": "Beauty & Personal Care > Hair Care > Styling Products > Hair Sprays \u00b7 garnier \u00b7 $?",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 292428,
+    "label": "Beauty & Personal Care > Hair Care > Hair Accessories > Hair Pins \u00b7 tecunite \u00b7 $8",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 325676,
+    "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Conditioners \u00b7 hask \u00b7 $24",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 327765,
+    "label": "Beauty & Personal Care > Shave & Hair Removal > Men's > Eyebrow Trimmers \u00b7 eaone \u00b7 $?",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 365057,
+    "label": "Beauty & Personal Care > Hair Care > Hair Coloring Products > Coloring & Highlighting Tools > Caps, Foils & Wraps \u00b7 forpro professional collection \u00b7 $110",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 370954,
+    "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hair Brushes \u00b7 frienda \u00b7 $7",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 413345,
+    "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Tools & Accessories > Cuticle Tools > Cuticle Scissors \u00b7 livingo \u00b7 $10",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 496504,
+    "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Shampoos \u00b7 not your mother's \u00b7 $15",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 143949,
+    "label": "Beauty & Personal Care > Fragrance > Women's > Eau de Parfum \u00b7 katy perry \u00b7 $50",
+    "hit": false
+   },
+   {
+    "product_id": 220874,
+    "label": "Beauty & Personal Care > Skin Care > Body > Moisturizers > Creams \u00b7 advanced clinicals \u00b7 $15",
+    "hit": false
+   },
+   {
+    "product_id": 358930,
+    "label": "Beauty & Personal Care > Hair Care > Hair Extensions, Wigs & Accessories > Wig Caps \u00b7 fandamei \u00b7 $6",
+    "hit": false
+   },
+   {
+    "product_id": 440751,
+    "label": "Beauty & Personal Care > Tools & Accessories > Cotton Balls & Swabs > Cotton Swabs \u00b7 amazon basics \u00b7 $3",
+    "hit": false
+   },
+   {
+    "product_id": 478445,
+    "label": "Beauty & Personal Care > Hair Care > Hair Extensions, Wigs & Accessories > Wigs \u00b7 morvally \u00b7 $20",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 79898,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 95397,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 486120,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 927251,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 713086,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 182273,
+    "products": 26,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1148450,
+    "products": 12,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1254120,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 918578,
+    "products": 12,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 257254,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 478956,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Mascara \u00b7 essence cosmetics \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 199357,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hot-Air Brushes \u00b7 revlon \u00b7 $39",
+     "hit": false
+    },
+    {
+     "product_id": 160875,
+     "label": "Cell Phones & Accessories > Accessories > Maintenance, Upkeep & Repairs > Screen Protectors \u00b7 amfilm \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 321530,
+     "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 maybelline new york \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 475206,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Serums \u00b7 truskin naturals \u00b7 $22",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 389728,
+     "label": "Beauty & Personal Care > Hair Care > Hair Accessories > Elastics & Ties \u00b7 kitsch \u00b7 $6",
+     "hit": false
+    },
+    {
+     "product_id": 9137,
+     "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Conditioners \u00b7 ultra sheen \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 9545,
+     "label": "Beauty & Personal Care > Hair Care > Styling Products > Hair Sprays \u00b7 chi \u00b7 $12",
+     "hit": false
+    },
+    {
+     "product_id": 17232,
+     "label": "Beauty & Personal Care > Hair Care > Styling Products > Gels \u00b7 john frieda \u00b7 $9",
+     "hit": false
+    },
+    {
+     "product_id": 19563,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Eyeshadow \u00b7 covergirl \u00b7 $6",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 471883,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Eyeliner \u00b7 maybelline new york \u00b7 $9",
+     "hit": false
+    },
+    {
+     "product_id": 21376,
+     "label": "Beauty & Personal Care > Fragrance > Women's > Eau de Toilette \u00b7 demeter \u00b7 $22",
+     "hit": false
+    },
+    {
+     "product_id": 36097,
+     "label": "Beauty & Personal Care > Skin Care > Sunscreens & Tanning Products > Sunscreens > Body Sunscreens \u00b7 neutrogena \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 51757,
+     "label": "Beauty & Personal Care > Skin Care > Sunscreens & Tanning Products > Sunscreens > Body Sunscreens \u00b7 banana boat \u00b7 $11",
+     "hit": false
+    },
+    {
+     "product_id": 52068,
+     "label": "Beauty & Personal Care > Hair Care > Styling Products > Hair Sprays \u00b7 suave \u00b7 $3",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 332909,
+     "label": "Beauty & Personal Care > Tools & Accessories > Bags & Cases > Cosmetic Bags \u00b7 conair \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 460151,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lip Glosses \u00b7 nyx professional makeup \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 437394,
+     "label": "Beauty & Personal Care > Shave & Hair Removal > Women's > Tweezers \u00b7 tweezer guru \u00b7 $16",
+     "hit": false
+    },
+    {
+     "product_id": 488490,
+     "label": "Beauty & Personal Care > Tools & Accessories > Makeup Brushes & Tools > Face > Blenders & Sponges \u00b7 beakey \u00b7 $9",
+     "hit": false
+    },
+    {
+     "product_id": 466778,
+     "label": "Beauty & Personal Care > Hair Care > Hair Accessories > Elastics & Ties \u00b7 conair \u00b7 $7",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 460151,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lip Glosses \u00b7 nyx professional makeup \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 332909,
+     "label": "Beauty & Personal Care > Tools & Accessories > Bags & Cases > Cosmetic Bags \u00b7 conair \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 271904,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hair Dryers & Accessories > Hair Dryers \u00b7 revlon \u00b7 $14",
+     "hit": false
+    },
+    {
+     "product_id": 437394,
+     "label": "Beauty & Personal Care > Shave & Hair Removal > Women's > Tweezers \u00b7 tweezer guru \u00b7 $16",
+     "hit": false
+    },
+    {
+     "product_id": 488490,
+     "label": "Beauty & Personal Care > Tools & Accessories > Makeup Brushes & Tools > Face > Blenders & Sponges \u00b7 beakey \u00b7 $9",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=1": [
+    {
+     "product_id": 141199,
+     "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Shampoos \u00b7 fanola \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 332909,
+     "label": "Beauty & Personal Care > Tools & Accessories > Bags & Cases > Cosmetic Bags \u00b7 conair \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 460151,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lip Glosses \u00b7 nyx professional makeup \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 488490,
+     "label": "Beauty & Personal Care > Tools & Accessories > Makeup Brushes & Tools > Face > Blenders & Sponges \u00b7 beakey \u00b7 $9",
+     "hit": false
+    },
+    {
+     "product_id": 119269,
+     "label": "Beauty & Personal Care > Personal Care > Deodorants & Antiperspirants > Antiperspirant Deodorant \u00b7 mitchum \u00b7 $21",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "intent",
+  "target_name": "carted/bought products hidden",
+  "shopper_id": 995916,
+  "history": [
+   {
+    "product_id": 125733,
+    "label": "Beauty & Personal Care > Hair Care > Styling Products > Styling Treatments \u00b7 hsi professional \u00b7 $16",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 134415,
+    "label": "Beauty & Personal Care > Skin Care > Face > Creams & Moisturizers > Face Moisturizers \u00b7 la fresh \u00b7 $?",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 141199,
+    "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Shampoos \u00b7 fanola \u00b7 $15",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 283469,
+    "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Tools > Stampers & Scrapers \u00b7 ejiubas \u00b7 $9",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 361501,
+    "label": "Beauty & Personal Care > Hair Care > Hair Masks \u00b7 hi-pro-pac \u00b7 $12",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 369227,
+    "label": "Beauty & Personal Care > Hair Care > Hair Cutting Tools > Shears \u00b7 equinox international \u00b7 $13",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 401485,
+    "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Tools > Templates \u00b7 born pretty \u00b7 $23",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 47986,
+    "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Nail Polish \u00b7 konad nail art \u00b7 $8",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 290464,
+    "label": "Beauty & Personal Care > Skin Care > Body > Moisturizers > Lotions \u00b7 amlactin \u00b7 $?",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 199488,
+    "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Nail Polish \u00b7 bio seaweed \u00b7 $25",
+    "hit": false,
+    "action": "rated 3\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 404900,
+    "label": "Beauty & Personal Care > Hair Care > Styling Products > Gels \u00b7 funan \u00b7 $6",
+    "hit": false,
+    "action": "rated 3\u2605",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 166176,
+    "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Nail Art Accessories > Cuticle Protectors \u00b7 pueen \u00b7 $7",
+    "hit": false
+   },
+   {
+    "product_id": 325513,
+    "label": "Beauty & Personal Care > Makeup > Lips > Lip Stains \u00b7 rimmel \u00b7 $7",
+    "hit": false
+   },
+   {
+    "product_id": 365835,
+    "label": "Beauty & Personal Care > Hair Care > Hair Accessories > Clips & Barrettes > Clips \u00b7 deeka \u00b7 $10",
+    "hit": false
+   },
+   {
+    "product_id": 420003,
+    "label": "Beauty & Personal Care > Tools & Accessories > Bags & Cases > Train Cases \u00b7 rownyeon \u00b7 $40",
+    "hit": false
+   },
+   {
+    "product_id": 465059,
+    "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Base & Top Coats > Top Coat \u00b7 pretty diva \u00b7 $9",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 1120164,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 759195,
+    "products": 15,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1264650,
+    "products": 14,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 551963,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1362596,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1331806,
+    "products": 12,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 844912,
+    "products": 14,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 84586,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 713301,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1367089,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 478956,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Mascara \u00b7 essence cosmetics \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 199357,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hot-Air Brushes \u00b7 revlon \u00b7 $39",
+     "hit": false
+    },
+    {
+     "product_id": 160875,
+     "label": "Cell Phones & Accessories > Accessories > Maintenance, Upkeep & Repairs > Screen Protectors \u00b7 amfilm \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 321530,
+     "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 maybelline new york \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 475206,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Serums \u00b7 truskin naturals \u00b7 $22",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 34609,
+     "label": "Beauty & Personal Care > Shave & Hair Removal > Men's > Eyebrow Trimmers \u00b7 diane \u00b7 $4",
+     "hit": false
+    },
+    {
+     "product_id": 37050,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Tools > Stampers & Scrapers \u00b7 konad nail art \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 56832,
+     "label": "Beauty & Personal Care > Skin Care > Body > Moisturizers > Oils \u00b7 pre de provence \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 60152,
+     "label": "Beauty & Personal Care > Hair Care \u00b7 senscience \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 67865,
+     "label": "Beauty & Personal Care > Makeup > Face > Foundation \u00b7 belloccio \u00b7 $30",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 15357,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Facial Peels \u00b7 fiery youth \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 19240,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Nail Polish \u00b7 konad nail art \u00b7 $8",
+     "hit": false
+    },
+    {
+     "product_id": 19241,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Nail Art & Polish > Nail Art Accessories \u00b7 konad \u00b7 $12",
+     "hit": false
+    },
+    {
+     "product_id": 22845,
+     "label": "Beauty & Personal Care > Shave & Hair Removal > Women's > Electric Shavers > Foil Shavers \u00b7 panasonic \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 23206,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hair Brushes \u00b7 denman \u00b7 $30",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 460151,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lip Glosses \u00b7 nyx professional makeup \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 113903,
+     "label": "Beauty & Personal Care > Hair Care > Hair Masks \u00b7 arvazallia \u00b7 $13",
+     "hit": false
+    },
+    {
+     "product_id": 488490,
+     "label": "Beauty & Personal Care > Tools & Accessories > Makeup Brushes & Tools > Face > Blenders & Sponges \u00b7 beakey \u00b7 $9",
+     "hit": false
+    },
+    {
+     "product_id": 493376,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Tools & Accessories > Foot Files \u00b7 microplane \u00b7 $14",
+     "hit": false
+    },
+    {
+     "product_id": 441423,
+     "label": "Beauty & Personal Care > Tools & Accessories > Makeup Brushes & Tools > Face > Blenders & Sponges \u00b7 aesthetica \u00b7 $7",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 460151,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lip Glosses \u00b7 nyx professional makeup \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 491177,
+     "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Shampoos \u00b7 bold uniq \u00b7 $23",
+     "hit": false
+    },
+    {
+     "product_id": 113903,
+     "label": "Beauty & Personal Care > Hair Care > Hair Masks \u00b7 arvazallia \u00b7 $13",
+     "hit": false
+    },
+    {
+     "product_id": 488490,
+     "label": "Beauty & Personal Care > Tools & Accessories > Makeup Brushes & Tools > Face > Blenders & Sponges \u00b7 beakey \u00b7 $9",
+     "hit": false
+    },
+    {
+     "product_id": 493376,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Tools & Accessories > Foot Files \u00b7 microplane \u00b7 $14",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=1": [
+    {
+     "product_id": 113903,
+     "label": "Beauty & Personal Care > Hair Care > Hair Masks \u00b7 arvazallia \u00b7 $13",
+     "hit": false
+    },
+    {
+     "product_id": 491177,
+     "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Shampoos \u00b7 bold uniq \u00b7 $23",
+     "hit": false
+    },
+    {
+     "product_id": 460151,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lip Glosses \u00b7 nyx professional makeup \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 488490,
+     "label": "Beauty & Personal Care > Tools & Accessories > Makeup Brushes & Tools > Face > Blenders & Sponges \u00b7 beakey \u00b7 $9",
+     "hit": false
+    },
+    {
+     "product_id": 493376,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Tools & Accessories > Foot Files \u00b7 microplane \u00b7 $14",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "intent",
+  "target_name": "carted/bought products hidden",
+  "shopper_id": 486467,
+  "history": [
+   {
+    "product_id": 31945,
+    "label": "Sports & Outdoors > Sports & Outdoor Recreation Accessories > Sports Water Bottles \u00b7 nalgene \u00b7 $16",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 111294,
+    "label": "Sports & Outdoors > Sports > Skates, Skateboards & Scooters > Protective Gear \u00b7 fantasycart \u00b7 $10",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 114851,
+    "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Irons > Wavers \u00b7 bed head \u00b7 $30",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 237633,
+    "label": "Cell Phones & Accessories > Accessories > Smartwatch Accessories > Smartwatch Cases \u00b7 ouluoqi \u00b7 $?",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 257440,
+    "label": "Beauty & Personal Care > Hair Care > Styling Products > Foams \u00b7 bumble and bumble \u00b7 $30",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 274497,
+    "label": "Sports & Outdoors > Fan Shop > Clothing > T-Shirts \u00b7 ots \u00b7 $?",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 288871,
+    "label": "Sports & Outdoors > Sports > Winter Sports > Snowboarding > Board Bags \u00b7 high sierra \u00b7 $33",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 369440,
+    "label": "Beauty & Personal Care > Salon & Spa > Hair Care > Styling Products > Gels \u00b7 no brand \u00b7 $32",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 261351,
+    "label": "Cell Phones & Accessories > Accessories > Smartwatch Accessories > Smartwatch Screen Protectors \u00b7 lk \u00b7 $?",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 388154,
+    "label": "Cell Phones & Accessories > Accessories > Smartwatch Accessories > Smartwatch Bands \u00b7 snblk \u00b7 $16",
+    "hit": false,
+    "action": "rated 3\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 406827,
+    "label": "Cell Phones & Accessories > Cases, Holsters & Sleeves > Flip Cases \u00b7 varikke \u00b7 $25",
+    "hit": false,
+    "action": "rated 3\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 259021,
+    "label": "Sports & Outdoors > Sports > Team Sports > Other Team Sports > Cheerleading > Poms \u00b7 forum novelties \u00b7 $?",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 361026,
+    "label": "Beauty & Personal Care > Salon & Spa > Hair Care > Styling Products \u00b7 no brand \u00b7 $31",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 378291,
+    "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Drying Hoods \u00b7 mifine \u00b7 $11",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 476317,
+    "label": "Sports & Outdoors > Sports & Outdoor Recreation Accessories > Sports Water Bottle Accessories \u00b7 dbiw \u00b7 $10",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 50794,
+    "label": "Beauty & Personal Care > Skin Care > Sunscreens & Tanning Products > Self-Tanners > Body Self-Tanners \u00b7 norvell \u00b7 $?",
+    "hit": false
+   },
+   {
+    "product_id": 120435,
+    "label": "Sports & Outdoors > Sports & Outdoor Recreation Accessories > Sports Water Bottles \u00b7 just my style \u00b7 $8",
+    "hit": false
+   },
+   {
+    "product_id": 279539,
+    "label": "Cell Phones & Accessories > Accessories > Smartwatch Accessories > Smartwatch Bands \u00b7 viqiv \u00b7 $20",
+    "hit": false
+   },
+   {
+    "product_id": 478956,
+    "label": "Beauty & Personal Care > Makeup > Eyes > Mascara \u00b7 essence cosmetics \u00b7 $5",
+    "hit": false
+   },
+   {
+    "product_id": 497189,
+    "label": "Beauty & Personal Care > Salon & Spa > Foot, Hand & Nail Care > Nail Art & Polish \u00b7 opi \u00b7 $11",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 962662,
+    "products": 12,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 505259,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 776143,
+    "products": 14,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 36625,
+    "products": 21,
+    "shared_with_shopper": 1,
+    "has_hidden": [
+     {
+      "product_id": 478956,
+      "label": "Beauty & Personal Care > Makeup > Eyes > Mascara \u00b7 essence cosmetics \u00b7 $5",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 967946,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1228826,
+    "products": 16,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 765424,
+    "products": 12,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 93849,
+    "products": 29,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1173569,
+    "products": 16,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 952251,
+    "products": 20,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 478956,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Mascara \u00b7 essence cosmetics \u00b7 $5",
+     "hit": true
+    },
+    {
+     "product_id": 199357,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hot-Air Brushes \u00b7 revlon \u00b7 $39",
+     "hit": false
+    },
+    {
+     "product_id": 160875,
+     "label": "Cell Phones & Accessories > Accessories > Maintenance, Upkeep & Repairs > Screen Protectors \u00b7 amfilm \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 321530,
+     "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 maybelline new york \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 475206,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Serums \u00b7 truskin naturals \u00b7 $22",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 191978,
+     "label": "Cell Phones & Accessories > Accessories > Maintenance, Upkeep & Repairs > Screen Protectors \u00b7 iqshield \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 194748,
+     "label": "Cell Phones & Accessories > Accessories > Maintenance, Upkeep & Repairs > Screen Protectors \u00b7 omoton \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 146,
+     "label": "Sports & Outdoors > Hunting & Fishing > Tactical & Personal Defense \u00b7 no brand \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 6515,
+     "label": "Sports & Outdoors > Outdoor Recreation > Paintball > Tanks, Regulators & Parts > Tanks \u00b7 tippmann \u00b7 $29",
+     "hit": false
+    },
+    {
+     "product_id": 8050,
+     "label": "Sports & Outdoors > Hunting & Fishing > Hunting > Knives & Tools > Hunting Knife Sharpeners \u00b7 lansky \u00b7 $50",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 10359,
+     "label": "Beauty & Personal Care > Hair Care > Styling Products > Detanglers \u00b7 joico \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 12105,
+     "label": "Sports & Outdoors > Sports > Cycling > Bike Tools & Maintenance > Shop Tools \u00b7 pedro's \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 22379,
+     "label": "Sports & Outdoors > Sports & Outdoor Recreation Accessories \u00b7 klean kanteen \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 22829,
+     "label": "Sports & Outdoors > Sports > Cycling > Accessories > Bike Pumps > Frame-Mounted Pumps \u00b7 park tool \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 40771,
+     "label": "Beauty & Personal Care > Hair Care > Hair Accessories > Hair Pins \u00b7 france luxe \u00b7 $?",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 216416,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Portable Power Banks \u00b7 anker \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 65806,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Portable Power Banks \u00b7 anker \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 175516,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Portable Power Banks \u00b7 anker \u00b7 $26",
+     "hit": false
+    },
+    {
+     "product_id": 356102,
+     "label": "Sports & Outdoors > Sports & Outdoor Recreation Accessories > Sports Water Bottles \u00b7 nalgene \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 342028,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Portable Power Banks \u00b7 anker \u00b7 $30",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 332405,
+     "label": "Sports & Outdoors > Sports & Outdoor Recreation Accessories > Sports Water Bottles \u00b7 yeti \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 444378,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Wireless Chargers \u00b7 tozo \u00b7 $14",
+     "hit": false
+    },
+    {
+     "product_id": 216416,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Portable Power Banks \u00b7 anker \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 65806,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Portable Power Banks \u00b7 anker \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 175516,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Portable Power Banks \u00b7 anker \u00b7 $26",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=1": [
+    {
+     "product_id": 43501,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Irons > Wavers \u00b7 bed head \u00b7 $25",
+     "hit": false
+    },
+    {
+     "product_id": 439962,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Irons > Wavers \u00b7 bed head \u00b7 $33",
+     "hit": false
+    },
+    {
+     "product_id": 163568,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Wall Chargers \u00b7 samsung \u00b7 $9",
+     "hit": false
+    },
+    {
+     "product_id": 216416,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Portable Power Banks \u00b7 anker \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 65806,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Portable Power Banks \u00b7 anker \u00b7 $?",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "light",
+  "target_name": "light shopper (3-9 products), 1 hidden",
+  "shopper_id": 346682,
+  "history": [
+   {
+    "product_id": 34360,
+    "label": "Sports & Outdoors > Hunting & Fishing > Shooting > Gun Accessories, Maintenance & Storage > Gun Parts & Accessories > Gun Stock Accessories \u00b7 ek usa \u00b7 $?",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 72275,
+    "label": "Sports & Outdoors > Hunting & Fishing > Fishing > Fly Fishing > Accessories > Fly Tying Equipment \u00b7 stonfo \u00b7 $25",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 141464,
+    "label": "Sports & Outdoors > Hunting & Fishing > Fishing > Accessories > Fishing Boot & Wader Bags \u00b7 chota outdoor gear \u00b7 $73",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 324242,
+    "label": "Sports & Outdoors > Hunting & Fishing > Fishing > Accessories > Fishing Gloves \u00b7 glacier glove \u00b7 $22",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 224229,
+    "label": "Sports & Outdoors > Sports Medicine > Padding Supplies \u00b7 bodyprox \u00b7 $16",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 848034,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1366860,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 809995,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1083611,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 316103,
+    "products": 12,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1210021,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 602168,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 86707,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1054622,
+    "products": 12,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1317864,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 478956,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Mascara \u00b7 essence cosmetics \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 199357,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hot-Air Brushes \u00b7 revlon \u00b7 $39",
+     "hit": false
+    },
+    {
+     "product_id": 160875,
+     "label": "Cell Phones & Accessories > Accessories > Maintenance, Upkeep & Repairs > Screen Protectors \u00b7 amfilm \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 321530,
+     "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 maybelline new york \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 475206,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Serums \u00b7 truskin naturals \u00b7 $22",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 343904,
+     "label": "Sports & Outdoors > Hunting & Fishing > Fishing > Terminal Tackle & Accessories > Hooks \u00b7 umpqua \u00b7 $8",
+     "hit": false
+    },
+    {
+     "product_id": 3459,
+     "label": "Sports & Outdoors > Exercise & Fitness > Exercise Machine Parts & Accessories > Exercise Machine Attachments \u00b7 champion \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 7710,
+     "label": "Sports & Outdoors > Sports & Outdoor Recreation Accessories > Sports Water Bottles \u00b7 polar bottle \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 9357,
+     "label": "Beauty & Personal Care > Shave & Hair Removal > Men's > Nose & Ear Hair Trimmers \u00b7 groom mate \u00b7 $29",
+     "hit": false
+    },
+    {
+     "product_id": 18209,
+     "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Knives & Tools > Axes & Hatchets \u00b7 gransfors bruk \u00b7 $?",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 440605,
+     "label": "Sports & Outdoors > Hunting & Fishing > Fishing > Terminal Tackle & Accessories > Tackle Storage Trays \u00b7 plano \u00b7 $29",
+     "hit": false
+    },
+    {
+     "product_id": 3039,
+     "label": "Sports & Outdoors > Sports > Water Sports > Swimming > Training Equipment > Training Fins \u00b7 classic accessories \u00b7 $45",
+     "hit": false
+    },
+    {
+     "product_id": 7458,
+     "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Camp Kitchen > Stoves & Grills > Camping Stoves \u00b7 msr \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 13700,
+     "label": "Sports & Outdoors > Hunting & Fishing > Fishing > Terminal Tackle & Accessories > Swivels & Snaps \u00b7 texas tackle \u00b7 $19",
+     "hit": false
+    },
+    {
+     "product_id": 18318,
+     "label": "Sports & Outdoors > Hunting & Fishing > Fishing > Terminal Tackle & Accessories > Tackle Boxes \u00b7 plano \u00b7 $13",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 270025,
+     "label": "Sports & Outdoors > Hunting & Fishing > Fishing > Accessories > Fishing Gloves \u00b7 kastking \u00b7 $20",
+     "hit": false
+    },
+    {
+     "product_id": 305619,
+     "label": "Sports & Outdoors > Hunting & Fishing > Fishing > Accessories > Fishing Gloves \u00b7 glacier glove \u00b7 $20",
+     "hit": false
+    },
+    {
+     "product_id": 458677,
+     "label": "Sports & Outdoors > Hunting & Fishing > Tactical & Personal Defense > Paracord \u00b7 tough-grid \u00b7 $12",
+     "hit": false
+    },
+    {
+     "product_id": 260467,
+     "label": "Sports & Outdoors > Hunting & Fishing > Tactical & Personal Defense > Paracord \u00b7 paracord planet \u00b7 $14",
+     "hit": false
+    },
+    {
+     "product_id": 484664,
+     "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Safety & Survival > Emergency Fire Starters \u00b7 se \u00b7 $8",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=0.3": [
+    {
+     "product_id": 305619,
+     "label": "Sports & Outdoors > Hunting & Fishing > Fishing > Accessories > Fishing Gloves \u00b7 glacier glove \u00b7 $20",
+     "hit": false
+    },
+    {
+     "product_id": 94552,
+     "label": "Sports & Outdoors > Hunting & Fishing > Fishing > Fishing Line > Braided Line \u00b7 kastking \u00b7 $20",
+     "hit": false
+    },
+    {
+     "product_id": 260091,
+     "label": "Sports & Outdoors > Hunting & Fishing > Tactical & Personal Defense > Paracord \u00b7 paracord planet \u00b7 $60",
+     "hit": false
+    },
+    {
+     "product_id": 228966,
+     "label": "Sports & Outdoors > Hunting & Fishing > Fishing > Fly Fishing > Accessories > Fly Fishing Leaders & Tippets \u00b7 bozeman flyworks \u00b7 $10",
+     "hit": false
+    },
+    {
+     "product_id": 7458,
+     "label": "Sports & Outdoors > Outdoor Recreation > Camping & Hiking > Camp Kitchen > Stoves & Grills > Camping Stoves \u00b7 msr \u00b7 $?",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=0.3": [
+    {
+     "product_id": 72928,
+     "label": "Sports & Outdoors > Hunting & Fishing > Fishing > Accessories > Fishing Gloves \u00b7 glacier glove \u00b7 $22",
+     "hit": false
+    },
+    {
+     "product_id": 458677,
+     "label": "Sports & Outdoors > Hunting & Fishing > Tactical & Personal Defense > Paracord \u00b7 tough-grid \u00b7 $12",
+     "hit": false
+    },
+    {
+     "product_id": 94552,
+     "label": "Sports & Outdoors > Hunting & Fishing > Fishing > Fishing Line > Braided Line \u00b7 kastking \u00b7 $20",
+     "hit": false
+    },
+    {
+     "product_id": 413806,
+     "label": "Sports & Outdoors > Hunting & Fishing > Fishing > Fishing Line > Fluorocarbon Line \u00b7 seaguar \u00b7 $12",
+     "hit": false
+    },
+    {
+     "product_id": 223730,
+     "label": "Sports & Outdoors > Hunting & Fishing > Fishing > Tools > Nets & Accessories > Nets \u00b7 plusinno \u00b7 $17",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "light",
+  "target_name": "light shopper (3-9 products), 1 hidden",
+  "shopper_id": 425617,
+  "history": [
+   {
+    "product_id": 23590,
+    "label": "Beauty & Personal Care > Skin Care > Body > Moisturizers > Body Butters \u00b7 nubian heritage \u00b7 $?",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 58312,
+    "label": "Beauty & Personal Care > Makeup > Eyes > Mascara \u00b7 covergirl \u00b7 $?",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 70366,
+    "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Foot & Hand Care > Foot Creams & Lotions \u00b7 alpha hydrox \u00b7 $?",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 114380,
+    "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Serums \u00b7 hada labo \u00b7 $?",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 197261,
+    "label": "Beauty & Personal Care > Tools & Accessories > Refillable Containers \u00b7 sally's organics \u00b7 $25",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 497590,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 514450,
+    "products": 17,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 446124,
+    "products": 16,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1323499,
+    "products": 18,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 493771,
+    "products": 12,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 162875,
+    "products": 18,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 214824,
+    "products": 17,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 754863,
+    "products": 17,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1082886,
+    "products": 21,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 478956,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Mascara \u00b7 essence cosmetics \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 199357,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hot-Air Brushes \u00b7 revlon \u00b7 $39",
+     "hit": false
+    },
+    {
+     "product_id": 160875,
+     "label": "Cell Phones & Accessories > Accessories > Maintenance, Upkeep & Repairs > Screen Protectors \u00b7 amfilm \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 321530,
+     "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 maybelline new york \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 475206,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Serums \u00b7 truskin naturals \u00b7 $22",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 2165,
+     "label": "Beauty & Personal Care > Shave & Hair Removal > Women's > Epilators, Groomers & Trimmers > Epilators \u00b7 braun \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 4053,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Serums \u00b7 reviva labs \u00b7 $19",
+     "hit": false
+    },
+    {
+     "product_id": 9562,
+     "label": "Beauty & Personal Care > Men's Grooming > Shaving & Hair Removal > Shaving Accessories > Tweezers \u00b7 tweezerman \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 13294,
+     "label": "Beauty & Personal Care > Skin Care > Body > Moisturizers > Lotions \u00b7 nubian heritage \u00b7 $12",
+     "hit": false
+    },
+    {
+     "product_id": 16562,
+     "label": "Sports & Outdoors > Exercise & Fitness > Yoga \u00b7 balanced body \u00b7 $?",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 90234,
+     "label": "Beauty & Personal Care > Skin Care > Eyes > Serums \u00b7 vichy \u00b7 $35",
+     "hit": false
+    },
+    {
+     "product_id": 1452,
+     "label": "Beauty & Personal Care > Skin Care > Face > Polishes & Scrubs \u00b7 alpha hydrox \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 4395,
+     "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Conditioners \u00b7 mill creek \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 5359,
+     "label": "Beauty & Personal Care > Skin Care > Face > Creams & Moisturizers > Face Moisturizers \u00b7 glycolix elite \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 6454,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Facial Peels \u00b7 glycolix \u00b7 $34",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 361381,
+     "label": "Beauty & Personal Care > Makeup > Lips > Lip Glosses \u00b7 covergirl \u00b7 $11",
+     "hit": false
+    },
+    {
+     "product_id": 475206,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Serums \u00b7 truskin naturals \u00b7 $22",
+     "hit": false
+    },
+    {
+     "product_id": 479757,
+     "label": "Beauty & Personal Care > Skin Care > Face > Toners & Astringents \u00b7 thayers \u00b7 $11",
+     "hit": false
+    },
+    {
+     "product_id": 469284,
+     "label": "Beauty & Personal Care > Skin Care > Face > Toners & Astringents \u00b7 thayers \u00b7 $11",
+     "hit": false
+    },
+    {
+     "product_id": 317933,
+     "label": "Beauty & Personal Care > Makeup > Face > Blush \u00b7 covergirl \u00b7 $5",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=0.3": [
+    {
+     "product_id": 90234,
+     "label": "Beauty & Personal Care > Skin Care > Eyes > Serums \u00b7 vichy \u00b7 $35",
+     "hit": false
+    },
+    {
+     "product_id": 397551,
+     "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 covergirl \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 445469,
+     "label": "Beauty & Personal Care > Skin Care > Face > Cleansers > Gels \u00b7 dhc \u00b7 $23",
+     "hit": false
+    },
+    {
+     "product_id": 280846,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Facial Peels \u00b7 qrxlabs \u00b7 $25",
+     "hit": false
+    },
+    {
+     "product_id": 465106,
+     "label": "Beauty & Personal Care > Skin Care > Face > Creams & Moisturizers > Face Moisturizers \u00b7 timeless skin care \u00b7 $25",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=0.3": [
+    {
+     "product_id": 402223,
+     "label": "Beauty & Personal Care > Skin Care > Face > Creams & Moisturizers > Face Moisturizers \u00b7 hada labo \u00b7 $14",
+     "hit": false
+    },
+    {
+     "product_id": 108784,
+     "label": "Beauty & Personal Care > Hair Care > Hair Treatment Oils \u00b7 leven rose \u00b7 $10",
+     "hit": false
+    },
+    {
+     "product_id": 220874,
+     "label": "Beauty & Personal Care > Skin Care > Body > Moisturizers > Creams \u00b7 advanced clinicals \u00b7 $15",
+     "hit": false
+    },
+    {
+     "product_id": 95687,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Mascara \u00b7 covergirl \u00b7 $19",
+     "hit": false
+    },
+    {
+     "product_id": 491702,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Serums \u00b7 truskin naturals \u00b7 $16",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "light",
+  "target_name": "light shopper (3-9 products), 1 hidden",
+  "shopper_id": 1173339,
+  "history": [
+   {
+    "product_id": 167572,
+    "label": "Cell Phones & Accessories > Accessories > Cables & Adapters \u00b7 anker \u00b7 $?",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 222263,
+    "label": "Cell Phones & Accessories \u00b7 ixcc \u00b7 $?",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 223452,
+    "label": "Cell Phones & Accessories > Accessories > Cables & Adapters \u00b7 smallelectric \u00b7 $?",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 242944,
+    "label": "Cell Phones & Accessories > Accessories > Automobile Accessories > Cradles \u00b7 pipigo \u00b7 $?",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 254404,
+    "label": "Cell Phones & Accessories > Accessories > Cables & Adapters > OTG Adapters \u00b7 chenyang \u00b7 $6",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 262217,
+    "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Wireless Chargers \u00b7 cloudvalley \u00b7 $8",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 348634,
+    "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Charging Stations \u00b7 anker \u00b7 $30",
+    "hit": false,
+    "action": "rated 4\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 210538,
+    "label": "Cell Phones & Accessories > Accessories > Virtual Reality (VR) Headsets \u00b7 vr empire \u00b7 $?",
+    "hit": false,
+    "action": "rated 3\u2605",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 187773,
+    "label": "Cell Phones & Accessories > Accessories > Automobile Accessories > Pads & Mats \u00b7 ipow \u00b7 $13",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 441086,
+    "products": 13,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 689874,
+    "products": 13,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1197718,
+    "products": 12,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 56355,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 416204,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 267843,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 779420,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 654874,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 56948,
+    "products": 18,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 320377,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 478956,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Mascara \u00b7 essence cosmetics \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 199357,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hot-Air Brushes \u00b7 revlon \u00b7 $39",
+     "hit": false
+    },
+    {
+     "product_id": 160875,
+     "label": "Cell Phones & Accessories > Accessories > Maintenance, Upkeep & Repairs > Screen Protectors \u00b7 amfilm \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 321530,
+     "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 maybelline new york \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 475206,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Serums \u00b7 truskin naturals \u00b7 $22",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 127012,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Portable Power Banks \u00b7 gaerurxewn \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 162772,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Portable Power Banks \u00b7 anker \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 216416,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Portable Power Banks \u00b7 anker \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 22243,
+     "label": "Sports & Outdoors > Sports > Cycling > Bike Tools & Maintenance > Multifunction Tools \u00b7 topeak \u00b7 $12",
+     "hit": false
+    },
+    {
+     "product_id": 34721,
+     "label": "Cell Phones & Accessories > Accessories > Automobile Accessories > Cradles \u00b7 arkon \u00b7 $?",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 121016,
+     "label": "Cell Phones & Accessories > Accessories > Cables & Adapters \u00b7 anker \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 69702,
+     "label": "Cell Phones & Accessories > Cases, Holsters & Sleeves > Basic Cases \u00b7 otterbox \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 78416,
+     "label": "Cell Phones & Accessories > Accessories > Stands \u00b7 ids \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 85323,
+     "label": "Cell Phones & Accessories > Accessories > Maintenance, Upkeep & Repairs > Screen Protectors \u00b7 usongs trading \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 85709,
+     "label": "Cell Phones & Accessories > Cases, Holsters & Sleeves > Basic Cases \u00b7 samsung \u00b7 $5",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 185886,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Automobile Chargers \u00b7 anker \u00b7 $14",
+     "hit": false
+    },
+    {
+     "product_id": 121016,
+     "label": "Cell Phones & Accessories > Accessories > Cables & Adapters \u00b7 anker \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 216416,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Portable Power Banks \u00b7 anker \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 174256,
+     "label": "Cell Phones & Accessories > Accessories > Cables & Adapters > OTG Adapters \u00b7 anker \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 65806,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Portable Power Banks \u00b7 anker \u00b7 $?",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=0.3": [
+    {
+     "product_id": 121016,
+     "label": "Cell Phones & Accessories > Accessories > Cables & Adapters \u00b7 anker \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 216416,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Portable Power Banks \u00b7 anker \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 333907,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Wall Chargers \u00b7 anker \u00b7 $13",
+     "hit": false
+    },
+    {
+     "product_id": 160025,
+     "label": "Cell Phones & Accessories > Accessories > Cables & Adapters \u00b7 anker \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 148138,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Charging Stations \u00b7 anker \u00b7 $?",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=0.3": [
+    {
+     "product_id": 293695,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Wireless Chargers \u00b7 yootech \u00b7 $16",
+     "hit": false
+    },
+    {
+     "product_id": 365510,
+     "label": "Cell Phones & Accessories > Accessories > Cables & Adapters > OTG Adapters \u00b7 dsyj \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 480479,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Wireless Chargers \u00b7 anker \u00b7 $17",
+     "hit": false
+    },
+    {
+     "product_id": 153542,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Charging Stations \u00b7 anker \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 216416,
+     "label": "Cell Phones & Accessories > Accessories > Chargers & Power Adapters > Portable Power Banks \u00b7 anker \u00b7 $?",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "light",
+  "target_name": "light shopper (3-9 products), 1 hidden",
+  "shopper_id": 512432,
+  "history": [
+   {
+    "product_id": 197639,
+    "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Shampoo & Conditioner Sets \u00b7 malibu c \u00b7 $38",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 182523,
+    "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Shampoos \u00b7 briogeo \u00b7 $?",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 407028,
+    "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Shampoos \u00b7 ion \u00b7 $22",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 450156,
+    "label": "Beauty & Personal Care > Tools & Accessories > Mirrors > Compact & Travel Mirrors \u00b7 vimdiff \u00b7 $20",
+    "hit": false,
+    "action": "rated 1-2\u2605",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 114062,
+    "label": "Beauty & Personal Care > Skin Care > Body > Cleansers > Hand Wash \u00b7 bath & body works \u00b7 $7",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 1063897,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 243609,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1126756,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 646111,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 44633,
+    "products": 12,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 424255,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 674746,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 585999,
+    "products": 12,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1097190,
+    "products": 10,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1310347,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 478956,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Mascara \u00b7 essence cosmetics \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 199357,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hot-Air Brushes \u00b7 revlon \u00b7 $39",
+     "hit": false
+    },
+    {
+     "product_id": 160875,
+     "label": "Cell Phones & Accessories > Accessories > Maintenance, Upkeep & Repairs > Screen Protectors \u00b7 amfilm \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 321530,
+     "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 maybelline new york \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 475206,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Serums \u00b7 truskin naturals \u00b7 $22",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 2743,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Mascara \u00b7 maybelline \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 14541,
+     "label": "Beauty & Personal Care > Skin Care > Face > Cleansers \u00b7 estee lauder \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 16249,
+     "label": "Beauty & Personal Care > Men's Grooming > Oral Care > Mouthwash & Breath Fresheners \u00b7 therabreath \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 17376,
+     "label": "Beauty & Personal Care > Tools & Accessories > Makeup Brushes & Tools > Eye > False Eyelashes & Adhesives > Eyelash Adhesives \u00b7 ardell \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 32077,
+     "label": "Video Games > PC > Games \u00b7 ncsoft \u00b7 $25",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 443017,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Pore Cleansing Strips \u00b7 mario badescu \u00b7 $12",
+     "hit": false
+    },
+    {
+     "product_id": 19747,
+     "label": "Beauty & Personal Care > Tools & Accessories > Cotton Balls & Swabs > Cotton Swabs \u00b7 q-tips \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 26489,
+     "label": "Beauty & Personal Care > Hair Care > Styling Products > Gels \u00b7 giovanni \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 37231,
+     "label": "Beauty & Personal Care > Skin Care > Body > Cleansers > Soaps \u00b7 plantlife \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 40873,
+     "label": "Beauty & Personal Care > Hair Care > Styling Products > Hair Sprays \u00b7 chi \u00b7 $15",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 23178,
+     "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Shampoo & Conditioner Sets \u00b7 malibu c \u00b7 $38",
+     "hit": false
+    },
+    {
+     "product_id": 317391,
+     "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Shampoo & Conditioner Sets \u00b7 nexxus \u00b7 $41",
+     "hit": false
+    },
+    {
+     "product_id": 403077,
+     "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Shampoo & Conditioner Sets \u00b7 joico \u00b7 $68",
+     "hit": false
+    },
+    {
+     "product_id": 414764,
+     "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Shampoo & Conditioner Sets \u00b7 luxeorganix \u00b7 $36",
+     "hit": false
+    },
+    {
+     "product_id": 99100,
+     "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Shampoo & Conditioner Sets \u00b7 keratin research \u00b7 $60",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=0.3": [
+    {
+     "product_id": 443017,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Pore Cleansing Strips \u00b7 mario badescu \u00b7 $12",
+     "hit": false
+    },
+    {
+     "product_id": 444312,
+     "label": "Beauty & Personal Care > Skin Care > Face > Polishes & Scrubs > Scrubs \u00b7 acure \u00b7 $17",
+     "hit": false
+    },
+    {
+     "product_id": 321530,
+     "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 maybelline new york \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 262000,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Irons > Curling Tongs \u00b7 conair \u00b7 $14",
+     "hit": false
+    },
+    {
+     "product_id": 491920,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hair Brushes \u00b7 wet brush \u00b7 $7",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=0.3": [
+    {
+     "product_id": 23178,
+     "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Shampoo & Conditioner Sets \u00b7 malibu c \u00b7 $38",
+     "hit": false
+    },
+    {
+     "product_id": 484081,
+     "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Shampoos \u00b7 ethique \u00b7 $16",
+     "hit": false
+    },
+    {
+     "product_id": 199357,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hot-Air Brushes \u00b7 revlon \u00b7 $39",
+     "hit": false
+    },
+    {
+     "product_id": 332446,
+     "label": "Beauty & Personal Care > Hair Care > Shampoo & Conditioner > Shampoos \u00b7 l\u2019or\u00e9al paris \u00b7 $16",
+     "hit": false
+    },
+    {
+     "product_id": 455984,
+     "label": "Beauty & Personal Care > Hair Care > Hair Coloring Products > Color Refreshers > Color Conditioners \u00b7 keracolor \u00b7 $22",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "light",
+  "target_name": "light shopper (3-9 products), 1 hidden",
+  "shopper_id": 551699,
+  "history": [
+   {
+    "product_id": 17917,
+    "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hair Combs \u00b7 diane \u00b7 $3",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 31639,
+    "label": "Beauty & Personal Care > Salon & Spa > Hair Care > Tools & Appliances > Hair Brushes \u00b7 bio ionic \u00b7 $?",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 105343,
+    "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Tools & Accessories > Sets & Kits \u00b7 ojia \u00b7 $?",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   },
+   {
+    "product_id": 135075,
+    "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 shany \u00b7 $?",
+    "hit": false,
+    "action": "rated 5\u2605",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 497090,
+    "label": "Beauty & Personal Care > Tools & Accessories > Bags & Cases > Cosmetic Display Cases \u00b7 miserwe \u00b7 $21",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 162860,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1324603,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 699780,
+    "products": 11,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 825908,
+    "products": 13,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 960859,
+    "products": 21,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1113736,
+    "products": 23,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1104826,
+    "products": 18,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 366377,
+    "products": 24,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 928034,
+    "products": 14,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 1036871,
+    "products": 15,
+    "shared_with_shopper": 1,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 478956,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Mascara \u00b7 essence cosmetics \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 199357,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hot-Air Brushes \u00b7 revlon \u00b7 $39",
+     "hit": false
+    },
+    {
+     "product_id": 160875,
+     "label": "Cell Phones & Accessories > Accessories > Maintenance, Upkeep & Repairs > Screen Protectors \u00b7 amfilm \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 321530,
+     "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 maybelline new york \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 475206,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Serums \u00b7 truskin naturals \u00b7 $22",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 22845,
+     "label": "Beauty & Personal Care > Shave & Hair Removal > Women's > Electric Shavers > Foil Shavers \u00b7 panasonic \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 24323,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Facial Peels \u00b7 avon \u00b7 $40",
+     "hit": false
+    },
+    {
+     "product_id": 32373,
+     "label": "Beauty & Personal Care > Hair Care > Hair Accessories > Headbands \u00b7 goody \u00b7 $2",
+     "hit": false
+    },
+    {
+     "product_id": 43160,
+     "label": "Beauty & Personal Care > Foot, Hand & Nail Care > Tools & Accessories > Sets & Kits \u00b7 headblade \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 55982,
+     "label": "Beauty & Personal Care > Skin Care > Face > Treatments & Masks > Serums \u00b7 skinceuticals \u00b7 $?",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 7208,
+     "label": "Beauty & Personal Care > Skin Care > Body > Moisturizers > Lotions \u00b7 fruit of the earth \u00b7 $12",
+     "hit": false
+    },
+    {
+     "product_id": 7482,
+     "label": "Beauty & Personal Care > Hair Care > Hair Coloring Products > Hair Mascaras & Root Touch Ups \u00b7 roux \u00b7 $11",
+     "hit": false
+    },
+    {
+     "product_id": 7526,
+     "label": "Beauty & Personal Care > Hair Care > Styling Products > Gels \u00b7 motions \u00b7 $?",
+     "hit": false
+    },
+    {
+     "product_id": 10120,
+     "label": "Beauty & Personal Care > Skin Care > Face > Cleansers > Cloths & Towelettes \u00b7 wonder \u00b7 $9",
+     "hit": false
+    },
+    {
+     "product_id": 16830,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hair Combs \u00b7 annie \u00b7 $5",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 137093,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hair Combs \u00b7 diane \u00b7 $4",
+     "hit": false
+    },
+    {
+     "product_id": 130720,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hair Combs \u00b7 diane \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 494215,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hair Combs \u00b7 goody \u00b7 $6",
+     "hit": false
+    },
+    {
+     "product_id": 409835,
+     "label": "Beauty & Personal Care > Tools & Accessories > Cotton Balls & Swabs > Cotton Pads & Rounds \u00b7 diane \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 366848,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hair Combs \u00b7 leinuosen \u00b7 $5",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=0.3": [
+    {
+     "product_id": 352748,
+     "label": "Beauty & Personal Care > Hair Care > Hair Accessories > Clips & Barrettes > Clips \u00b7 diane \u00b7 $5",
+     "hit": false
+    },
+    {
+     "product_id": 494292,
+     "label": "Beauty & Personal Care > Skin Care > Body > Body Scrubs \u00b7 tree hut \u00b7 $8",
+     "hit": false
+    },
+    {
+     "product_id": 495381,
+     "label": "Beauty & Personal Care > Hair Care > Hair Treatment Oils \u00b7 no brand \u00b7 $48",
+     "hit": false
+    },
+    {
+     "product_id": 56782,
+     "label": "Beauty & Personal Care > Tools & Accessories > Makeup Brushes & Tools > Brush Sets \u00b7 real techniques \u00b7 $29",
+     "hit": false
+    },
+    {
+     "product_id": 16830,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hair Combs \u00b7 annie \u00b7 $5",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=0.3": [
+    {
+     "product_id": 110730,
+     "label": "Beauty & Personal Care > Tools & Accessories > Makeup Brushes & Tools > Brush Sets \u00b7 shany \u00b7 $38",
+     "hit": false
+    },
+    {
+     "product_id": 397551,
+     "label": "Beauty & Personal Care > Makeup > Face > Concealers & Neutralizers \u00b7 covergirl \u00b7 $7",
+     "hit": false
+    },
+    {
+     "product_id": 481459,
+     "label": "Beauty & Personal Care > Hair Care > Styling Tools & Appliances > Hair Combs \u00b7 hyoujin \u00b7 $6",
+     "hit": false
+    },
+    {
+     "product_id": 392797,
+     "label": "Beauty & Personal Care > Makeup > Eyes > Eyebrow Color \u00b7 imethod \u00b7 $14",
+     "hit": false
+    },
+    {
+     "product_id": 149874,
+     "label": "Beauty & Personal Care > Makeup > Face > Powder \u00b7 e.l.f. \u00b7 $6",
+     "hit": false
+    }
+   ]
+  }
+ }
+]

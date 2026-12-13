@@ -1,0 +1,54 @@
+{
+  "settings": {
+    "data_dir": "data/processed/rees46",
+    "top_products": 1272,
+    "category_prefix": "electronics.smartphone",
+    "min_items": 10,
+    "max_items": 100,
+    "min_carts": 2,
+    "max_views": 20,
+    "sample_users": 4694,
+    "sample_seed": 0
+  },
+  "stats": {
+    "users": 4694,
+    "items": 1001,
+    "avg_actions_per_user": {
+      "VISITED": 17.33,
+      "CART_ADDED": 3.62,
+      "BOUGHT": 1.21
+    },
+    "distinct_items_per_user": {
+      "mean": 11.29,
+      "median": 11.0
+    }
+  },
+  "paper": {
+    "users": 4694,
+    "items": 1041,
+    "avg_actions_per_user": {
+      "VISITED": 16.5,
+      "CART_ADDED": 3.8,
+      "BOUGHT": 1.0
+    }
+  },
+  "missing_attributes": {
+    "products": 1001,
+    "category_ids": 1,
+    "category_codes": 1,
+    "brands": 37,
+    "missing_category_code": 0,
+    "missing_brand": 1,
+    "missing_or_zero_price": 0,
+    "per_category_id": [
+      {
+        "category_id": "2053013555631882655",
+        "products": 1001,
+        "category_code": "electronics.smartphone",
+        "no_code": 0,
+        "no_brand": 1,
+        "no_price": 0
+      }
+    ]
+  }
+}

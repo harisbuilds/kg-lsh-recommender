@@ -1,0 +1,13 @@
+numpy>=1.24
+pandas>=2.0
+pyarrow>=14
+scipy>=1.10
+duckdb>=1.0
+datasketch>=1.5
+neo4j>=5
+requests>=2.31
+psutil>=5.9
+pyspark>=3.5
+starlette>=0.37
+uvicorn>=0.29
+pytest>=7

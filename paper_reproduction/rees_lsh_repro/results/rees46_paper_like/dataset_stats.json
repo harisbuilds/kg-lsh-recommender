@@ -1,0 +1,24 @@
+{
+  "ours": {
+    "users": 4694,
+    "items": 1272,
+    "avg_actions_per_user": {
+      "VISITED": 17.31,
+      "CART_ADDED": 3.57,
+      "BOUGHT": 1.23
+    },
+    "distinct_items_per_user": {
+      "mean": 11.31,
+      "median": 11.0
+    }
+  },
+  "paper": {
+    "users": 4694,
+    "items": 1041,
+    "avg_actions_per_user": {
+      "VISITED": 16.5,
+      "CART_ADDED": 3.8,
+      "BOUGHT": 1.0
+    }
+  }
+}

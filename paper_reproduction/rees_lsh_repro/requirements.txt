@@ -1,0 +1,6 @@
+datasketch>=1.5      # MinHash + LSH Forest (the library the paper used)
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+pyarrow>=14          # optional: parquet files (falls back to .pkl without it)
+pytest>=7            # optional: run the tests

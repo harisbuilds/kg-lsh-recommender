@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KG + LSH Recommender</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo"><i></i><i></i></span>KG + LSH Recommender</div>
+  <nav id="nav">
+    <a href="#how">How it works</a>
+    <a href="#demo">Live demo</a>
+    <a href="#build">Build a shopper</a>
+    <a href="#results">Results</a>
+  </nav>
+  <div id="status" class="status loading"><span class="dot"></span><span class="text">Starting…</span></div>
+</header>
+
+<main>
+  <section id="page-how" class="page">
+    <div class="hero">
+      <p class="eyebrow">E-commerce recommendation · REES46 October 2019</p>
+      <h1>Which product will this shopper want next?</h1>
+      <p class="lead">We combine two signals. <b class="c-lsh">Similar shoppers</b>, found fast with MinHash and
+        Locality-Sensitive Hashing (LSH). And a <b class="c-kg">knowledge graph</b> that knows each product's
+        category, brand, price band and which categories are bought together.</p>
+      <div class="tiles" id="data-tiles"></div>
+    </div>
+
+    <h2 class="section-title">The pipeline</h2>
+    <ol class="pipeline">
+      <li><span class="step-icon">🧾</span><b>1 · Shopper events</b>
+        <p>Every view, add-to-cart and purchase of October. Cleaned with DuckDB.</p><span class="tag">DuckDB</span></li>
+      <li><span class="step-icon">🕸️</span><b>2 · Knowledge graph</b>
+        <p>Products linked to category, brand and price band. Categories bought together get a link.</p><span class="tag">Neo4j</span></li>
+      <li><span class="step-icon">🔢</span><b>3 · MinHash</b>
+        <p>Each shopper's history becomes a short signature of <span data-set="signature">200</span> numbers.</p><span class="tag">Python · Spark</span></li>
+      <li><span class="step-icon">🔎</span><b>4 · LSH search</b>
+        <p>Finds <span data-set="candidates">50</span> look-alike shoppers in milliseconds, without comparing everyone. The best <span data-set="neighbours">10</span> are kept.</p><span class="tag">LSH Forest · Spark</span></li>
+      <li><span class="step-icon">⚖️</span><b>5 · Score</b>
+        <p>Products of the look-alikes get an <b class="c-lsh">LSH score</b>. Products that fit the shopper's profile get a <b class="c-kg">KG score</b>.</p><span class="tag">Python</span></li>
+      <li><span class="step-icon">⭐</span><b>6 · Recommend</b>
+        <p>Final score = LSH + β × KG. The best products the shopper doesn't have yet are shown.</p><span class="tag">Top 5 / 10 / 20</span></li>
+    </ol>
+
+    <div class="two-col">
+      <div class="card">
+        <h3><span class="key key-lsh"></span>Signal 1 · Similar shoppers (MinHash + LSH)</h3>
+        <p>A shopper is a set of tokens such as <code>V:123</code> (viewed product 123), <code>C:</code> (carted) and
+          <code>B:</code> (bought). MinHash turns the set into <span data-set="signature">200</span> numbers. Two
+          shoppers get the same number at a position with a probability equal to how much their sets overlap (the Jaccard
+          similarity).</p>
+        <div id="minhash-example" class="minhash-example"></div>
+        <p>LSH uses this: shoppers whose signatures start the same way land in the same bucket of
+          <span data-set="trees">8</span> prefix trees. A search only looks into a few buckets, never at all shoppers.
+          The products the look-alikes used become recommendations.</p>
+      </div>
+      <div class="card">
+        <h3><span class="key key-kg"></span>Signal 2 · The knowledge graph</h3>
+        <svg class="schema" viewBox="0 0 680 260" role="img" aria-label="Knowledge graph schema">
+          <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa0a6"/></marker></defs>
+          <g class="edges">
+            <path d="M110,130 L188,130" marker-end="url(#arrow)"/>
+            <path d="M300,120 L418,48" marker-end="url(#arrow)"/>
+            <path d="M300,130 L418,130" marker-end="url(#arrow)"/>
+            <path d="M300,140 L418,212" marker-end="url(#arrow)"/>
+            <path d="M540,40 L580,40" class="comp"/>
+          </g>
+          <g class="elabels">
+            <text x="150" y="120">viewed, carted</text><text x="150" y="148">or bought</text>
+            <text x="355" y="84" text-anchor="end" style="text-anchor:end">IN_CATEGORY</text>
+            <text x="360" y="123">HAS_BRAND</text>
+            <text x="352" y="190" style="text-anchor:end">IN_PRICE_BAND</text>
+            <text x="625" y="76" class="comp-label">COMPLEMENTS</text><text x="625" y="90" class="comp-label">(lift ×)</text>
+          </g>
+          <g class="nodes">
+            <rect x="10" y="110" width="100" height="40" rx="20" class="n-shopper"/><text x="60" y="135">Shopper</text>
+            <rect x="190" y="110" width="110" height="40" rx="20" class="n-product"/><text x="245" y="135">Product</text>
+            <rect x="420" y="20" width="120" height="40" rx="20" class="n-cat"/><text x="480" y="45">Category</text>
+            <rect x="580" y="20" width="90" height="40" rx="20" class="n-cat"/><text x="625" y="45">Category</text>
+            <rect x="420" y="110" width="120" height="40" rx="20" class="n-brand"/><text x="480" y="135">Brand</text>
+            <rect x="420" y="200" width="120" height="40" rx="20" class="n-band"/><text x="480" y="225">Price band</text>
+          </g>
+        </svg>
+        <p>For a shopper, the KG scores every product by four facts: is it in a <b>category</b> the shopper uses, in a
+          category <b>bought together</b> with those, from a <b>brand</b> they like, in a <b>price band</b> they buy in.
+          Popular products get a little more weight.</p>
+        <div id="top-links"></div>
+      </div>
+    </div>
+
+    <h2 class="section-title">How we test it</h2>
+    <div class="test-steps">
+      <div class="card"><span class="num">1</span><b>Keep test shoppers apart</b><p>5% of shoppers are not put in the LSH index. They are the test shoppers.</p></div>
+      <div class="card"><span class="num">2</span><b>Hide some of their products</b><p>For each test shopper, some products they used are removed from their history.</p></div>
+      <div class="card"><span class="num">3</span><b>Ask every method</b><p>Each method sees only the rest of the history and recommends products.</p></div>
+      <div class="card"><span class="num">4</span><b>Count the hits</b><p>A hidden product in the top 5 is a hit. Better methods find more hidden products, higher up.</p></div>
+    </div>
+    <div class="card glossary">
+      <div><b>Regular shoppers</b> (paper target)<p id="t-paper">Shoppers with 10-99 products. The 5 products they used most are hidden.</p></div>
+      <div><b>Buyers</b> (intent target)<p id="t-intent">Up to 5 products they carted or bought are hidden.</p></div>
+      <div><b>Light shoppers</b><p id="t-light">Shoppers with only 3-9 products. 1 product is hidden.</p></div>
+      <div><b>AP@5</b><p>Hits in the top 5, with early hits counting more. The paper's main metric.</p></div>
+      <div><b>Recall@k</b><p>Share of the hidden products found in the top k.</p></div>
+      <div><b>NDCG@k</b><p>Like recall, but a hit at rank 1 counts more than a hit at rank k.</p></div>
+    </div>
+  </section>
+
+  <section id="page-demo" class="page">
+    <div class="page-head">
+      <div><h2>Live demo</h2><p>Real test shoppers. Their hidden products were removed before anything ran, so no method can see them.</p></div>
+    </div>
+    <div class="toolbar" id="demo-toolbar">
+      <div class="seg" id="target-seg"></div>
+      <div class="seg" id="filter-seg"></div>
+      <select id="shopper-select" aria-label="Test shopper"></select>
+      <button class="btn primary" id="next-shopper">Next shopper <kbd>N</kbd></button>
+      <label class="beta">β · KG weight <input type="range" id="beta" min="0" max="10" step="0.5"><output id="beta-out"></output></label>
+    </div>
+    <div class="loading-panel" data-loading></div>
+    <div id="demo-story" class="story"></div>
+  </section>
+
+  <section id="page-build" class="page">
+    <div class="page-head">
+      <div><h2>Build a shopper</h2><p>Invent a shopper: search products and say what they did with each one. Recommendations update right away.
+        Add several products, views too: with only one or two, few real shoppers look alike.</p></div>
+    </div>
+    <div class="loading-panel" data-loading></div>
+    <div class="build-grid" id="build-grid">
+      <div class="card">
+        <h3>Find products</h3>
+        <input type="search" id="search" placeholder="Try: samsung smartphone, headphone, refrigerators…" autocomplete="off">
+        <div class="presets" id="presets"></div>
+        <div id="search-results" class="search-results"></div>
+      </div>
+      <div class="card">
+        <h3>Your shopper <span class="muted" id="basket-count"></span></h3>
+        <div id="basket" class="basket"><p class="muted">No products yet. Add some from the left.</p></div>
+        <div class="row-end"><button class="btn" id="clear-basket">Clear</button>
+          <label class="beta">β · KG weight <input type="range" id="beta-build" min="0" max="10" step="0.5"><output id="beta-build-out"></output></label></div>
+      </div>
+    </div>
+    <div id="build-story" class="story"></div>
+  </section>
+
+  <section id="page-results" class="page">
+    <div class="page-head">
+      <div><h2>Results</h2><p>Mean of 5 repetitions with up to 3,000 test shoppers each. All numbers come from <code>results/</code>.</p></div>
+    </div>
+    <div class="toolbar">
+      <div class="seg" id="res-dataset"></div>
+      <div class="seg" id="res-target"></div>
+      <div class="seg" id="res-metric"></div>
+    </div>
+    <div class="tiles" id="res-tiles"></div>
+    <div class="card">
+      <div class="card-head"><h3 id="res-title">Methods</h3><button class="btn small" id="res-table-toggle">Show table</button></div>
+      <div id="res-chart"></div>
+      <div id="res-table" hidden></div>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <h3>Speed of one recommendation</h3>
+        <div class="tiles small" id="speed-tiles"></div>
+        <p class="muted">One laptop (Apple M1, 8 GB), all October shoppers indexed.</p>
+      </div>
+      <div class="card">
+        <div class="card-head"><h3>Spark LSH: time for all shoppers by CPU cores</h3></div>
+        <div id="scaling-chart"></div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Cold start: products no shopper has used yet</h3>
+      <p class="muted">10% of products are made new: no indexed shopper has used them, so LSH can never recommend them.
+        <b>today</b>: a new product gets popularity 0. <b>borrowed</b>: it borrows the typical popularity of products with the
+        same category and brand. <b>1 slot for new</b>: place 10 of the list goes to the new product with the best KG score.
+        Top-10 lists, regular shoppers.</p>
+      <div id="cold-table"></div>
+    </div>
+  </section>
+</main>
+
+<aside id="drawer" class="drawer" aria-hidden="true">
+  <div class="drawer-inner"><button class="close" id="drawer-close" aria-label="Close">×</button><div id="drawer-body"></div></div>
+</aside>
+<div id="tooltip" class="tooltip" role="tooltip"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

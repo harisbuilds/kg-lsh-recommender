@@ -1,0 +1,4945 @@
+[
+ {
+  "target": "paper",
+  "target_name": "5 most-used products hidden",
+  "shopper_id": 523909974,
+  "history": [
+   {
+    "product_id": 27701199,
+    "label": "construction.tools.pump \u00b7 forza \u00b7 $148",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 27700711,
+    "label": "construction.tools.pump \u00b7 magnetta \u00b7 $66",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 27700730,
+    "label": "construction.tools.pump \u00b7 huter \u00b7 $91",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 27700847,
+    "label": "construction.tools.pump \u00b7 hyundai \u00b7 $76",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 27700948,
+    "label": "construction.tools.pump \u00b7 no brand \u00b7 $427",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 55000007,
+    "label": "apparel.costume \u00b7 nike \u00b7 $219",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 55000012,
+    "label": "apparel.costume \u00b7 jordan \u00b7 $190",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 27700704,
+    "label": "construction.tools.pump \u00b7 firman \u00b7 $221",
+    "hit": false
+   },
+   {
+    "product_id": 27701101,
+    "label": "construction.tools.pump \u00b7 senci \u00b7 $354",
+    "hit": false
+   },
+   {
+    "product_id": 27701172,
+    "label": "construction.tools.pump \u00b7 magnetta \u00b7 $115",
+    "hit": false
+   },
+   {
+    "product_id": 27701195,
+    "label": "construction.tools.pump \u00b7 firman \u00b7 $222",
+    "hit": false
+   },
+   {
+    "product_id": 27701197,
+    "label": "construction.tools.pump \u00b7 forza \u00b7 $188",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 532460469,
+    "products": 11,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 547682821,
+    "products": 14,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 544847306,
+    "products": 20,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 564436815,
+    "products": 11,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 563953470,
+    "products": 11,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 560785818,
+    "products": 13,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 542554462,
+    "products": 16,
+    "shared_with_shopper": 2,
+    "has_hidden": [
+     {
+      "product_id": 27701101,
+      "label": "construction.tools.pump \u00b7 senci \u00b7 $354",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 560810421,
+    "products": 12,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 563038376,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 517131210,
+    "products": 20,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 1004856,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+     "hit": false
+    },
+    {
+     "product_id": 1004767,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+     "hit": false
+    },
+    {
+     "product_id": 1005115,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $949",
+     "hit": false
+    },
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    },
+    {
+     "product_id": 4804056,
+     "label": "electronics.audio.headphone \u00b7 apple \u00b7 $161",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 27700850,
+     "label": "construction.tools.pump \u00b7 hyundai \u00b7 $90",
+     "hit": false
+    },
+    {
+     "product_id": 27700123,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $59",
+     "hit": false
+    },
+    {
+     "product_id": 27700710,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $106",
+     "hit": false
+    },
+    {
+     "product_id": 27700699,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $67",
+     "hit": false
+    },
+    {
+     "product_id": 27700695,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $143",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 1004565,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $165",
+     "hit": false
+    },
+    {
+     "product_id": 27700123,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $59",
+     "hit": false
+    },
+    {
+     "product_id": 27700699,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $67",
+     "hit": false
+    },
+    {
+     "product_id": 55000008,
+     "label": "apparel.costume \u00b7 nike \u00b7 $112",
+     "hit": false
+    },
+    {
+     "product_id": 27700846,
+     "label": "construction.tools.pump \u00b7 hyundai \u00b7 $72",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 27700660,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $99",
+     "hit": false
+    },
+    {
+     "product_id": 27700695,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $143",
+     "hit": false
+    },
+    {
+     "product_id": 27700699,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $67",
+     "hit": false
+    },
+    {
+     "product_id": 27700714,
+     "label": "construction.tools.pump \u00b7 magnetta \u00b7 $105",
+     "hit": false
+    },
+    {
+     "product_id": 27700044,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $48",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 27700660,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $99",
+     "hit": false
+    },
+    {
+     "product_id": 27700699,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $67",
+     "hit": false
+    },
+    {
+     "product_id": 27700695,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $143",
+     "hit": false
+    },
+    {
+     "product_id": 27700140,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $34",
+     "hit": false
+    },
+    {
+     "product_id": 27700846,
+     "label": "construction.tools.pump \u00b7 hyundai \u00b7 $72",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=3": [
+    {
+     "product_id": 27700660,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $99",
+     "hit": false
+    },
+    {
+     "product_id": 27700699,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $67",
+     "hit": false
+    },
+    {
+     "product_id": 27700044,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $48",
+     "hit": false
+    },
+    {
+     "product_id": 27700710,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $106",
+     "hit": false
+    },
+    {
+     "product_id": 27700140,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $34",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "paper",
+  "target_name": "5 most-used products hidden",
+  "shopper_id": 521563052,
+  "history": [
+   {
+    "product_id": 1004249,
+    "label": "electronics.smartphone \u00b7 apple \u00b7 $722",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 11100216,
+    "label": "appliances.personal.scales \u00b7 scarlett \u00b7 $13",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 11100287,
+    "label": "appliances.personal.scales \u00b7 elenberg \u00b7 $12",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 11200017,
+    "label": "appliances.personal.scales \u00b7 polaris \u00b7 $21",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 11200234,
+    "label": "appliances.personal.scales \u00b7 bene \u00b7 $11",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 11200331,
+    "label": "appliances.personal.scales \u00b7 scarlett \u00b7 $31",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 11200355,
+    "label": "appliances.personal.scales \u00b7 maxwell \u00b7 $12",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 11200451,
+    "label": "appliances.personal.scales \u00b7 huawei \u00b7 $30",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 3100640,
+    "label": "appliances.kitchen.blender \u00b7 redmond \u00b7 $51",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 4804055,
+    "label": "electronics.audio.headphone \u00b7 apple \u00b7 $189",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 4804056,
+    "label": "electronics.audio.headphone \u00b7 apple \u00b7 $161",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 11100002,
+    "label": "appliances.personal.scales \u00b7 polaris \u00b7 $14",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 11200287,
+    "label": "appliances.personal.scales \u00b7 polaris \u00b7 $20",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 11200308,
+    "label": "appliances.personal.scales \u00b7 polaris \u00b7 $21",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 14700364,
+    "label": "furniture.living_room.cabinet \u00b7 no brand \u00b7 $1032",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 10900306,
+    "label": "appliances.kitchen.mixer \u00b7 elenberg \u00b7 $13",
+    "hit": false
+   },
+   {
+    "product_id": 11200001,
+    "label": "appliances.personal.scales \u00b7 vitek \u00b7 $15",
+    "hit": false
+   },
+   {
+    "product_id": 11200189,
+    "label": "appliances.personal.scales \u00b7 tefal \u00b7 $26",
+    "hit": false
+   },
+   {
+    "product_id": 11200239,
+    "label": "appliances.personal.scales \u00b7 elenberg \u00b7 $8",
+    "hit": false
+   },
+   {
+    "product_id": 11200364,
+    "label": "appliances.personal.scales \u00b7 elenberg \u00b7 $13",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 551142786,
+    "products": 11,
+    "shared_with_shopper": 4,
+    "has_hidden": [
+     {
+      "product_id": 11200189,
+      "label": "appliances.personal.scales \u00b7 tefal \u00b7 $26",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 538461429,
+    "products": 18,
+    "shared_with_shopper": 5,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 558461838,
+    "products": 24,
+    "shared_with_shopper": 5,
+    "has_hidden": [
+     {
+      "product_id": 11200189,
+      "label": "appliances.personal.scales \u00b7 tefal \u00b7 $26",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 517738127,
+    "products": 12,
+    "shared_with_shopper": 4,
+    "has_hidden": [
+     {
+      "product_id": 11200189,
+      "label": "appliances.personal.scales \u00b7 tefal \u00b7 $26",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 547302246,
+    "products": 10,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 528023168,
+    "products": 10,
+    "shared_with_shopper": 4,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 537538171,
+    "products": 27,
+    "shared_with_shopper": 5,
+    "has_hidden": [
+     {
+      "product_id": 11200189,
+      "label": "appliances.personal.scales \u00b7 tefal \u00b7 $26",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 555369521,
+    "products": 12,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 521457138,
+    "products": 13,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 513992135,
+    "products": 10,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 1004856,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+     "hit": false
+    },
+    {
+     "product_id": 1004767,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+     "hit": false
+    },
+    {
+     "product_id": 1005115,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $949",
+     "hit": false
+    },
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    },
+    {
+     "product_id": 1004870,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $275",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 3101064,
+     "label": "appliances.kitchen.blender \u00b7 philips \u00b7 $85",
+     "hit": false
+    },
+    {
+     "product_id": 11200277,
+     "label": "appliances.personal.scales \u00b7 saturn \u00b7 $10",
+     "hit": false
+    },
+    {
+     "product_id": 3100564,
+     "label": "appliances.kitchen.blender \u00b7 philips \u00b7 $62",
+     "hit": false
+    },
+    {
+     "product_id": 11200373,
+     "label": "appliances.personal.scales \u00b7 scarlett \u00b7 $11",
+     "hit": false
+    },
+    {
+     "product_id": 11200098,
+     "label": "appliances.personal.scales \u00b7 polaris \u00b7 $23",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 3101064,
+     "label": "appliances.kitchen.blender \u00b7 philips \u00b7 $85",
+     "hit": false
+    },
+    {
+     "product_id": 1004857,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+     "hit": false
+    },
+    {
+     "product_id": 11200189,
+     "label": "appliances.personal.scales \u00b7 tefal \u00b7 $26",
+     "hit": true
+    },
+    {
+     "product_id": 11200360,
+     "label": "appliances.personal.scales \u00b7 scarlett \u00b7 $12",
+     "hit": false
+    },
+    {
+     "product_id": 3100564,
+     "label": "appliances.kitchen.blender \u00b7 philips \u00b7 $62",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 11200239,
+     "label": "appliances.personal.scales \u00b7 elenberg \u00b7 $8",
+     "hit": true
+    },
+    {
+     "product_id": 11200505,
+     "label": "appliances.personal.scales \u00b7 xiaomi \u00b7 $20",
+     "hit": false
+    },
+    {
+     "product_id": 11200402,
+     "label": "appliances.personal.scales \u00b7 elenberg \u00b7 $10",
+     "hit": false
+    },
+    {
+     "product_id": 11100226,
+     "label": "appliances.personal.scales \u00b7 scarlett \u00b7 $10",
+     "hit": false
+    },
+    {
+     "product_id": 11200364,
+     "label": "appliances.personal.scales \u00b7 elenberg \u00b7 $13",
+     "hit": true
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 11200189,
+     "label": "appliances.personal.scales \u00b7 tefal \u00b7 $26",
+     "hit": true
+    },
+    {
+     "product_id": 11200505,
+     "label": "appliances.personal.scales \u00b7 xiaomi \u00b7 $20",
+     "hit": false
+    },
+    {
+     "product_id": 11200373,
+     "label": "appliances.personal.scales \u00b7 scarlett \u00b7 $11",
+     "hit": false
+    },
+    {
+     "product_id": 11200360,
+     "label": "appliances.personal.scales \u00b7 scarlett \u00b7 $12",
+     "hit": false
+    },
+    {
+     "product_id": 11200402,
+     "label": "appliances.personal.scales \u00b7 elenberg \u00b7 $10",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=3": [
+    {
+     "product_id": 11100226,
+     "label": "appliances.personal.scales \u00b7 scarlett \u00b7 $10",
+     "hit": false
+    },
+    {
+     "product_id": 11200505,
+     "label": "appliances.personal.scales \u00b7 xiaomi \u00b7 $20",
+     "hit": false
+    },
+    {
+     "product_id": 11200239,
+     "label": "appliances.personal.scales \u00b7 elenberg \u00b7 $8",
+     "hit": true
+    },
+    {
+     "product_id": 11200192,
+     "label": "appliances.personal.scales \u00b7 xiaomi \u00b7 $45",
+     "hit": false
+    },
+    {
+     "product_id": 11200402,
+     "label": "appliances.personal.scales \u00b7 elenberg \u00b7 $10",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "paper",
+  "target_name": "5 most-used products hidden",
+  "shopper_id": 555039163,
+  "history": [
+   {
+    "product_id": 1003235,
+    "label": "electronics.smartphone \u00b7 huawei \u00b7 $128",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1003312,
+    "label": "electronics.smartphone \u00b7 apple \u00b7 $718",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1003879,
+    "label": "electronics.smartphone \u00b7 huawei \u00b7 $540",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004496,
+    "label": "electronics.smartphone \u00b7 meizu \u00b7 $69",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004903,
+    "label": "electronics.smartphone \u00b7 huawei \u00b7 $109",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004904,
+    "label": "electronics.smartphone \u00b7 huawei \u00b7 $107",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 1002544,
+    "label": "electronics.smartphone \u00b7 apple \u00b7 $458",
+    "hit": false
+   },
+   {
+    "product_id": 1003195,
+    "label": "electronics.smartphone \u00b7 huawei \u00b7 $124",
+    "hit": false
+   },
+   {
+    "product_id": 1004237,
+    "label": "electronics.smartphone \u00b7 apple \u00b7 $1091",
+    "hit": false
+   },
+   {
+    "product_id": 1004767,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+    "hit": false
+   },
+   {
+    "product_id": 1004856,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 516830947,
+    "products": 13,
+    "shared_with_shopper": 4,
+    "has_hidden": [
+     {
+      "product_id": 1004856,
+      "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 549070804,
+    "products": 10,
+    "shared_with_shopper": 3,
+    "has_hidden": [
+     {
+      "product_id": 1004856,
+      "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 513624695,
+    "products": 11,
+    "shared_with_shopper": 3,
+    "has_hidden": [
+     {
+      "product_id": 1004767,
+      "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 544370006,
+    "products": 10,
+    "shared_with_shopper": 3,
+    "has_hidden": [
+     {
+      "product_id": 1004856,
+      "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 558414614,
+    "products": 10,
+    "shared_with_shopper": 3,
+    "has_hidden": [
+     {
+      "product_id": 1004767,
+      "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 559824983,
+    "products": 14,
+    "shared_with_shopper": 4,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 559849304,
+    "products": 13,
+    "shared_with_shopper": 3,
+    "has_hidden": [
+     {
+      "product_id": 1004856,
+      "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 546419559,
+    "products": 11,
+    "shared_with_shopper": 3,
+    "has_hidden": [
+     {
+      "product_id": 1004767,
+      "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 544292255,
+    "products": 11,
+    "shared_with_shopper": 3,
+    "has_hidden": [
+     {
+      "product_id": 1004856,
+      "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 513723492,
+    "products": 11,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 1004856,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+     "hit": true
+    },
+    {
+     "product_id": 1004767,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+     "hit": true
+    },
+    {
+     "product_id": 1005115,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $949",
+     "hit": false
+    },
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    },
+    {
+     "product_id": 4804056,
+     "label": "electronics.audio.headphone \u00b7 apple \u00b7 $161",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 1004720,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $126",
+     "hit": false
+    },
+    {
+     "product_id": 1004565,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $165",
+     "hit": false
+    },
+    {
+     "product_id": 1005008,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $94",
+     "hit": false
+    },
+    {
+     "product_id": 1004209,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $88",
+     "hit": false
+    },
+    {
+     "product_id": 1002974,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $149",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 1004720,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $126",
+     "hit": false
+    },
+    {
+     "product_id": 1004209,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $88",
+     "hit": false
+    },
+    {
+     "product_id": 1005008,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $94",
+     "hit": false
+    },
+    {
+     "product_id": 1004856,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+     "hit": true
+    },
+    {
+     "product_id": 1005017,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $91",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 1004720,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $126",
+     "hit": false
+    },
+    {
+     "product_id": 1005017,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $91",
+     "hit": false
+    },
+    {
+     "product_id": 1004748,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $127",
+     "hit": false
+    },
+    {
+     "product_id": 1004723,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $126",
+     "hit": false
+    },
+    {
+     "product_id": 1004905,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $107",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 1004720,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $126",
+     "hit": false
+    },
+    {
+     "product_id": 1005017,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $91",
+     "hit": false
+    },
+    {
+     "product_id": 1004856,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+     "hit": true
+    },
+    {
+     "product_id": 1004748,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $127",
+     "hit": false
+    },
+    {
+     "product_id": 1004905,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $107",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=3": [
+    {
+     "product_id": 1004720,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $126",
+     "hit": false
+    },
+    {
+     "product_id": 1004210,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $88",
+     "hit": false
+    },
+    {
+     "product_id": 1005017,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $91",
+     "hit": false
+    },
+    {
+     "product_id": 1004748,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $127",
+     "hit": false
+    },
+    {
+     "product_id": 1004565,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $165",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "paper",
+  "target_name": "5 most-used products hidden",
+  "shopper_id": 514626940,
+  "history": [
+   {
+    "product_id": 1004964,
+    "label": "electronics.smartphone \u00b7 oppo \u00b7 $885",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1005002,
+    "label": "electronics.smartphone \u00b7 huawei \u00b7 $245",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1005015,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $549",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1005021,
+    "label": "electronics.smartphone \u00b7 oppo \u00b7 $386",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1005101,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $431",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1005181,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $1029",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1005196,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $431",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 5701193,
+    "label": "auto.accessories.player \u00b7 imx \u00b7 $270",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 19100264,
+    "label": "construction.tools.saw \u00b7 no brand \u00b7 $69",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 40900000,
+    "label": "construction.tools.painting \u00b7 bosch \u00b7 $73",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 40900001,
+    "label": "construction.tools.painting \u00b7 bosch \u00b7 $104",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 41900001,
+    "label": "appliances.environment.vacuum \u00b7 no brand \u00b7 $80",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 46800000,
+    "label": "appliances.kitchen.refrigerators \u00b7 ezetil \u00b7 $1004",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 1003726,
+    "label": "electronics.smartphone \u00b7 sony \u00b7 $128",
+    "hit": false
+   },
+   {
+    "product_id": 1003756,
+    "label": "electronics.smartphone \u00b7 nokia \u00b7 $72",
+    "hit": false
+   },
+   {
+    "product_id": 1004877,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $85",
+    "hit": false
+   },
+   {
+    "product_id": 1004932,
+    "label": "electronics.smartphone \u00b7 vivo \u00b7 $437",
+    "hit": false
+   },
+   {
+    "product_id": 1004950,
+    "label": "electronics.smartphone \u00b7 oneplus \u00b7 $875",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 552226095,
+    "products": 13,
+    "shared_with_shopper": 4,
+    "has_hidden": [
+     {
+      "product_id": 1004932,
+      "label": "electronics.smartphone \u00b7 vivo \u00b7 $437",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 513570969,
+    "products": 14,
+    "shared_with_shopper": 4,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 547816860,
+    "products": 31,
+    "shared_with_shopper": 4,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 562218182,
+    "products": 29,
+    "shared_with_shopper": 5,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 515088620,
+    "products": 10,
+    "shared_with_shopper": 3,
+    "has_hidden": [
+     {
+      "product_id": 1004950,
+      "label": "electronics.smartphone \u00b7 oneplus \u00b7 $875",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 514557259,
+    "products": 21,
+    "shared_with_shopper": 3,
+    "has_hidden": [
+     {
+      "product_id": 1004950,
+      "label": "electronics.smartphone \u00b7 oneplus \u00b7 $875",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 513235899,
+    "products": 13,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 547376425,
+    "products": 16,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 556764301,
+    "products": 19,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 564524975,
+    "products": 14,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 1004856,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+     "hit": false
+    },
+    {
+     "product_id": 1004767,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+     "hit": false
+    },
+    {
+     "product_id": 1005115,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $949",
+     "hit": false
+    },
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    },
+    {
+     "product_id": 4804056,
+     "label": "electronics.audio.headphone \u00b7 apple \u00b7 $161",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 1004932,
+     "label": "electronics.smartphone \u00b7 vivo \u00b7 $437",
+     "hit": true
+    },
+    {
+     "product_id": 5700922,
+     "label": "auto.accessories.player \u00b7 no brand \u00b7 $180",
+     "hit": false
+    },
+    {
+     "product_id": 5700518,
+     "label": "auto.accessories.player \u00b7 no brand \u00b7 $131",
+     "hit": false
+    },
+    {
+     "product_id": 5701149,
+     "label": "auto.accessories.player \u00b7 no brand \u00b7 $270",
+     "hit": false
+    },
+    {
+     "product_id": 1004850,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $694",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 1004932,
+     "label": "electronics.smartphone \u00b7 vivo \u00b7 $437",
+     "hit": true
+    },
+    {
+     "product_id": 1005102,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $431",
+     "hit": false
+    },
+    {
+     "product_id": 1005235,
+     "label": "electronics.smartphone \u00b7 oppo \u00b7 $463",
+     "hit": false
+    },
+    {
+     "product_id": 1004957,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $360",
+     "hit": false
+    },
+    {
+     "product_id": 1002544,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $458",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 1004659,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $717",
+     "hit": false
+    },
+    {
+     "product_id": 1005014,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $503",
+     "hit": false
+    },
+    {
+     "product_id": 1005115,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $949",
+     "hit": false
+    },
+    {
+     "product_id": 1005073,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $1133",
+     "hit": false
+    },
+    {
+     "product_id": 1005105,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $1349",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 1004932,
+     "label": "electronics.smartphone \u00b7 vivo \u00b7 $437",
+     "hit": true
+    },
+    {
+     "product_id": 1005102,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $431",
+     "hit": false
+    },
+    {
+     "product_id": 1005235,
+     "label": "electronics.smartphone \u00b7 oppo \u00b7 $463",
+     "hit": false
+    },
+    {
+     "product_id": 1002544,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $458",
+     "hit": false
+    },
+    {
+     "product_id": 1004792,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $478",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=3": [
+    {
+     "product_id": 1005151,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $406",
+     "hit": false
+    },
+    {
+     "product_id": 1004659,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $717",
+     "hit": false
+    },
+    {
+     "product_id": 1005014,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $503",
+     "hit": false
+    },
+    {
+     "product_id": 1005115,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $949",
+     "hit": false
+    },
+    {
+     "product_id": 1005102,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $431",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "paper",
+  "target_name": "5 most-used products hidden",
+  "shopper_id": 522118482,
+  "history": [
+   {
+    "product_id": 1005195,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $112",
+    "hit": false,
+    "action": "viewed",
+    "count": 3
+   },
+   {
+    "product_id": 1004038,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $154",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 1004870,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $275",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 1005008,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $94",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 1004739,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $203",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004741,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $190",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004767,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004839,
+    "label": "electronics.smartphone \u00b7 oppo \u00b7 $179",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004990,
+    "label": "electronics.smartphone \u00b7 oppo \u00b7 $257",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1005217,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $151",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 1004777,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $135",
+    "hit": false
+   },
+   {
+    "product_id": 1004838,
+    "label": "electronics.smartphone \u00b7 oppo \u00b7 $179",
+    "hit": false
+   },
+   {
+    "product_id": 1004856,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+    "hit": false
+   },
+   {
+    "product_id": 1004873,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $362",
+    "hit": false
+   },
+   {
+    "product_id": 1005203,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $112",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 512690782,
+    "products": 11,
+    "shared_with_shopper": 6,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 513599728,
+    "products": 10,
+    "shared_with_shopper": 5,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 565334393,
+    "products": 11,
+    "shared_with_shopper": 5,
+    "has_hidden": [
+     {
+      "product_id": 1004838,
+      "label": "electronics.smartphone \u00b7 oppo \u00b7 $179",
+      "hit": false
+     },
+     {
+      "product_id": 1004856,
+      "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 516435281,
+    "products": 12,
+    "shared_with_shopper": 5,
+    "has_hidden": [
+     {
+      "product_id": 1004838,
+      "label": "electronics.smartphone \u00b7 oppo \u00b7 $179",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 512646379,
+    "products": 14,
+    "shared_with_shopper": 6,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 560565953,
+    "products": 10,
+    "shared_with_shopper": 5,
+    "has_hidden": [
+     {
+      "product_id": 1004777,
+      "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $135",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 548139775,
+    "products": 12,
+    "shared_with_shopper": 5,
+    "has_hidden": [
+     {
+      "product_id": 1004838,
+      "label": "electronics.smartphone \u00b7 oppo \u00b7 $179",
+      "hit": false
+     },
+     {
+      "product_id": 1004856,
+      "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 548592658,
+    "products": 10,
+    "shared_with_shopper": 5,
+    "has_hidden": [
+     {
+      "product_id": 1005203,
+      "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $112",
+      "hit": false
+     },
+     {
+      "product_id": 1004777,
+      "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $135",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 545569765,
+    "products": 10,
+    "shared_with_shopper": 5,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 512457679,
+    "products": 15,
+    "shared_with_shopper": 6,
+    "has_hidden": [
+     {
+      "product_id": 1004856,
+      "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+      "hit": false
+     },
+     {
+      "product_id": 1004777,
+      "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $135",
+      "hit": false
+     }
+    ]
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 1004856,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+     "hit": true
+    },
+    {
+     "product_id": 1005115,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $949",
+     "hit": false
+    },
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    },
+    {
+     "product_id": 4804056,
+     "label": "electronics.audio.headphone \u00b7 apple \u00b7 $161",
+     "hit": false
+    },
+    {
+     "product_id": 1004249,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $722",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 1005007,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $95",
+     "hit": false
+    },
+    {
+     "product_id": 1005160,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1005159,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1005031,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $181",
+     "hit": false
+    },
+    {
+     "product_id": 1004805,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $167",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 1005007,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $95",
+     "hit": false
+    },
+    {
+     "product_id": 1005160,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1004777,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $135",
+     "hit": true
+    },
+    {
+     "product_id": 1004794,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $219",
+     "hit": false
+    },
+    {
+     "product_id": 1004838,
+     "label": "electronics.smartphone \u00b7 oppo \u00b7 $179",
+     "hit": true
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 1005160,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1004957,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $360",
+     "hit": false
+    },
+    {
+     "product_id": 1005159,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1005239,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $281",
+     "hit": false
+    },
+    {
+     "product_id": 1005161,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 1005007,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $95",
+     "hit": false
+    },
+    {
+     "product_id": 1005160,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1004794,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $219",
+     "hit": false
+    },
+    {
+     "product_id": 1005239,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $281",
+     "hit": false
+    },
+    {
+     "product_id": 1005159,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=3": [
+    {
+     "product_id": 1005160,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1005161,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1005159,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1005239,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $281",
+     "hit": false
+    },
+    {
+     "product_id": 1004794,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $219",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "intent",
+  "target_name": "carted/bought products hidden",
+  "shopper_id": 523909974,
+  "history": [
+   {
+    "product_id": 27701197,
+    "label": "construction.tools.pump \u00b7 forza \u00b7 $188",
+    "hit": false,
+    "action": "viewed",
+    "count": 6
+   },
+   {
+    "product_id": 27700704,
+    "label": "construction.tools.pump \u00b7 firman \u00b7 $221",
+    "hit": false,
+    "action": "viewed",
+    "count": 5
+   },
+   {
+    "product_id": 27701101,
+    "label": "construction.tools.pump \u00b7 senci \u00b7 $354",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 27701195,
+    "label": "construction.tools.pump \u00b7 firman \u00b7 $222",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 27701199,
+    "label": "construction.tools.pump \u00b7 forza \u00b7 $148",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 27700711,
+    "label": "construction.tools.pump \u00b7 magnetta \u00b7 $66",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 27700730,
+    "label": "construction.tools.pump \u00b7 huter \u00b7 $91",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 27700847,
+    "label": "construction.tools.pump \u00b7 hyundai \u00b7 $76",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 27700948,
+    "label": "construction.tools.pump \u00b7 no brand \u00b7 $427",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 55000007,
+    "label": "apparel.costume \u00b7 nike \u00b7 $219",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 55000012,
+    "label": "apparel.costume \u00b7 jordan \u00b7 $190",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 27701172,
+    "label": "construction.tools.pump \u00b7 magnetta \u00b7 $115",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 542554462,
+    "products": 16,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 532460469,
+    "products": 11,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 560314730,
+    "products": 11,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 547682821,
+    "products": 14,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 560785818,
+    "products": 13,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 544847306,
+    "products": 20,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 564436815,
+    "products": 11,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 560615611,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 563953470,
+    "products": 11,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 517131210,
+    "products": 20,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 1004856,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+     "hit": false
+    },
+    {
+     "product_id": 1004767,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+     "hit": false
+    },
+    {
+     "product_id": 1005115,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $949",
+     "hit": false
+    },
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    },
+    {
+     "product_id": 4804056,
+     "label": "electronics.audio.headphone \u00b7 apple \u00b7 $161",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 1004565,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $165",
+     "hit": false
+    },
+    {
+     "product_id": 27700731,
+     "label": "construction.tools.pump \u00b7 huter \u00b7 $246",
+     "hit": false
+    },
+    {
+     "product_id": 27700850,
+     "label": "construction.tools.pump \u00b7 hyundai \u00b7 $90",
+     "hit": false
+    },
+    {
+     "product_id": 27700699,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $67",
+     "hit": false
+    },
+    {
+     "product_id": 27700113,
+     "label": "construction.tools.pump \u00b7 leo \u00b7 $53",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 1004565,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $165",
+     "hit": false
+    },
+    {
+     "product_id": 27700123,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $59",
+     "hit": false
+    },
+    {
+     "product_id": 27700699,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $67",
+     "hit": false
+    },
+    {
+     "product_id": 27700846,
+     "label": "construction.tools.pump \u00b7 hyundai \u00b7 $72",
+     "hit": false
+    },
+    {
+     "product_id": 27700660,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $99",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 27700660,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $99",
+     "hit": false
+    },
+    {
+     "product_id": 27700695,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $143",
+     "hit": false
+    },
+    {
+     "product_id": 27700699,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $67",
+     "hit": false
+    },
+    {
+     "product_id": 27700149,
+     "label": "construction.tools.pump \u00b7 karcher \u00b7 $182",
+     "hit": false
+    },
+    {
+     "product_id": 27700044,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $48",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 27700660,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $99",
+     "hit": false
+    },
+    {
+     "product_id": 27700699,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $67",
+     "hit": false
+    },
+    {
+     "product_id": 27700695,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $143",
+     "hit": false
+    },
+    {
+     "product_id": 27700140,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $34",
+     "hit": false
+    },
+    {
+     "product_id": 27700846,
+     "label": "construction.tools.pump \u00b7 hyundai \u00b7 $72",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=3": [
+    {
+     "product_id": 27700660,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $99",
+     "hit": false
+    },
+    {
+     "product_id": 27700699,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $67",
+     "hit": false
+    },
+    {
+     "product_id": 27700710,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $106",
+     "hit": false
+    },
+    {
+     "product_id": 27700140,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $34",
+     "hit": false
+    },
+    {
+     "product_id": 27700695,
+     "label": "construction.tools.pump \u00b7 no brand \u00b7 $143",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "intent",
+  "target_name": "carted/bought products hidden",
+  "shopper_id": 555039163,
+  "history": [
+   {
+    "product_id": 1002544,
+    "label": "electronics.smartphone \u00b7 apple \u00b7 $458",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 1004237,
+    "label": "electronics.smartphone \u00b7 apple \u00b7 $1091",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 1004767,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 1003195,
+    "label": "electronics.smartphone \u00b7 huawei \u00b7 $124",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1003235,
+    "label": "electronics.smartphone \u00b7 huawei \u00b7 $128",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1003312,
+    "label": "electronics.smartphone \u00b7 apple \u00b7 $718",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1003879,
+    "label": "electronics.smartphone \u00b7 huawei \u00b7 $540",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004496,
+    "label": "electronics.smartphone \u00b7 meizu \u00b7 $69",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004903,
+    "label": "electronics.smartphone \u00b7 huawei \u00b7 $109",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004904,
+    "label": "electronics.smartphone \u00b7 huawei \u00b7 $107",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 1004856,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 515130817,
+    "products": 10,
+    "shared_with_shopper": 4,
+    "has_hidden": [
+     {
+      "product_id": 1004856,
+      "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 513624695,
+    "products": 11,
+    "shared_with_shopper": 4,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 557280232,
+    "products": 11,
+    "shared_with_shopper": 4,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 553533940,
+    "products": 14,
+    "shared_with_shopper": 5,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 565462056,
+    "products": 17,
+    "shared_with_shopper": 5,
+    "has_hidden": [
+     {
+      "product_id": 1004856,
+      "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 546419559,
+    "products": 11,
+    "shared_with_shopper": 4,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 555958032,
+    "products": 14,
+    "shared_with_shopper": 4,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 518725907,
+    "products": 10,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 544370006,
+    "products": 10,
+    "shared_with_shopper": 3,
+    "has_hidden": [
+     {
+      "product_id": 1004856,
+      "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 563649544,
+    "products": 14,
+    "shared_with_shopper": 4,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 1004856,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+     "hit": true
+    },
+    {
+     "product_id": 1005115,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $949",
+     "hit": false
+    },
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    },
+    {
+     "product_id": 4804056,
+     "label": "electronics.audio.headphone \u00b7 apple \u00b7 $161",
+     "hit": false
+    },
+    {
+     "product_id": 1004870,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $275",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 1004720,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $126",
+     "hit": false
+    },
+    {
+     "product_id": 1004990,
+     "label": "electronics.smartphone \u00b7 oppo \u00b7 $257",
+     "hit": false
+    },
+    {
+     "product_id": 1004565,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $165",
+     "hit": false
+    },
+    {
+     "product_id": 1004839,
+     "label": "electronics.smartphone \u00b7 oppo \u00b7 $179",
+     "hit": false
+    },
+    {
+     "product_id": 1004886,
+     "label": "electronics.smartphone \u00b7 oppo \u00b7 $129",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 1004720,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $126",
+     "hit": false
+    },
+    {
+     "product_id": 1004723,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $126",
+     "hit": false
+    },
+    {
+     "product_id": 1005008,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $94",
+     "hit": false
+    },
+    {
+     "product_id": 1004856,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+     "hit": true
+    },
+    {
+     "product_id": 1004209,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $88",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 1005115,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $949",
+     "hit": false
+    },
+    {
+     "product_id": 1005105,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $1349",
+     "hit": false
+    },
+    {
+     "product_id": 1004249,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $722",
+     "hit": false
+    },
+    {
+     "product_id": 1005135,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $1665",
+     "hit": false
+    },
+    {
+     "product_id": 1003317,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $928",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 1004720,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $126",
+     "hit": false
+    },
+    {
+     "product_id": 1005115,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $949",
+     "hit": false
+    },
+    {
+     "product_id": 1004856,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+     "hit": true
+    },
+    {
+     "product_id": 1003306,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $578",
+     "hit": false
+    },
+    {
+     "product_id": 1004249,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $722",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=3": [
+    {
+     "product_id": 1002524,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $531",
+     "hit": false
+    },
+    {
+     "product_id": 1005115,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $949",
+     "hit": false
+    },
+    {
+     "product_id": 1004856,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+     "hit": true
+    },
+    {
+     "product_id": 1005105,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $1349",
+     "hit": false
+    },
+    {
+     "product_id": 1004249,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $722",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "intent",
+  "target_name": "carted/bought products hidden",
+  "shopper_id": 522118482,
+  "history": [
+   {
+    "product_id": 1004873,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $362",
+    "hit": false,
+    "action": "viewed",
+    "count": 6
+   },
+   {
+    "product_id": 1004777,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $135",
+    "hit": false,
+    "action": "viewed",
+    "count": 5
+   },
+   {
+    "product_id": 1004838,
+    "label": "electronics.smartphone \u00b7 oppo \u00b7 $179",
+    "hit": false,
+    "action": "viewed",
+    "count": 4
+   },
+   {
+    "product_id": 1004856,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+    "hit": false,
+    "action": "viewed",
+    "count": 4
+   },
+   {
+    "product_id": 1005195,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $112",
+    "hit": false,
+    "action": "viewed",
+    "count": 3
+   },
+   {
+    "product_id": 1004038,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $154",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 1004870,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $275",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 1005008,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $94",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 1004739,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $203",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004741,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $190",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004767,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004839,
+    "label": "electronics.smartphone \u00b7 oppo \u00b7 $179",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004990,
+    "label": "electronics.smartphone \u00b7 oppo \u00b7 $257",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1005217,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $151",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 1005203,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $112",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 512787392,
+    "products": 12,
+    "shared_with_shopper": 9,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 545355271,
+    "products": 17,
+    "shared_with_shopper": 9,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 565334393,
+    "products": 11,
+    "shared_with_shopper": 7,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 515356593,
+    "products": 15,
+    "shared_with_shopper": 8,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 512457679,
+    "products": 15,
+    "shared_with_shopper": 8,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 517278359,
+    "products": 18,
+    "shared_with_shopper": 8,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 564091419,
+    "products": 16,
+    "shared_with_shopper": 8,
+    "has_hidden": [
+     {
+      "product_id": 1005203,
+      "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $112",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 514179604,
+    "products": 10,
+    "shared_with_shopper": 6,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 560129196,
+    "products": 11,
+    "shared_with_shopper": 7,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 517821399,
+    "products": 10,
+    "shared_with_shopper": 6,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 1005115,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $949",
+     "hit": false
+    },
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    },
+    {
+     "product_id": 4804056,
+     "label": "electronics.audio.headphone \u00b7 apple \u00b7 $161",
+     "hit": false
+    },
+    {
+     "product_id": 1004249,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $722",
+     "hit": false
+    },
+    {
+     "product_id": 1002544,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $458",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 1004026,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $141",
+     "hit": false
+    },
+    {
+     "product_id": 1004166,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $153",
+     "hit": false
+    },
+    {
+     "product_id": 1005031,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $181",
+     "hit": false
+    },
+    {
+     "product_id": 1004776,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $187",
+     "hit": false
+    },
+    {
+     "product_id": 1004795,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $219",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 1005006,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $86",
+     "hit": false
+    },
+    {
+     "product_id": 1004133,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $136",
+     "hit": false
+    },
+    {
+     "product_id": 1004794,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $219",
+     "hit": false
+    },
+    {
+     "product_id": 1004858,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $132",
+     "hit": false
+    },
+    {
+     "product_id": 1004788,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $139",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 1005160,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    },
+    {
+     "product_id": 1004836,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $230",
+     "hit": false
+    },
+    {
+     "product_id": 1005100,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $140",
+     "hit": false
+    },
+    {
+     "product_id": 1004750,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $195",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 1005006,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $86",
+     "hit": false
+    },
+    {
+     "product_id": 1005160,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    },
+    {
+     "product_id": 1004836,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $230",
+     "hit": false
+    },
+    {
+     "product_id": 1004794,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $219",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=3": [
+    {
+     "product_id": 1005160,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    },
+    {
+     "product_id": 1005100,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $140",
+     "hit": false
+    },
+    {
+     "product_id": 1004836,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $230",
+     "hit": false
+    },
+    {
+     "product_id": 1004957,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $360",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "intent",
+  "target_name": "carted/bought products hidden",
+  "shopper_id": 558735972,
+  "history": [
+   {
+    "product_id": 1003811,
+    "label": "electronics.smartphone \u00b7 honor \u00b7 $143",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 1004723,
+    "label": "electronics.smartphone \u00b7 huawei \u00b7 $126",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 1002099,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $415",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1003750,
+    "label": "electronics.smartphone \u00b7 sony \u00b7 $232",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1003770,
+    "label": "electronics.smartphone \u00b7 huawei \u00b7 $307",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004708,
+    "label": "electronics.smartphone \u00b7 huawei \u00b7 $152",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004720,
+    "label": "electronics.smartphone \u00b7 huawei \u00b7 $126",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004767,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004793,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $448",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004815,
+    "label": "electronics.smartphone \u00b7 honor \u00b7 $219",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004836,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $230",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004903,
+    "label": "electronics.smartphone \u00b7 huawei \u00b7 $109",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1005017,
+    "label": "electronics.smartphone \u00b7 huawei \u00b7 $91",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1005018,
+    "label": "electronics.smartphone \u00b7 huawei \u00b7 $92",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1005144,
+    "label": "electronics.smartphone \u00b7 apple \u00b7 $1661",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1005165,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $309",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 1004805,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $167",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 530761341,
+    "products": 10,
+    "shared_with_shopper": 6,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 524809190,
+    "products": 18,
+    "shared_with_shopper": 6,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 512425260,
+    "products": 11,
+    "shared_with_shopper": 6,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 554775431,
+    "products": 12,
+    "shared_with_shopper": 5,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 520484664,
+    "products": 10,
+    "shared_with_shopper": 5,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 555987989,
+    "products": 11,
+    "shared_with_shopper": 4,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 531174118,
+    "products": 10,
+    "shared_with_shopper": 5,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 513342797,
+    "products": 12,
+    "shared_with_shopper": 4,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 546433118,
+    "products": 15,
+    "shared_with_shopper": 5,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 559401531,
+    "products": 12,
+    "shared_with_shopper": 5,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 1004856,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+     "hit": false
+    },
+    {
+     "product_id": 1005115,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $949",
+     "hit": false
+    },
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    },
+    {
+     "product_id": 4804056,
+     "label": "electronics.audio.headphone \u00b7 apple \u00b7 $161",
+     "hit": false
+    },
+    {
+     "product_id": 1004870,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $275",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 1004856,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+     "hit": false
+    },
+    {
+     "product_id": 1005217,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $151",
+     "hit": false
+    },
+    {
+     "product_id": 1004566,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $165",
+     "hit": false
+    },
+    {
+     "product_id": 1004748,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $127",
+     "hit": false
+    },
+    {
+     "product_id": 1004565,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $165",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 1005217,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $151",
+     "hit": false
+    },
+    {
+     "product_id": 1004856,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+     "hit": false
+    },
+    {
+     "product_id": 1004566,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $165",
+     "hit": false
+    },
+    {
+     "product_id": 1004565,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $165",
+     "hit": false
+    },
+    {
+     "product_id": 1005008,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $94",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 1004785,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $266",
+     "hit": false
+    },
+    {
+     "product_id": 1004565,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $165",
+     "hit": false
+    },
+    {
+     "product_id": 1004781,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $255",
+     "hit": false
+    },
+    {
+     "product_id": 1005003,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $231",
+     "hit": false
+    },
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 1004856,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+     "hit": false
+    },
+    {
+     "product_id": 1004565,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $165",
+     "hit": false
+    },
+    {
+     "product_id": 1005217,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $151",
+     "hit": false
+    },
+    {
+     "product_id": 1004566,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $165",
+     "hit": false
+    },
+    {
+     "product_id": 1004785,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $266",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=3": [
+    {
+     "product_id": 1004565,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $165",
+     "hit": false
+    },
+    {
+     "product_id": 1004856,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+     "hit": false
+    },
+    {
+     "product_id": 1004709,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $149",
+     "hit": false
+    },
+    {
+     "product_id": 1004785,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $266",
+     "hit": false
+    },
+    {
+     "product_id": 1004781,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $255",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "intent",
+  "target_name": "carted/bought products hidden",
+  "shopper_id": 561364538,
+  "history": [
+   {
+    "product_id": 1307510,
+    "label": "computers.notebook \u00b7 dell \u00b7 $1911",
+    "hit": false,
+    "action": "viewed",
+    "count": 4
+   },
+   {
+    "product_id": 9900423,
+    "label": "electronics.video.projector \u00b7 optoma \u00b7 $530",
+    "hit": false,
+    "action": "viewed",
+    "count": 3
+   },
+   {
+    "product_id": 1306541,
+    "label": "computers.notebook \u00b7 dell \u00b7 $1669",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 1801739,
+    "label": "electronics.video.tv \u00b7 samsung \u00b7 $282",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 5200126,
+    "label": "computers.ebooks \u00b7 amazon \u00b7 $126",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 13500065,
+    "label": "furniture.bedroom.bed \u00b7 no brand \u00b7 $28",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 14701827,
+    "label": "furniture.living_room.cabinet \u00b7 brw \u00b7 $18",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 29502739,
+    "label": "appliances.kitchen.toster \u00b7 no brand \u00b7 $19",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 44300024,
+    "label": "apparel.jeans \u00b7 no brand \u00b7 $46",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 1004583,
+    "label": "electronics.smartphone \u00b7 google \u00b7 $769",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004767,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1005160,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1305977,
+    "label": "computers.notebook \u00b7 apple \u00b7 $2497",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1306889,
+    "label": "computers.notebook \u00b7 dell \u00b7 $2250",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1801514,
+    "label": "electronics.video.tv \u00b7 haier \u00b7 $154",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1801690,
+    "label": "electronics.video.tv \u00b7 samsung \u00b7 $369",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1801960,
+    "label": "electronics.video.tv \u00b7 haier \u00b7 $335",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 4700392,
+    "label": "auto.accessories.videoregister \u00b7 sho-me \u00b7 $190",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 4804496,
+    "label": "electronics.audio.headphone \u00b7 wuw \u00b7 $12",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 5200150,
+    "label": "computers.ebooks \u00b7 amazon \u00b7 $152",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 9900147,
+    "label": "electronics.video.projector \u00b7 epson \u00b7 $406",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 9900418,
+    "label": "electronics.video.projector \u00b7 xgimi \u00b7 $992",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 9900420,
+    "label": "electronics.video.projector \u00b7 xgimi \u00b7 $701",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 9900452,
+    "label": "electronics.video.projector \u00b7 vivitek \u00b7 $1994",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 9900453,
+    "label": "electronics.video.projector \u00b7 byintek \u00b7 $119",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 11700071,
+    "label": "electronics.audio.acoustic \u00b7 yamaha \u00b7 $305",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 11700101,
+    "label": "electronics.audio.acoustic \u00b7 yamaha \u00b7 $140",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 11700196,
+    "label": "electronics.audio.acoustic \u00b7 yamaha \u00b7 $237",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 11700207,
+    "label": "electronics.audio.acoustic \u00b7 alesis \u00b7 $167",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 11700227,
+    "label": "electronics.audio.acoustic \u00b7 m-audio \u00b7 $102",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 42900009,
+    "label": "construction.tools.light \u00b7 no brand \u00b7 $5",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 1005116,
+    "label": "electronics.smartphone \u00b7 apple \u00b7 $1014",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 551455576,
+    "products": 14,
+    "shared_with_shopper": 6,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 512816185,
+    "products": 14,
+    "shared_with_shopper": 4,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 550820795,
+    "products": 23,
+    "shared_with_shopper": 4,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 545022241,
+    "products": 11,
+    "shared_with_shopper": 4,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 552440513,
+    "products": 26,
+    "shared_with_shopper": 5,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 527059739,
+    "products": 11,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 556440931,
+    "products": 10,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 550677089,
+    "products": 11,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 513101613,
+    "products": 13,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 551727650,
+    "products": 14,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 1004856,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+     "hit": false
+    },
+    {
+     "product_id": 1005115,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $949",
+     "hit": false
+    },
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    },
+    {
+     "product_id": 4804056,
+     "label": "electronics.audio.headphone \u00b7 apple \u00b7 $161",
+     "hit": false
+    },
+    {
+     "product_id": 1004870,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $275",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 1004741,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $190",
+     "hit": false
+    },
+    {
+     "product_id": 1004870,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $275",
+     "hit": false
+    },
+    {
+     "product_id": 1004785,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $266",
+     "hit": false
+    },
+    {
+     "product_id": 1004739,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $203",
+     "hit": false
+    },
+    {
+     "product_id": 1004249,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $722",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 1802037,
+     "label": "electronics.video.tv \u00b7 lg \u00b7 $298",
+     "hit": false
+    },
+    {
+     "product_id": 3600163,
+     "label": "appliances.kitchen.washer \u00b7 indesit \u00b7 $177",
+     "hit": false
+    },
+    {
+     "product_id": 1004785,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $266",
+     "hit": false
+    },
+    {
+     "product_id": 1801881,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $489",
+     "hit": false
+    },
+    {
+     "product_id": 1600317,
+     "label": "computers.peripherals.printer \u00b7 hp \u00b7 $481",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 1304409,
+     "label": "computers.notebook \u00b7 apple \u00b7 $1403",
+     "hit": false
+    },
+    {
+     "product_id": 1305215,
+     "label": "computers.notebook \u00b7 apple \u00b7 $1210",
+     "hit": false
+    },
+    {
+     "product_id": 1801689,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $262",
+     "hit": false
+    },
+    {
+     "product_id": 1307054,
+     "label": "computers.notebook \u00b7 apple \u00b7 $1326",
+     "hit": false
+    },
+    {
+     "product_id": 1306133,
+     "label": "computers.notebook \u00b7 xiaomi \u00b7 $1145",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 1801881,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $489",
+     "hit": false
+    },
+    {
+     "product_id": 1304409,
+     "label": "computers.notebook \u00b7 apple \u00b7 $1403",
+     "hit": false
+    },
+    {
+     "product_id": 1801689,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $262",
+     "hit": false
+    },
+    {
+     "product_id": 1305215,
+     "label": "computers.notebook \u00b7 apple \u00b7 $1210",
+     "hit": false
+    },
+    {
+     "product_id": 1802037,
+     "label": "electronics.video.tv \u00b7 lg \u00b7 $298",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=3": [
+    {
+     "product_id": 1304409,
+     "label": "computers.notebook \u00b7 apple \u00b7 $1403",
+     "hit": false
+    },
+    {
+     "product_id": 1801689,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $262",
+     "hit": false
+    },
+    {
+     "product_id": 1305215,
+     "label": "computers.notebook \u00b7 apple \u00b7 $1210",
+     "hit": false
+    },
+    {
+     "product_id": 1307054,
+     "label": "computers.notebook \u00b7 apple \u00b7 $1326",
+     "hit": false
+    },
+    {
+     "product_id": 1004741,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $190",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "light",
+  "target_name": "light shopper (3-9 products), 1 hidden",
+  "shopper_id": 555340659,
+  "history": [
+   {
+    "product_id": 1802008,
+    "label": "electronics.video.tv \u00b7 lg \u00b7 $682",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1802047,
+    "label": "electronics.video.tv \u00b7 lg \u00b7 $2445",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 1801766,
+    "label": "electronics.video.tv \u00b7 artel \u00b7 $147",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 513816681,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 532680861,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": [
+     {
+      "product_id": 1801766,
+      "label": "electronics.video.tv \u00b7 artel \u00b7 $147",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 554409922,
+    "products": 12,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 516607762,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 561097280,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 524668913,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 518433142,
+    "products": 11,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 526234683,
+    "products": 11,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 565755716,
+    "products": 12,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 514724701,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 1004856,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+     "hit": false
+    },
+    {
+     "product_id": 1004767,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+     "hit": false
+    },
+    {
+     "product_id": 1005115,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $949",
+     "hit": false
+    },
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    },
+    {
+     "product_id": 4804056,
+     "label": "electronics.audio.headphone \u00b7 apple \u00b7 $161",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 1801710,
+     "label": "electronics.video.tv \u00b7 lg \u00b7 $708",
+     "hit": false
+    },
+    {
+     "product_id": 1801881,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $489",
+     "hit": false
+    },
+    {
+     "product_id": 1801690,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $369",
+     "hit": false
+    },
+    {
+     "product_id": 1801540,
+     "label": "electronics.video.tv \u00b7 lg \u00b7 $746",
+     "hit": false
+    },
+    {
+     "product_id": 1801704,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $412",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 1801849,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $617",
+     "hit": false
+    },
+    {
+     "product_id": 1801971,
+     "label": "electronics.video.tv \u00b7 lg \u00b7 $592",
+     "hit": false
+    },
+    {
+     "product_id": 1801908,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $848",
+     "hit": false
+    },
+    {
+     "product_id": 1801539,
+     "label": "electronics.video.tv \u00b7 lg \u00b7 $407",
+     "hit": false
+    },
+    {
+     "product_id": 1801897,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $1158",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 1801623,
+     "label": "electronics.video.tv \u00b7 lg \u00b7 $386",
+     "hit": false
+    },
+    {
+     "product_id": 1801539,
+     "label": "electronics.video.tv \u00b7 lg \u00b7 $407",
+     "hit": false
+    },
+    {
+     "product_id": 1801712,
+     "label": "electronics.video.tv \u00b7 lg \u00b7 $382",
+     "hit": false
+    },
+    {
+     "product_id": 1801555,
+     "label": "electronics.video.tv \u00b7 lg \u00b7 $459",
+     "hit": false
+    },
+    {
+     "product_id": 1802005,
+     "label": "electronics.video.tv \u00b7 lg \u00b7 $437",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 1801539,
+     "label": "electronics.video.tv \u00b7 lg \u00b7 $407",
+     "hit": false
+    },
+    {
+     "product_id": 1801971,
+     "label": "electronics.video.tv \u00b7 lg \u00b7 $592",
+     "hit": false
+    },
+    {
+     "product_id": 1801623,
+     "label": "electronics.video.tv \u00b7 lg \u00b7 $386",
+     "hit": false
+    },
+    {
+     "product_id": 1801555,
+     "label": "electronics.video.tv \u00b7 lg \u00b7 $459",
+     "hit": false
+    },
+    {
+     "product_id": 1801784,
+     "label": "electronics.video.tv \u00b7 lg \u00b7 $520",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=1": [
+    {
+     "product_id": 1801881,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $489",
+     "hit": false
+    },
+    {
+     "product_id": 1801555,
+     "label": "electronics.video.tv \u00b7 lg \u00b7 $459",
+     "hit": false
+    },
+    {
+     "product_id": 1801971,
+     "label": "electronics.video.tv \u00b7 lg \u00b7 $592",
+     "hit": false
+    },
+    {
+     "product_id": 1801849,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $617",
+     "hit": false
+    },
+    {
+     "product_id": 1801539,
+     "label": "electronics.video.tv \u00b7 lg \u00b7 $407",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "light",
+  "target_name": "light shopper (3-9 products), 1 hidden",
+  "shopper_id": 560366173,
+  "history": [
+   {
+    "product_id": 1005158,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $306",
+    "hit": false,
+    "action": "viewed",
+    "count": 2
+   },
+   {
+    "product_id": 1004241,
+    "label": "electronics.smartphone \u00b7 apple \u00b7 $1174",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004741,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $190",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004795,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $219",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 1004837,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $335",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 530515777,
+    "products": 10,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 515955449,
+    "products": 10,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 514469470,
+    "products": 10,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 560377230,
+    "products": 10,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 539987571,
+    "products": 10,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 533835461,
+    "products": 10,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 563986388,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 561946160,
+    "products": 11,
+    "shared_with_shopper": 3,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 541821196,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 563358797,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 1004856,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+     "hit": false
+    },
+    {
+     "product_id": 1004767,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+     "hit": false
+    },
+    {
+     "product_id": 1005115,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $949",
+     "hit": false
+    },
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    },
+    {
+     "product_id": 4804056,
+     "label": "electronics.audio.headphone \u00b7 apple \u00b7 $161",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 1004794,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $219",
+     "hit": false
+    },
+    {
+     "product_id": 1005160,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1004739,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $203",
+     "hit": false
+    },
+    {
+     "product_id": 1004740,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $219",
+     "hit": false
+    },
+    {
+     "product_id": 1004836,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $230",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 1005160,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1004794,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $219",
+     "hit": false
+    },
+    {
+     "product_id": 1004740,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $219",
+     "hit": false
+    },
+    {
+     "product_id": 1005159,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1004739,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $203",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 1004739,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $203",
+     "hit": false
+    },
+    {
+     "product_id": 1005160,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1004957,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $360",
+     "hit": false
+    },
+    {
+     "product_id": 1005159,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1005239,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $281",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 1005160,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1004794,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $219",
+     "hit": false
+    },
+    {
+     "product_id": 1004739,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $203",
+     "hit": false
+    },
+    {
+     "product_id": 1005159,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1004740,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $219",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=1": [
+    {
+     "product_id": 1005160,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1004794,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $219",
+     "hit": false
+    },
+    {
+     "product_id": 1004767,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+     "hit": false
+    },
+    {
+     "product_id": 1004739,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $203",
+     "hit": false
+    },
+    {
+     "product_id": 1005159,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "light",
+  "target_name": "light shopper (3-9 products), 1 hidden",
+  "shopper_id": 554370740,
+  "history": [
+   {
+    "product_id": 1004767,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004856,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 1004873,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $362",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 518089023,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 558462357,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 562051663,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 512804542,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 562111393,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 565103211,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 559680525,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 536319516,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 514955625,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 522818904,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 1005115,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $949",
+     "hit": false
+    },
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    },
+    {
+     "product_id": 4804056,
+     "label": "electronics.audio.headphone \u00b7 apple \u00b7 $161",
+     "hit": false
+    },
+    {
+     "product_id": 1004870,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $275",
+     "hit": false
+    },
+    {
+     "product_id": 1004249,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $722",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 1004836,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $230",
+     "hit": false
+    },
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    },
+    {
+     "product_id": 1004809,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $124",
+     "hit": false
+    },
+    {
+     "product_id": 1004792,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $478",
+     "hit": false
+    },
+    {
+     "product_id": 1004750,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $195",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 1004836,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $230",
+     "hit": false
+    },
+    {
+     "product_id": 1004750,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $195",
+     "hit": false
+    },
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    },
+    {
+     "product_id": 1005100,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $140",
+     "hit": false
+    },
+    {
+     "product_id": 1004565,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $165",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    },
+    {
+     "product_id": 1004870,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $275",
+     "hit": false
+    },
+    {
+     "product_id": 1004836,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $230",
+     "hit": false
+    },
+    {
+     "product_id": 1004873,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $362",
+     "hit": true
+    },
+    {
+     "product_id": 1005100,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $140",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 1004836,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $230",
+     "hit": false
+    },
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    },
+    {
+     "product_id": 1004750,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $195",
+     "hit": false
+    },
+    {
+     "product_id": 1005100,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $140",
+     "hit": false
+    },
+    {
+     "product_id": 1004766,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=1": [
+    {
+     "product_id": 1004750,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $195",
+     "hit": false
+    },
+    {
+     "product_id": 1004836,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $230",
+     "hit": false
+    },
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    },
+    {
+     "product_id": 1004768,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+     "hit": false
+    },
+    {
+     "product_id": 1005100,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $140",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "light",
+  "target_name": "light shopper (3-9 products), 1 hidden",
+  "shopper_id": 527775975,
+  "history": [
+   {
+    "product_id": 1004739,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $203",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004741,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $190",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004750,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $195",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004805,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $167",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1004870,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $275",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   },
+   {
+    "product_id": 1005161,
+    "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 1004565,
+    "label": "electronics.smartphone \u00b7 huawei \u00b7 $165",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 515172629,
+    "products": 10,
+    "shared_with_shopper": 5,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 558076007,
+    "products": 10,
+    "shared_with_shopper": 4,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 548091373,
+    "products": 10,
+    "shared_with_shopper": 4,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 525651963,
+    "products": 16,
+    "shared_with_shopper": 6,
+    "has_hidden": [
+     {
+      "product_id": 1004565,
+      "label": "electronics.smartphone \u00b7 huawei \u00b7 $165",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 557345762,
+    "products": 11,
+    "shared_with_shopper": 4,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 544150401,
+    "products": 10,
+    "shared_with_shopper": 4,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 546243670,
+    "products": 12,
+    "shared_with_shopper": 5,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 519293968,
+    "products": 10,
+    "shared_with_shopper": 4,
+    "has_hidden": [
+     {
+      "product_id": 1004565,
+      "label": "electronics.smartphone \u00b7 huawei \u00b7 $165",
+      "hit": false
+     }
+    ]
+   },
+   {
+    "shopper_id": 512378203,
+    "products": 13,
+    "shared_with_shopper": 5,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 522260096,
+    "products": 11,
+    "shared_with_shopper": 4,
+    "has_hidden": [
+     {
+      "product_id": 1004565,
+      "label": "electronics.smartphone \u00b7 huawei \u00b7 $165",
+      "hit": false
+     }
+    ]
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 1004856,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+     "hit": false
+    },
+    {
+     "product_id": 1004767,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+     "hit": false
+    },
+    {
+     "product_id": 1005115,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $949",
+     "hit": false
+    },
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    },
+    {
+     "product_id": 4804056,
+     "label": "electronics.audio.headphone \u00b7 apple \u00b7 $161",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 1005160,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1004834,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    },
+    {
+     "product_id": 1004133,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $136",
+     "hit": false
+    },
+    {
+     "product_id": 1005159,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1004794,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $219",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 1005160,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1004767,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+     "hit": false
+    },
+    {
+     "product_id": 1004794,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $219",
+     "hit": false
+    },
+    {
+     "product_id": 1004565,
+     "label": "electronics.smartphone \u00b7 huawei \u00b7 $165",
+     "hit": true
+    },
+    {
+     "product_id": 1005159,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 1005160,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1004767,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+     "hit": false
+    },
+    {
+     "product_id": 1004957,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $360",
+     "hit": false
+    },
+    {
+     "product_id": 1005159,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 1005160,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1004767,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+     "hit": false
+    },
+    {
+     "product_id": 1004794,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $219",
+     "hit": false
+    },
+    {
+     "product_id": 1005159,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1005031,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $181",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=1": [
+    {
+     "product_id": 1005160,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1004767,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+     "hit": false
+    },
+    {
+     "product_id": 1004836,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $230",
+     "hit": false
+    },
+    {
+     "product_id": 1005159,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $212",
+     "hit": false
+    },
+    {
+     "product_id": 1004775,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $183",
+     "hit": false
+    }
+   ]
+  }
+ },
+ {
+  "target": "light",
+  "target_name": "light shopper (3-9 products), 1 hidden",
+  "shopper_id": 523332617,
+  "history": [
+   {
+    "product_id": 1801690,
+    "label": "electronics.video.tv \u00b7 samsung \u00b7 $369",
+    "hit": false,
+    "action": "carted",
+    "count": 4
+   },
+   {
+    "product_id": 1004856,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $128",
+    "hit": false,
+    "action": "viewed",
+    "count": 1
+   }
+  ],
+  "hidden": [
+   {
+    "product_id": 1004833,
+    "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+    "hit": false
+   }
+  ],
+  "neighbours": [
+   {
+    "shopper_id": 526245835,
+    "products": 11,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 514845414,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 561758814,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 558394334,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 517791537,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 543355046,
+    "products": 11,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 523796074,
+    "products": 13,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 512555347,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 539309523,
+    "products": 10,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   },
+   {
+    "shopper_id": 517450113,
+    "products": 12,
+    "shared_with_shopper": 2,
+    "has_hidden": []
+   }
+  ],
+  "recommendations": {
+   "Popularity": [
+    {
+     "product_id": 1004767,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+     "hit": false
+    },
+    {
+     "product_id": 1005115,
+     "label": "electronics.smartphone \u00b7 apple \u00b7 $949",
+     "hit": false
+    },
+    {
+     "product_id": 1004833,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $172",
+     "hit": true
+    },
+    {
+     "product_id": 4804056,
+     "label": "electronics.audio.headphone \u00b7 apple \u00b7 $161",
+     "hit": false
+    },
+    {
+     "product_id": 1004870,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $275",
+     "hit": false
+    }
+   ],
+   "Paper LSH": [
+    {
+     "product_id": 1004767,
+     "label": "electronics.smartphone \u00b7 samsung \u00b7 $243",
+     "hit": false
+    },
+    {
+     "product_id": 1801881,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $489",
+     "hit": false
+    },
+    {
+     "product_id": 1801739,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $282",
+     "hit": false
+    },
+    {
+     "product_id": 1801882,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $437",
+     "hit": false
+    },
+    {
+     "product_id": 1801910,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $669",
+     "hit": false
+    }
+   ],
+   "LSH, our action use": [
+    {
+     "product_id": 1005008,
+     "label": "electronics.smartphone \u00b7 xiaomi \u00b7 $94",
+     "hit": false
+    },
+    {
+     "product_id": 1801739,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $282",
+     "hit": false
+    },
+    {
+     "product_id": 1801689,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $262",
+     "hit": false
+    },
+    {
+     "product_id": 1801623,
+     "label": "electronics.video.tv \u00b7 lg \u00b7 $386",
+     "hit": false
+    },
+    {
+     "product_id": 1801881,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $489",
+     "hit": false
+    }
+   ],
+   "KG only": [
+    {
+     "product_id": 1801881,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $489",
+     "hit": false
+    },
+    {
+     "product_id": 1801929,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $560",
+     "hit": false
+    },
+    {
+     "product_id": 1801882,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $437",
+     "hit": false
+    },
+    {
+     "product_id": 1801849,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $617",
+     "hit": false
+    },
+    {
+     "product_id": 1801704,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $412",
+     "hit": false
+    }
+   ],
+   "LSH + KG scoring (B) \u03b2=1": [
+    {
+     "product_id": 1801881,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $489",
+     "hit": false
+    },
+    {
+     "product_id": 1801929,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $560",
+     "hit": false
+    },
+    {
+     "product_id": 1801882,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $437",
+     "hit": false
+    },
+    {
+     "product_id": 1801849,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $617",
+     "hit": false
+    },
+    {
+     "product_id": 1801704,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $412",
+     "hit": false
+    }
+   ],
+   "LSH + KG (A+B) \u03b2=1": [
+    {
+     "product_id": 1801881,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $489",
+     "hit": false
+    },
+    {
+     "product_id": 1801929,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $560",
+     "hit": false
+    },
+    {
+     "product_id": 1801691,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $463",
+     "hit": false
+    },
+    {
+     "product_id": 1801882,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $437",
+     "hit": false
+    },
+    {
+     "product_id": 1801849,
+     "label": "electronics.video.tv \u00b7 samsung \u00b7 $617",
+     "hit": false
+    }
+   ]
+  }
+ }
+]

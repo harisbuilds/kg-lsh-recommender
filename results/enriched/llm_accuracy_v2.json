@@ -1,0 +1,104 @@
+{
+ "prompt": "v2",
+ "closest_existing": {
+  "groups": 100,
+  "exact_pct": 48.0,
+  "same_top_level_pct": 85.0
+ },
+ "closest_existing_by_events": {
+  "groups": 100,
+  "exact_pct": 89.6,
+  "same_top_level_pct": 98.5
+ },
+ "final_category": {
+  "groups": 100,
+  "exact_pct": 48.0,
+  "same_top_level_pct": 85.0
+ },
+ "final_category_by_events": {
+  "groups": 100,
+  "exact_pct": 89.6,
+  "same_top_level_pct": 98.5
+ },
+ "answered_new_name_pct": 7.0,
+ "v1_on_same_groups": {
+  "groups": 100,
+  "exact_pct": 44.0,
+  "same_top_level_pct": 85.0
+ },
+ "v1_on_same_groups_by_events": {
+  "groups": 100,
+  "exact_pct": 89.3,
+  "same_top_level_pct": 96.7
+ },
+ "v1_new_name_pct_same_groups": 14.0,
+ "confidence>=0.9": {
+  "groups": 55,
+  "exact_pct": 63.6,
+  "same_top_level_pct": 90.9
+ },
+ "confidence>=0.7": {
+  "groups": 98,
+  "exact_pct": 49.0,
+  "same_top_level_pct": 85.7
+ },
+ "confidence>=0.5": {
+  "groups": 99,
+  "exact_pct": 48.5,
+  "same_top_level_pct": 85.9
+ },
+ "mistakes": [
+  "electronics.audio.subwoofer -> electronics.audio.acoustic (0.75)",
+  "furniture.bedroom.bed -> furniture.living_room.cabinet (0.85)",
+  "computers.desktop -> computers.notebook (0.99)",
+  "appliances.kitchen.blender -> appliances.kitchen.mixer (0.85)",
+  "apparel.shoes.keds -> apparel.shoes (0.92)",
+  "furniture.kitchen.table -> furniture.living_room.chair (0.82)",
+  "furniture.living_room.chair -> kids.carriage (new: kids.car_seat) (0.92)",
+  "furniture.kitchen.chair -> kids.carriage (0.95)",
+  "kids.dolls -> kids.toys (0.98)",
+  "appliances.personal.scales -> appliances.kitchen.kettle (0.82)",
+  "electronics.audio.acoustic -> electronics.audio.music_tools.piano (new: electronics.audio.music_tools.guitar) (0.86)",
+  "computers.ebooks -> electronics.tablet (new: electronics.ereader) (0.32)",
+  "accessories.bag -> electronics.audio.headphone (0.86)",
+  "furniture.bedroom.pillow -> furniture.bedroom.blanket (new: furniture.bedroom.bed_linen) (0.72)",
+  "computers.desktop -> furniture.living_room.chair (0.92)",
+  "computers.components.cooler -> appliances.kitchen.microwave (0.80)",
+  "accessories.bag -> construction.tools.drill (0.88)",
+  "furniture.bathroom.bath -> furniture.bathroom.toilet (new: furniture.bathroom.sink) (0.78)",
+  "apparel.shirt -> apparel.tshirt (0.90)",
+  "appliances.kitchen.coffee_grinder -> appliances.kitchen.kettle (0.88)",
+  "accessories.bag -> sport.bicycle (new: sport.fishing) (0.83)",
+  "apparel.shoes.keds -> apparel.shoes (0.92)",
+  "furniture.bedroom.bed -> furniture.living_room.cabinet (0.68)",
+  "construction.tools.light -> electronics.clocks (0.86)",
+  "appliances.personal.massager -> appliances.kitchen.kettle (0.92)",
+  "accessories.umbrella -> electronics.clocks (0.85)",
+  "apparel.tshirt -> apparel.jacket (0.78)",
+  "apparel.costume -> apparel.dress (0.70)",
+  "apparel.shoes.keds -> apparel.shoes (0.98)",
+  "apparel.shoes.ballet_shoes -> apparel.shoes.slipons (0.80)",
+  "apparel.jumper -> apparel.shirt (0.72)",
+  "apparel.shoes -> sport.trainer (0.70)",
+  "apparel.sock -> kids.carriage (0.98)",
+  "appliances.environment.fan -> appliances.kitchen.kettle (0.92)",
+  "apparel.shoes.keds -> apparel.shoes (0.95)",
+  "sport.tennis -> electronics.smartphone (new: electronics.smartphone.case) (0.78)",
+  "apparel.shoes.espadrilles -> apparel.shoes.moccasins (0.80)",
+  "apparel.shoes.step_ins -> apparel.shoes.slipons (0.78)",
+  "apparel.shoes.sandals -> apparel.shoes.slipons (0.80)",
+  "apparel.trousers -> apparel.shirt (0.75)",
+  "apparel.skirt -> apparel.shirt (0.78)",
+  "construction.tools.welding -> construction.tools.drill (0.75)",
+  "apparel.shoes.keds -> apparel.shoes (0.92)",
+  "apparel.shoes.moccasins -> apparel.shoes (0.95)",
+  "apparel.costume -> apparel.underwear (0.90)",
+  "apparel.shoes.sandals -> apparel.shoes (0.92)",
+  "auto.accessories.anti_freeze -> auto.accessories.player (0.70)",
+  "country_yard.furniture.bench -> country_yard.furniture.hammok (0.96)",
+  "apparel.shoes.ballet_shoes -> apparel.shoes (0.92)",
+  "electronics.clocks -> furniture.universal.light (0.75)",
+  "construction.tools.painting -> construction.tools.drill (0.82)",
+  "apparel.shoes -> sport.snowboard (0.95)"
+ ]
+}
